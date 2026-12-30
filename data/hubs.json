@@ -1,5 +1,6 @@
 [
 {
+"id": 1409,
 "mfg": "Aivee",
 "model": "Classic",
 "position": "Front",
@@ -12,9 +13,28 @@
 "flangeOffL": 21.8,
 "flangeOffR": 29.6,
 "midFlangeOffset": 3.9,
+"holeDia": 2.7,
 "weight": "119 g"
 },
 {
+"id": 1286,
+"mfg": "Aivee",
+"model": "Classic",
+"position": "Front",
+"oln": 100,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 56.0,
+"flangeDiaR": 47.0,
+"flangeOffL": 21.8,
+"flangeOffR": 29.6,
+"midFlangeOffset": 3.9,
+"holeDia": 2.7,
+"weight": "127 g"
+},
+{
+"id": 1370,
 "mfg": "Aivee",
 "model": "Classic",
 "position": "Rear",
@@ -27,9 +47,28 @@
 "flangeOffL": 31.2,
 "flangeOffR": 16.7,
 "midFlangeOffset": -7.3,
+"holeDia": 2.7,
 "weight": "261 g"
 },
 {
+"id": 1408,
+"mfg": "Aivee",
+"model": "Classic",
+"position": "Rear",
+"oln": 142,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 56.0,
+"flangeDiaR": 56.0,
+"flangeOffL": 31.6,
+"flangeOffR": 16.4,
+"midFlangeOffset": -7.6,
+"holeDia": 2.7,
+"weight": "268 g"
+},
+{
+"id": 268,
 "mfg": "All City",
 "model": "Deputy",
 "position": "Front",
@@ -42,9 +81,12 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "247 g"
 },
 {
+"id": 255,
 "mfg": "All City",
 "model": "Deputy",
 "position": "Rear",
@@ -57,9 +99,12 @@
 "flangeOffL": 31.5,
 "flangeOffR": 31.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "288 g"
 },
 {
+"id": 420,
 "mfg": "All City",
 "model": "Go-Devil",
 "position": "Front",
@@ -72,9 +117,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "60 g"
 },
 {
+"id": 421,
 "mfg": "All City",
 "model": "Go-Devil",
 "position": "Rear",
@@ -87,9 +134,11 @@
 "flangeOffL": 36.3,
 "flangeOffR": 16.3,
 "midFlangeOffset": -10.0,
+"holeDia": 2.6,
 "weight": "227 g"
 },
 {
+"id": 419,
 "mfg": "All City",
 "model": "Go-Devil Disc",
 "position": "Front",
@@ -102,9 +151,11 @@
 "flangeOffL": 21.0,
 "flangeOffR": 36.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
 "weight": "164 g"
 },
 {
+"id": 418,
 "mfg": "All City",
 "model": "Go-Devil Disc",
 "position": "Rear",
@@ -117,9 +168,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 18.5,
 "midFlangeOffset": -7.8,
+"holeDia": 2.6,
 "weight": "277 g"
 },
 {
+"id": 207,
 "mfg": "All City",
 "model": "New Sheriff",
 "position": "Rear",
@@ -132,9 +185,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "270 g"
 },
 {
+"id": 251,
 "mfg": "All City",
 "model": "New Sheriff",
 "position": "Rear",
@@ -147,9 +202,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 31.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "290 g"
 },
 {
+"id": 206,
 "mfg": "All City",
 "model": "New Sheriff SL",
 "position": "Front",
@@ -162,9 +219,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "198 g"
 },
 {
+"id": 310,
 "mfg": "All City",
 "model": "New Sheriff SL",
 "position": "Rear",
@@ -177,9 +236,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "234 g"
 },
 {
+"id": 204,
 "mfg": "All City",
 "model": "Standard 130 Track",
 "position": "Rear",
@@ -192,9 +253,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "298 g"
 },
 {
+"id": 205,
 "mfg": "All City",
 "model": "Standard Track",
 "position": "Front",
@@ -207,9 +270,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "204 g"
 },
 {
+"id": 194,
 "mfg": "All City",
 "model": "Standard Track",
 "position": "Rear",
@@ -222,9 +287,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "282 g"
 },
 {
+"id": 393,
 "mfg": "Alto",
 "model": "Disc Brake Front Hub",
 "position": "Front",
@@ -237,9 +304,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 37.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
 "weight": "115 g"
 },
 {
+"id": 392,
 "mfg": "Alto",
 "model": "Disc Brake Rear Hub",
 "position": "Rear",
@@ -252,9 +321,11 @@
 "flangeOffL": 36.2,
 "flangeOffR": 15.3,
 "midFlangeOffset": -10.5,
+"holeDia": 2.6,
 "weight": "271 g"
 },
 {
+"id": 714,
 "mfg": "Ambrosio",
 "model": "Stigma",
 "position": "Rear",
@@ -267,9 +338,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 15.0,
 "midFlangeOffset": -8.5,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 306,
 "mfg": "American Classic",
 "model": "74mm folder front",
 "position": "Front",
@@ -282,9 +355,11 @@
 "flangeOffL": 20.7,
 "flangeOffR": 20.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "0 g"
 },
 {
+"id": 553,
 "mfg": "American Classic",
 "model": "Disc 225",
 "position": "Rear",
@@ -297,9 +372,11 @@
 "flangeOffL": 27.4,
 "flangeOffR": 22.6,
 "midFlangeOffset": -2.4,
+"holeDia": 2.5,
 "weight": "225 g"
 },
 {
+"id": 537,
 "mfg": "American Classic",
 "model": "High-Low (32 hub 24 rim TRIPLET)",
 "position": "Rear",
@@ -312,10 +389,12 @@
 "flangeOffL": 38.0,
 "flangeOffR": 18.0,
 "midFlangeOffset": -10.0,
+"holeDia": 2.5,
 "weight": "202 g",
 "lacing": "2:1"
 },
 {
+"id": 538,
 "mfg": "American Classic",
 "model": "Micro 58",
 "position": "Front",
@@ -328,9 +407,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 35.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "58 g"
 },
 {
+"id": 596,
 "mfg": "American Classic",
 "model": "Micro 68",
 "position": "Front",
@@ -343,9 +424,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 33.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "57 g"
 },
 {
+"id": 555,
 "mfg": "American Classic",
 "model": "Terrain disc",
 "position": "Rear",
@@ -358,9 +441,12 @@
 "flangeOffL": 19.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": 1.5,
+"holeDia": 2.5,
+"note": "Freespoke doubts the left flange offset and found no published figure. Measure before cutting.",
 "weight": "210 g"
 },
 {
+"id": 582,
 "mfg": "Bitex",
 "model": "FB-MTF15-20-150mm",
 "position": "Front",
@@ -373,9 +459,11 @@
 "flangeOffL": 47.4,
 "flangeOffR": 47.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "264 g"
 },
 {
+"id": 581,
 "mfg": "Bitex",
 "model": "FB-MTR12-190/197",
 "position": "Rear",
@@ -388,9 +476,11 @@
 "flangeOffL": 46.5,
 "flangeOffR": 46.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "340 g"
 },
 {
+"id": 530,
 "mfg": "Bitex",
 "model": "RAF10",
 "position": "Front",
@@ -403,9 +493,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 33.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "66 g"
 },
 {
+"id": 580,
 "mfg": "Bitex",
 "model": "RAF12",
 "position": "Front",
@@ -418,9 +510,11 @@
 "flangeOffL": 39.2,
 "flangeOffR": 39.2,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "86 g"
 },
 {
+"id": 491,
 "mfg": "Bitex",
 "model": "RAR12",
 "position": "Rear",
@@ -433,9 +527,11 @@
 "flangeOffL": 37.0,
 "flangeOffR": 16.0,
 "midFlangeOffset": -10.5,
+"holeDia": 2.4,
 "weight": "215 g"
 },
 {
+"id": 529,
 "mfg": "Bitex",
 "model": "RAR9",
 "position": "Rear",
@@ -448,9 +544,11 @@
 "flangeOffL": 37.8,
 "flangeOffR": 16.2,
 "midFlangeOffset": -10.8,
+"holeDia": 2.4,
 "weight": "191 g"
 },
 {
+"id": 266,
 "mfg": "Borealis",
 "model": "FH1",
 "position": "Front",
@@ -463,9 +561,11 @@
 "flangeOffL": 39.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "203 g"
 },
 {
+"id": 264,
 "mfg": "Borealis",
 "model": "FH1",
 "position": "Rear",
@@ -478,9 +578,11 @@
 "flangeOffL": 60.5,
 "flangeOffR": 47.8,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "414 g"
 },
 {
+"id": 858,
 "mfg": "Bricklane Bikes",
 "model": "Freestyle",
 "position": "Rear",
@@ -493,9 +595,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 31.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "394 g"
 },
 {
+"id": 723,
 "mfg": "Bricklane Bikes",
 "model": "King hub",
 "position": "Front",
@@ -508,9 +612,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "260 g"
 },
 {
+"id": 724,
 "mfg": "Bricklane Bikes",
 "model": "King hub",
 "position": "Rear",
@@ -523,9 +629,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "299 g"
 },
 {
+"id": 381,
 "mfg": "Brompton",
 "model": "1/2spd rear",
 "position": "Rear",
@@ -538,9 +646,27 @@
 "flangeOffL": 26.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -2.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 1865,
+"mfg": "Brompton",
+"model": "G Line",
+"position": "Front",
+"oln": 100,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 45.0,
+"flangeDiaR": 45.0,
+"flangeOffL": 21.5,
+"flangeOffR": 33.5,
+"midFlangeOffset": 6.0,
+"weight": "138 g"
+},
+{
+"id": 311,
 "mfg": "Brompton",
 "model": "standard front",
 "position": "Front",
@@ -553,9 +679,11 @@
 "flangeOffL": 23.5,
 "flangeOffR": 23.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "158 g"
 },
 {
+"id": 439,
 "mfg": "Brompton",
 "model": "Superlight front (newer)",
 "position": "Front",
@@ -568,9 +696,11 @@
 "flangeOffL": 23.5,
 "flangeOffR": 23.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "80 g"
 },
 {
+"id": 440,
 "mfg": "Brompton",
 "model": "Superlight front (older)",
 "position": "Front",
@@ -583,9 +713,11 @@
 "flangeOffL": 23.5,
 "flangeOffR": 23.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 294,
 "mfg": "Bullseye",
 "model": "BMX",
 "position": "Front",
@@ -598,9 +730,11 @@
 "flangeOffL": 36.4,
 "flangeOffR": 36.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "216 g"
 },
 {
+"id": 295,
 "mfg": "Bullseye",
 "model": "BMX",
 "position": "Rear",
@@ -613,9 +747,11 @@
 "flangeOffL": 33.9,
 "flangeOffR": 26.1,
 "midFlangeOffset": -3.9,
+"holeDia": 2.5,
 "weight": "236 g"
 },
 {
+"id": 235,
 "mfg": "Campagnolo",
 "model": "8spd road (vintage)",
 "position": "Rear",
@@ -628,9 +764,11 @@
 "flangeOffL": 36.1,
 "flangeOffR": 16.7,
 "midFlangeOffset": -9.7,
+"holeDia": 2.5,
 "weight": "420 g"
 },
 {
+"id": 338,
 "mfg": "Campagnolo",
 "model": "mid 2000s 10spd OS (Centaur?)",
 "position": "Rear",
@@ -643,9 +781,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 17.0,
 "midFlangeOffset": -9.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 249,
 "mfg": "Campagnolo",
 "model": "Record OS?",
 "position": "Rear",
@@ -658,9 +798,12 @@
 "flangeOffL": 38.0,
 "flangeOffR": 17.0,
 "midFlangeOffset": -10.5,
+"holeDia": 2.6,
+"note": "Measured on a damaged, laced hub; not exact.",
 "weight": "0 g"
 },
 {
+"id": 209,
 "mfg": "Campagnolo",
 "model": "road (vintage)",
 "position": "Front",
@@ -673,9 +816,11 @@
 "flangeOffL": 34.1,
 "flangeOffR": 34.1,
 "midFlangeOffset": 0.0,
+"holeDia": 2.3,
 "weight": "153 g"
 },
 {
+"id": 412,
 "mfg": "Campagnolo",
 "model": "Super Record 1980's",
 "position": "Rear",
@@ -688,9 +833,11 @@
 "flangeOffL": 37.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -8.5,
+"holeDia": 2.3,
 "weight": "217 g"
 },
 {
+"id": 682,
 "mfg": "Campagnolo",
 "model": "Super Record Low-Flange (1980s)",
 "position": "Front",
@@ -706,6 +853,7 @@
 "weight": "0 g"
 },
 {
+"id": 242,
 "mfg": "Cannondale",
 "model": "Lefty",
 "position": "Front",
@@ -718,9 +866,11 @@
 "flangeOffL": 18.4,
 "flangeOffR": 31.6,
 "midFlangeOffset": 6.6,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 552,
 "mfg": "Cannondale",
 "model": "Lefty Supermax",
 "position": "Front",
@@ -733,9 +883,11 @@
 "flangeOffL": 25.8,
 "flangeOffR": 34.6,
 "midFlangeOffset": 4.4,
+"holeDia": 2.4,
 "weight": "113 g"
 },
 {
+"id": 261,
 "mfg": "Cannondale",
 "model": "Omega road",
 "position": "Rear",
@@ -748,9 +900,11 @@
 "flangeOffL": 38.7,
 "flangeOffR": 14.7,
 "midFlangeOffset": -12.0,
+"holeDia": 2.5,
 "weight": "357 g"
 },
 {
+"id": 1027,
 "mfg": "Chosen",
 "model": "BPF01 (BrommiePlus)",
 "position": "Front",
@@ -763,9 +917,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "74 g"
 },
 {
+"id": 554,
 "mfg": "Chosen",
 "model": "Tandem",
 "position": "Rear",
@@ -778,9 +934,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -4.5,
+"holeDia": 2.7,
 "weight": "508 g"
 },
 {
+"id": 59,
 "mfg": "Chris King",
 "model": "BMX front",
 "position": "Front",
@@ -793,9 +951,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "216 g"
 },
 {
+"id": 60,
 "mfg": "Chris King",
 "model": "BMX rear",
 "position": "Rear",
@@ -808,9 +968,11 @@
 "flangeOffL": 27.3,
 "flangeOffR": 27.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "370 g"
 },
 {
+"id": 56,
 "mfg": "Chris King",
 "model": "Classic Cross front",
 "position": "Front",
@@ -823,9 +985,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "136 g"
 },
 {
+"id": 57,
 "mfg": "Chris King",
 "model": "Classic Cross rear",
 "position": "Rear",
@@ -838,9 +1002,11 @@
 "flangeOffL": 37.3,
 "flangeOffR": 17.2,
 "midFlangeOffset": -10.1,
+"holeDia": 2.5,
 "weight": "276 g"
 },
 {
+"id": 53,
 "mfg": "Chris King",
 "model": "Classic front",
 "position": "Front",
@@ -853,9 +1019,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "112 g"
 },
 {
+"id": 61,
 "mfg": "Chris King",
 "model": "Classic Mountain 160 rear",
 "position": "Rear",
@@ -868,9 +1036,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 33.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "374 g"
 },
 {
+"id": 55,
 "mfg": "Chris King",
 "model": "Classic Mountain rear",
 "position": "Rear",
@@ -883,9 +1053,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 21.0,
 "midFlangeOffset": -7.5,
+"holeDia": 2.5,
 "weight": "266 g"
 },
 {
+"id": 54,
 "mfg": "Chris King",
 "model": "Classic Road rear",
 "position": "Rear",
@@ -898,9 +1070,11 @@
 "flangeOffL": 38.5,
 "flangeOffR": 18.5,
 "midFlangeOffset": -10.0,
+"holeDia": 2.5,
 "weight": "264 g"
 },
 {
+"id": 63,
 "mfg": "Chris King",
 "model": "ISO 135 rear",
 "position": "Rear",
@@ -913,9 +1087,11 @@
 "flangeOffL": 33.9,
 "flangeOffR": 20.1,
 "midFlangeOffset": -6.9,
+"holeDia": 2.5,
 "weight": "336 g"
 },
 {
+"id": 64,
 "mfg": "Chris King",
 "model": "ISO 150 rear",
 "position": "Rear",
@@ -928,9 +1104,11 @@
 "flangeOffL": 38.5,
 "flangeOffR": 25.0,
 "midFlangeOffset": -6.8,
+"holeDia": 2.5,
 "weight": "336 g"
 },
 {
+"id": 65,
 "mfg": "Chris King",
 "model": "ISO 20mm front",
 "position": "Front",
@@ -943,9 +1121,11 @@
 "flangeOffL": 23.1,
 "flangeOffR": 31.2,
 "midFlangeOffset": 4.1,
+"holeDia": 2.5,
 "weight": "207 g"
 },
 {
+"id": 66,
 "mfg": "Chris King",
 "model": "ISO 24mm front",
 "position": "Front",
@@ -958,9 +1138,11 @@
 "flangeOffL": 27.8,
 "flangeOffR": 26.5,
 "midFlangeOffset": -0.7,
+"holeDia": 2.5,
 "weight": "240 g"
 },
 {
+"id": 513,
 "mfg": "Chris King",
 "model": "ISO AB",
 "position": "Front",
@@ -973,9 +1155,11 @@
 "flangeOffL": 27.3,
 "flangeOffR": 36.3,
 "midFlangeOffset": 4.5,
+"holeDia": 2.5,
 "weight": "182 g"
 },
 {
+"id": 352,
 "mfg": "Chris King",
 "model": "ISO B",
 "position": "Front",
@@ -988,9 +1172,11 @@
 "flangeOffL": 26.9,
 "flangeOffR": 26.9,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "176 g"
 },
 {
+"id": 351,
 "mfg": "Chris King",
 "model": "ISO B",
 "position": "Rear",
@@ -1003,9 +1189,11 @@
 "flangeOffL": 36.3,
 "flangeOffR": 24.0,
 "midFlangeOffset": -6.2,
+"holeDia": 2.6,
 "weight": "341 g"
 },
 {
+"id": 752,
 "mfg": "Chris King",
 "model": "ISO DH G2 157 x 12mm",
 "position": "Rear",
@@ -1018,9 +1206,11 @@
 "flangeOffL": 39.6,
 "flangeOffR": 28.5,
 "midFlangeOffset": -5.6,
+"holeDia": 2.6,
 "weight": "344 g"
 },
 {
+"id": 62,
 "mfg": "Chris King",
 "model": "ISO front",
 "position": "Front",
@@ -1033,9 +1223,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 30.4,
 "midFlangeOffset": 4.0,
+"holeDia": 2.5,
 "weight": "166 g"
 },
 {
+"id": 67,
 "mfg": "Chris King",
 "model": "ISO Single Speed rear",
 "position": "Rear",
@@ -1048,9 +1240,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 32.3,
 "midFlangeOffset": 0.7,
+"holeDia": 2.5,
 "weight": "390 g"
 },
 {
+"id": 252,
 "mfg": "Chris King",
 "model": "R45 front",
 "position": "Front",
@@ -1063,9 +1257,11 @@
 "flangeOffL": 34.8,
 "flangeOffR": 34.8,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "102 g"
 },
 {
+"id": 254,
 "mfg": "Chris King",
 "model": "R45 rear (Campy)",
 "position": "Rear",
@@ -1078,9 +1274,11 @@
 "flangeOffL": 36.2,
 "flangeOffR": 17.1,
 "midFlangeOffset": -9.6,
+"holeDia": 2.5,
 "weight": "226 g"
 },
 {
+"id": 253,
 "mfg": "Chris King",
 "model": "R45 rear (Shimano)",
 "position": "Rear",
@@ -1093,9 +1291,11 @@
 "flangeOffL": 34.6,
 "flangeOffR": 18.9,
 "midFlangeOffset": -7.9,
+"holeDia": 2.5,
 "weight": "215 g"
 },
 {
+"id": 655,
 "mfg": "Chris King",
 "model": "R45D",
 "position": "Front",
@@ -1108,9 +1308,11 @@
 "flangeOffL": 22.2,
 "flangeOffR": 30.6,
 "midFlangeOffset": 4.2,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 656,
 "mfg": "Chris King",
 "model": "R45D",
 "position": "Rear",
@@ -1123,9 +1325,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 18.7,
 "midFlangeOffset": -7.2,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 58,
 "mfg": "Chris King",
 "model": "Single Speed rear",
 "position": "Rear",
@@ -1138,9 +1342,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 33.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "354 g"
 },
 {
+"id": 68,
 "mfg": "Chris King",
 "model": "Universal Disc front",
 "position": "Front",
@@ -1153,9 +1359,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 31.5,
 "midFlangeOffset": 4.3,
+"holeDia": 2.5,
 "weight": "150 g"
 },
 {
+"id": 69,
 "mfg": "Chris King",
 "model": "Universal Disc rear",
 "position": "Rear",
@@ -1168,9 +1376,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 21.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "282 g"
 },
 {
+"id": 71,
 "mfg": "Chris King",
 "model": "Universal Disc rear tandem",
 "position": "Rear",
@@ -1183,9 +1393,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 23.5,
 "midFlangeOffset": -4.0,
+"holeDia": 2.5,
 "weight": "284 g"
 },
 {
+"id": 72,
 "mfg": "Chris King",
 "model": "Universal Disc rear tandem",
 "position": "Rear",
@@ -1198,9 +1410,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 26.0,
 "midFlangeOffset": -1.5,
+"holeDia": 2.5,
 "weight": "366 g"
 },
 {
+"id": 73,
 "mfg": "Chris King",
 "model": "Universal Disc rear tandem",
 "position": "Rear",
@@ -1213,9 +1427,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 33.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "388 g"
 },
 {
+"id": 70,
 "mfg": "Chris King",
 "model": "Universal Disc Single Speed rear",
 "position": "Rear",
@@ -1228,9 +1444,11 @@
 "flangeOffL": 34.2,
 "flangeOffR": 32.0,
 "midFlangeOffset": -1.1,
+"holeDia": 2.5,
 "weight": "406 g"
 },
 {
+"id": 483,
 "mfg": "Dartmoor",
 "model": "Reel Boost",
 "position": "Front",
@@ -1243,9 +1461,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 43.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
 "weight": "199 g"
 },
 {
+"id": 482,
 "mfg": "Dartmoor",
 "model": "Reel Boost Cassette",
 "position": "Rear",
@@ -1258,9 +1478,11 @@
 "flangeOffL": 38.3,
 "flangeOffR": 24.8,
 "midFlangeOffset": -6.8,
+"holeDia": 2.6,
 "weight": "435 g"
 },
 {
+"id": 733,
 "mfg": "DT Swiss",
 "model": "240 Classic EXP",
 "position": "Rear",
@@ -1273,9 +1495,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 16.6,
 "midFlangeOffset": -8.6,
+"holeDia": 2.4,
 "weight": "202 g"
 },
 {
+"id": 575,
 "mfg": "DT Swiss",
 "model": "240s",
 "position": "Front",
@@ -1288,9 +1512,28 @@
 "flangeOffL": 27.5,
 "flangeOffR": 40.6,
 "midFlangeOffset": 6.6,
+"holeDia": 2.6,
 "weight": "129 g"
 },
 {
+"id": 625,
+"mfg": "DT Swiss",
+"model": "240s",
+"position": "Front",
+"oln": 110,
+"axle": "15mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 42.0,
+"flangeOffL": 27.4,
+"flangeOffR": 40.5,
+"midFlangeOffset": 6.6,
+"holeDia": 2.6,
+"weight": "147 g"
+},
+{
+"id": 348,
 "mfg": "DT Swiss",
 "model": "240s",
 "position": "Rear",
@@ -1303,9 +1546,28 @@
 "flangeOffL": 37.0,
 "flangeOffR": 22.4,
 "midFlangeOffset": -7.3,
+"holeDia": 2.6,
 "weight": "244 g"
 },
 {
+"id": 574,
+"mfg": "DT Swiss",
+"model": "240s",
+"position": "Rear",
+"oln": 148,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 44.0,
+"flangeDiaR": 47.5,
+"flangeOffL": 36.0,
+"flangeOffR": 22.4,
+"midFlangeOffset": -6.8,
+"holeDia": 2.6,
+"weight": "232 g"
+},
+{
+"id": 545,
 "mfg": "DT Swiss",
 "model": "240s 110 mm DBIS oversize 20mm",
 "position": "Front",
@@ -1318,9 +1580,12 @@
 "flangeOffL": 22.1,
 "flangeOffR": 30.3,
 "midFlangeOffset": 4.1,
+"holeDia": 2.4,
+"note": "DT lists two similar hubs, \"oversize\" and \"Boost\", with different offsets. Check which you have.",
 "weight": "160 g"
 },
 {
+"id": 211,
 "mfg": "DT Swiss",
 "model": "240S 135mm centerlock",
 "position": "Rear",
@@ -1333,9 +1598,11 @@
 "flangeOffL": 32.8,
 "flangeOffR": 19.4,
 "midFlangeOffset": -6.7,
+"holeDia": 2.4,
 "weight": "233 g"
 },
 {
+"id": 546,
 "mfg": "DT Swiss",
 "model": "240s 150mm DBIS",
 "position": "Rear",
@@ -1348,9 +1615,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 26.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "275 g"
 },
 {
+"id": 443,
 "mfg": "DT Swiss",
 "model": "240s 20/15",
 "position": "Front",
@@ -1363,9 +1632,11 @@
 "flangeOffL": 22.1,
 "flangeOffR": 30.3,
 "midFlangeOffset": 4.1,
+"holeDia": 2.4,
 "weight": "165 g"
 },
 {
+"id": 239,
 "mfg": "DT Swiss",
 "model": "240S disc",
 "position": "Front",
@@ -1378,9 +1649,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.3,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 238,
 "mfg": "DT Swiss",
 "model": "240S disc",
 "position": "Rear",
@@ -1393,9 +1666,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 19.8,
 "midFlangeOffset": -6.9,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 212,
 "mfg": "DT Swiss",
 "model": "240S Fifteen",
 "position": "Front",
@@ -1408,9 +1683,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.5,
+"holeDia": 2.5,
 "weight": "128 g"
 },
 {
+"id": 1063,
 "mfg": "DT Swiss",
 "model": "240s Hybrid",
 "position": "Rear",
@@ -1423,9 +1700,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.8,
 "weight": "338 g"
 },
 {
+"id": 24,
 "mfg": "DT Swiss",
 "model": "240s road (Campy)",
 "position": "Rear",
@@ -1438,9 +1717,11 @@
 "flangeOffL": 32.6,
 "flangeOffR": 16.9,
 "midFlangeOffset": -7.9,
+"holeDia": 2.4,
 "weight": "225 g"
 },
 {
+"id": 26,
 "mfg": "DT Swiss",
 "model": "240s road (non-radial)",
 "position": "Front",
@@ -1453,9 +1734,11 @@
 "flangeOffL": 34.9,
 "flangeOffR": 34.9,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "96 g"
 },
 {
+"id": 25,
 "mfg": "DT Swiss",
 "model": "240s road (radial)",
 "position": "Front",
@@ -1468,9 +1751,11 @@
 "flangeOffL": 37.3,
 "flangeOffR": 37.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "108 g"
 },
 {
+"id": 23,
 "mfg": "DT Swiss",
 "model": "240s road (Shimano)",
 "position": "Rear",
@@ -1483,9 +1768,11 @@
 "flangeOffL": 32.6,
 "flangeOffR": 16.9,
 "midFlangeOffset": -7.9,
+"holeDia": 2.4,
 "weight": "220 g"
 },
 {
+"id": 365,
 "mfg": "DT Swiss",
 "model": "240S Single Speed",
 "position": "Rear",
@@ -1498,9 +1785,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.9,
+"holeDia": 2.5,
 "weight": "243 g"
 },
 {
+"id": 223,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Front",
@@ -1513,9 +1802,79 @@
 "flangeOffL": 22.7,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.2,
+"holeDia": 2.4,
 "weight": "194 g"
 },
 {
+"id": 375,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 100,
+"axle": "15mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 52.0,
+"flangeOffL": 22.4,
+"flangeOffR": 35.0,
+"midFlangeOffset": 6.3,
+"holeDia": 2.6,
+"weight": "172 g"
+},
+{
+"id": 374,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 100,
+"axle": "15mm thru",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 44.0,
+"flangeDiaR": 44.0,
+"flangeOffL": 22.5,
+"flangeOffR": 35.0,
+"midFlangeOffset": 6.3,
+"holeDia": 2.6,
+"weight": "136 g"
+},
+{
+"id": 487,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 100,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 44.0,
+"flangeDiaR": 44.0,
+"flangeOffL": 22.4,
+"flangeOffR": 35.0,
+"midFlangeOffset": 6.3,
+"holeDia": 2.6,
+"weight": "136 g"
+},
+{
+"id": 341,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "rim brake",
+"drive": "n/a (front)",
+"flangeDiaL": 39.0,
+"flangeDiaR": 39.0,
+"flangeOffL": 37.5,
+"flangeOffR": 37.5,
+"midFlangeOffset": 0.0,
+"holeDia": 2.5,
+"weight": "148 g"
+},
+{
+"id": 377,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Front",
@@ -1528,9 +1887,45 @@
 "flangeOffL": 23.3,
 "flangeOffR": 32.2,
 "midFlangeOffset": 4.5,
+"holeDia": 2.6,
 "weight": "239 g"
 },
 {
+"id": 376,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 110,
+"axle": "15mm thru",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 44.0,
+"flangeDiaR": 44.0,
+"flangeOffL": 27.4,
+"flangeOffR": 40.0,
+"midFlangeOffset": 6.3,
+"holeDia": 2.6,
+"weight": "142 g"
+},
+{
+"id": 369,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Front",
+"oln": 110,
+"axle": "15mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 52.0,
+"flangeOffL": 27.2,
+"flangeOffR": 40.0,
+"midFlangeOffset": 6.4,
+"holeDia": 2.6,
+"weight": "182 g"
+},
+{
+"id": 307,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Rear",
@@ -1543,9 +1938,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 16.0,
 "midFlangeOffset": -8.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 222,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Rear",
@@ -1558,9 +1955,45 @@
 "flangeOffL": 33.3,
 "flangeOffR": 20.2,
 "midFlangeOffset": -6.6,
+"holeDia": 2.4,
 "weight": "308 g"
 },
 {
+"id": 282,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, Centerlock",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 46.0,
+"flangeDiaR": 46.0,
+"flangeOffL": 33.3,
+"flangeOffR": 20.2,
+"midFlangeOffset": -6.6,
+"holeDia": 2.4,
+"weight": "275 g"
+},
+{
+"id": 267,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 46.0,
+"flangeDiaR": 46.0,
+"flangeOffL": 30.8,
+"flangeOffR": 19.3,
+"midFlangeOffset": -5.8,
+"holeDia": 2.6,
+"weight": "270 g"
+},
+{
+"id": 373,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Rear",
@@ -1573,9 +2006,45 @@
 "flangeOffL": 33.0,
 "flangeOffR": 20.2,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "267 g"
 },
 {
+"id": 371,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Rear",
+"oln": 142,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 46.0,
+"flangeDiaR": 46.0,
+"flangeOffL": 33.0,
+"flangeOffR": 20.2,
+"midFlangeOffset": -6.4,
+"holeDia": 2.6,
+"weight": "267 g"
+},
+{
+"id": 372,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Rear",
+"oln": 142,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 52.0,
+"flangeOffL": 33.6,
+"flangeOffR": 20.3,
+"midFlangeOffset": -6.7,
+"holeDia": 2.6,
+"weight": "300 g"
+},
+{
+"id": 486,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Rear",
@@ -1588,9 +2057,28 @@
 "flangeOffL": 36.0,
 "flangeOffR": 23.2,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "249 g"
 },
 {
+"id": 343,
+"mfg": "DT Swiss",
+"model": "350",
+"position": "Rear",
+"oln": 148,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 52.0,
+"flangeOffL": 36.6,
+"flangeOffR": 23.3,
+"midFlangeOffset": -6.7,
+"holeDia": 2.6,
+"weight": "305 g"
+},
+{
+"id": 804,
 "mfg": "DT Swiss",
 "model": "350",
 "position": "Rear",
@@ -1603,9 +2091,12 @@
 "flangeOffL": 41.0,
 "flangeOffR": 26.7,
 "midFlangeOffset": -7.2,
+"holeDia": 2.6,
+"note": "DT has used this name for hubs with different dimensions. Check yours.",
 "weight": "315 g"
 },
 {
+"id": 1502,
 "mfg": "DT Swiss",
 "model": "350 (2021+)",
 "position": "Front",
@@ -1618,9 +2109,11 @@
 "flangeOffL": 27.4,
 "flangeOffR": 40.0,
 "midFlangeOffset": 6.3,
+"holeDia": 2.6,
 "weight": "165 g"
 },
 {
+"id": 1026,
 "mfg": "DT Swiss",
 "model": "350 (2021+)",
 "position": "Rear",
@@ -1633,9 +2126,28 @@
 "flangeOffL": 41.1,
 "flangeOffR": 27.9,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
+"note": "DT has used this name for hubs with different dimensions. Check yours.",
 "weight": "285 g"
 },
 {
+"id": 1442,
+"mfg": "DT Swiss",
+"model": "350 2021+",
+"position": "Rear",
+"oln": 148,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "Shimano Micro Spline (26mm)",
+"flangeDiaL": 47.0,
+"flangeDiaR": 47.0,
+"flangeOffL": 36.0,
+"flangeOffR": 23.2,
+"midFlangeOffset": -6.4,
+"weight": "249 g"
+},
+{
+"id": 1270,
 "mfg": "DT Swiss",
 "model": "350 [2021+]",
 "position": "Rear",
@@ -1651,6 +2163,7 @@
 "weight": "278 g"
 },
 {
+"id": 359,
 "mfg": "DT Swiss",
 "model": "350 Big Ride",
 "position": "Front",
@@ -1663,9 +2176,28 @@
 "flangeOffL": 47.4,
 "flangeOffR": 47.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "216 g"
 },
 {
+"id": 360,
+"mfg": "DT Swiss",
+"model": "350 Big Ride",
+"position": "Front",
+"oln": 150,
+"axle": "15mm thru",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 44.0,
+"flangeDiaR": 44.0,
+"flangeOffL": 47.4,
+"flangeOffR": 47.4,
+"midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"weight": "0 g"
+},
+{
+"id": 370,
 "mfg": "DT Swiss",
 "model": "350 Big Ride",
 "position": "Rear",
@@ -1678,9 +2210,28 @@
 "flangeOffL": 51.0,
 "flangeOffR": 37.8,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
 "weight": "300 g"
 },
 {
+"id": 671,
+"mfg": "DT Swiss",
+"model": "350 Big Ride",
+"position": "Rear",
+"oln": 177,
+"axle": "12mm thru",
+"brake": "disc, Centerlock",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 46.0,
+"flangeDiaR": 46.0,
+"flangeOffL": 50.4,
+"flangeOffR": 37.8,
+"midFlangeOffset": -6.3,
+"holeDia": 2.6,
+"weight": "279 g"
+},
+{
+"id": 340,
 "mfg": "DT Swiss",
 "model": "350 Big Ride",
 "position": "Rear",
@@ -1693,9 +2244,11 @@
 "flangeOffL": 61.0,
 "flangeOffR": 47.8,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
 "weight": "300 g"
 },
 {
+"id": 342,
 "mfg": "DT Swiss",
 "model": "350 Campy",
 "position": "Rear",
@@ -1708,9 +2261,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 17.0,
 "midFlangeOffset": -8.0,
+"holeDia": 2.5,
 "weight": "254 g"
 },
 {
+"id": 551,
 "mfg": "DT Swiss",
 "model": "350 Hybrid",
 "position": "Rear",
@@ -1723,9 +2278,27 @@
 "flangeOffL": 36.3,
 "flangeOffR": 22.2,
 "midFlangeOffset": -7.1,
+"holeDia": 2.8,
 "weight": "390 g"
 },
 {
+"id": 1763,
+"mfg": "DT Swiss",
+"model": "350 Hybrid (2021+)",
+"position": "Rear",
+"oln": 148,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 57.0,
+"flangeOffL": 36.0,
+"flangeOffR": 22.0,
+"midFlangeOffset": -7.0,
+"weight": "380 g"
+},
+{
+"id": 336,
 "mfg": "DT Swiss",
 "model": "540 Tandem",
 "position": "Front",
@@ -1738,9 +2311,11 @@
 "flangeOffL": 21.5,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.8,
+"holeDia": 2.8,
 "weight": "245 g"
 },
 {
+"id": 1,
 "mfg": "DT Swiss",
 "model": "540 Tandem",
 "position": "Rear",
@@ -1753,9 +2328,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.5,
+"holeDia": 2.8,
 "weight": "488 g"
 },
 {
+"id": 2,
 "mfg": "DT Swiss",
 "model": "540 Tandem",
 "position": "Rear",
@@ -1768,9 +2345,11 @@
 "flangeOffL": 24.6,
 "flangeOffR": 24.6,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "510 g"
 },
 {
+"id": 219,
 "mfg": "DT Swiss",
 "model": "oddball tandem hub",
 "position": "Rear",
@@ -1786,6 +2365,7 @@
 "weight": "0 g"
 },
 {
+"id": 293,
 "mfg": "DT Swiss",
 "model": "Onyx",
 "position": "Rear",
@@ -1801,6 +2381,7 @@
 "weight": "0 g"
 },
 {
+"id": 397,
 "mfg": "DT Swiss",
 "model": "Track",
 "position": "Front",
@@ -1816,6 +2397,7 @@
 "weight": "0 g"
 },
 {
+"id": 396,
 "mfg": "DT Swiss",
 "model": "Track",
 "position": "Rear",
@@ -1831,6 +2413,7 @@
 "weight": "0 g"
 },
 {
+"id": 1135,
 "mfg": "Enviolo",
 "model": "Heavy Duty (using 10x135 endcaps)",
 "position": "Rear",
@@ -1846,6 +2429,7 @@
 "weight": "0 g"
 },
 {
+"id": 494,
 "mfg": "Force",
 "model": "Team 6d",
 "position": "Front",
@@ -1858,9 +2442,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 37.2,
 "midFlangeOffset": 7.4,
+"holeDia": 2.8,
 "weight": "245 g"
 },
 {
+"id": 493,
 "mfg": "Force",
 "model": "Team 6d",
 "position": "Rear",
@@ -1873,9 +2459,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -7.3,
+"holeDia": 2.8,
 "weight": "360 g"
 },
 {
+"id": 132,
 "mfg": "Formula",
 "model": "high-flange track",
 "position": "Front",
@@ -1888,9 +2476,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "275 g"
 },
 {
+"id": 131,
 "mfg": "Formula",
 "model": "high-flange track",
 "position": "Rear",
@@ -1903,9 +2493,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "330 g"
 },
 {
+"id": 1215,
 "mfg": "Formula",
 "model": "ICE trike rear hub",
 "position": "Rear",
@@ -1921,6 +2513,7 @@
 "weight": "426 g"
 },
 {
+"id": 299,
 "mfg": "Hadley",
 "model": "600100",
 "position": "Front",
@@ -1933,9 +2526,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 33.5,
 "midFlangeOffset": 5.8,
+"holeDia": 2.6,
 "weight": "335 g"
 },
 {
+"id": 298,
 "mfg": "Hadley",
 "model": "600135",
 "position": "Rear",
@@ -1948,9 +2543,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 19.5,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 570,
 "mfg": "Hadley",
 "model": "H700110",
 "position": "Front",
@@ -1963,9 +2560,11 @@
 "flangeOffL": 27.5,
 "flangeOffR": 35.3,
 "midFlangeOffset": 3.9,
+"holeDia": 2.7,
 "weight": "207 g"
 },
 {
+"id": 500,
 "mfg": "Hadley",
 "model": "H701148",
 "position": "Rear",
@@ -1978,9 +2577,11 @@
 "flangeOffL": 37.0,
 "flangeOffR": 23.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "360 g"
 },
 {
+"id": 565,
 "mfg": "Halo",
 "model": "Spin Doctor",
 "position": "Rear",
@@ -1993,9 +2594,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
 "weight": "473 g"
 },
 {
+"id": 220,
 "mfg": "Handsome Cycles",
 "model": "Bogart coaster brake",
 "position": "Rear",
@@ -2008,9 +2611,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": -1.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 1232,
 "mfg": "Handsome Cycles",
 "model": "Route 32",
 "position": "Front",
@@ -2026,6 +2631,7 @@
 "weight": "120 g"
 },
 {
+"id": 1233,
 "mfg": "Handsome Cycles",
 "model": "Route 32",
 "position": "Rear",
@@ -2038,9 +2644,11 @@
 "flangeOffL": 37.2,
 "flangeOffR": 14.3,
 "midFlangeOffset": -11.5,
+"holeDia": 2.6,
 "weight": "320 g"
 },
 {
+"id": 304,
 "mfg": "HED",
 "model": "Brick House",
 "position": "Front",
@@ -2053,9 +2661,11 @@
 "flangeOffL": 43.5,
 "flangeOffR": 58.0,
 "midFlangeOffset": 7.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 361,
 "mfg": "Hope",
 "model": "Fatsno Pro 4",
 "position": "Front",
@@ -2068,9 +2678,11 @@
 "flangeOffL": 45.0,
 "flangeOffR": 46.0,
 "midFlangeOffset": 0.5,
+"holeDia": 2.6,
 "weight": "255 g"
 },
 {
+"id": 196,
 "mfg": "Hope",
 "model": "Pro 2 disc",
 "position": "Front",
@@ -2083,9 +2695,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 6.5,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 195,
 "mfg": "Hope",
 "model": "Pro 2 disc",
 "position": "Rear",
@@ -2098,9 +2712,11 @@
 "flangeOffL": 30.5,
 "flangeOffR": 19.5,
 "midFlangeOffset": -5.5,
+"holeDia": 2.5,
 "weight": "295 g"
 },
 {
+"id": 289,
 "mfg": "Hope",
 "model": "Pro 2 EVO Fatsno",
 "position": "Front",
@@ -2113,9 +2729,11 @@
 "flangeOffL": 45.5,
 "flangeOffR": 47.0,
 "midFlangeOffset": 0.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 240,
 "mfg": "Hope",
 "model": "Pro 2 Evo Fatsno",
 "position": "Rear",
@@ -2128,9 +2746,11 @@
 "flangeOffL": 44.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": -2.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 277,
 "mfg": "Hope",
 "model": "Pro 2 evo Fatsno",
 "position": "Rear",
@@ -2143,9 +2763,11 @@
 "flangeOffL": 45.0,
 "flangeOffR": 37.0,
 "midFlangeOffset": -4.0,
+"holeDia": 2.5,
 "weight": "344 g"
 },
 {
+"id": 290,
 "mfg": "Hope",
 "model": "Pro 2 EVO Fatsno",
 "position": "Rear",
@@ -2158,9 +2780,11 @@
 "flangeOffL": 55.0,
 "flangeOffR": 46.0,
 "midFlangeOffset": -4.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 241,
 "mfg": "Hope",
 "model": "Pro 2 Evo Fatsno (rear disc offset)",
 "position": "Front",
@@ -2173,9 +2797,12 @@
 "flangeOffL": 32.9,
 "flangeOffR": 38.4,
 "midFlangeOffset": 2.8,
+"holeDia": 2.6,
+"note": "About 2012, before Hope marked hubs FDS/RDS. The FDS entry differs; check yours.",
 "weight": "0 g"
 },
 {
+"id": 283,
 "mfg": "Hope",
 "model": "Pro 2 Evo Fatsno FDS (front disc offset)",
 "position": "Front",
@@ -2188,9 +2815,11 @@
 "flangeOffL": 37.5,
 "flangeOffR": 38.5,
 "midFlangeOffset": 0.5,
+"holeDia": 2.6,
 "weight": "253 g"
 },
 {
+"id": 291,
 "mfg": "Hope",
 "model": "Pro 2 EVO front Boost 110x15",
 "position": "Front",
@@ -2203,9 +2832,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 4.0,
+"holeDia": 2.6,
 "weight": "187 g"
 },
 {
+"id": 210,
 "mfg": "Hope",
 "model": "Pro 2 Evo SS/Trials",
 "position": "Rear",
@@ -2218,9 +2849,11 @@
 "flangeOffL": 31.8,
 "flangeOffR": 31.8,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "462 g"
 },
 {
+"id": 735,
 "mfg": "Hope",
 "model": "Pro 3 Mono",
 "position": "Rear",
@@ -2233,9 +2866,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 17.5,
 "midFlangeOffset": -9.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 718,
 "mfg": "Hope",
 "model": "Pro 3 Mono (Mono RS)",
 "position": "Front",
@@ -2248,9 +2883,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "115 g"
 },
 {
+"id": 319,
 "mfg": "Hope",
 "model": "Pro 4",
 "position": "Front",
@@ -2263,9 +2900,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 6.5,
+"holeDia": 2.6,
 "weight": "181 g"
 },
 {
+"id": 672,
 "mfg": "Hope",
 "model": "Pro 4",
 "position": "Rear",
@@ -2281,6 +2920,7 @@
 "weight": "311 g"
 },
 {
+"id": 686,
 "mfg": "Hope",
 "model": "Pro 4",
 "position": "Rear",
@@ -2293,9 +2933,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 26.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 321,
 "mfg": "Hope",
 "model": "Pro 4 135/142",
 "position": "Rear",
@@ -2308,9 +2950,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "300 g"
 },
 {
+"id": 542,
 "mfg": "Hope",
 "model": "Pro 4 32h 3x",
 "position": "Front",
@@ -2323,10 +2967,12 @@
 "flangeOffL": 18.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 7.5,
+"note": "Laced 3× only. Freespoke lists spoke offsets of 1.7 L / 0.4 R from Hope’s sheet; check their sign convention with Hope before using them.",
 "weight": "0 g",
 "spokes": "sp"
 },
 {
+"id": 318,
 "mfg": "Hope",
 "model": "Pro 4 Boost",
 "position": "Front",
@@ -2339,9 +2985,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 4.0,
+"holeDia": 2.6,
 "weight": "188 g"
 },
 {
+"id": 320,
 "mfg": "Hope",
 "model": "Pro 4 Boost",
 "position": "Rear",
@@ -2354,9 +3002,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 22.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "311 g"
 },
 {
+"id": 737,
 "mfg": "Hope",
 "model": "Pro 4 DH 150/157",
 "position": "Rear",
@@ -2369,9 +3019,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.8,
 "midFlangeOffset": 0.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 444,
 "mfg": "Hope",
 "model": "Pro 4 Fatsno",
 "position": "Rear",
@@ -2384,9 +3036,11 @@
 "flangeOffL": 55.0,
 "flangeOffR": 47.0,
 "midFlangeOffset": -4.0,
+"holeDia": 2.6,
 "weight": "400 g"
 },
 {
+"id": 591,
 "mfg": "Hope",
 "model": "Pro 4 SS/Trials",
 "position": "Rear",
@@ -2399,9 +3053,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "465 g"
 },
 {
+"id": 322,
 "mfg": "Hope",
 "model": "Pro 4 Trials/Single Speed",
 "position": "Rear",
@@ -2414,9 +3070,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "465 g"
 },
 {
+"id": 246,
 "mfg": "Hope",
 "model": "PRO II",
 "position": "Front",
@@ -2429,9 +3087,12 @@
 "flangeOffL": 20.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 6.5,
+"holeDia": 2.6,
+"note": "From Hope literature, unverified.",
 "weight": "0 g"
 },
 {
+"id": 243,
 "mfg": "Hope",
 "model": "PRO II",
 "position": "Rear",
@@ -2444,9 +3105,12 @@
 "flangeOffL": 33.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
+"note": "From Hope literature, unverified.",
 "weight": "0 g"
 },
 {
+"id": 245,
 "mfg": "Hope",
 "model": "PRO II",
 "position": "Rear",
@@ -2462,6 +3126,7 @@
 "weight": "0 g"
 },
 {
+"id": 244,
 "mfg": "Hope",
 "model": "PRO II single speed",
 "position": "Rear",
@@ -2474,9 +3139,12 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"note": "From Hope literature, unverified.",
 "weight": "0 g"
 },
 {
+"id": 247,
 "mfg": "Hope",
 "model": "PRO III SP 6B",
 "position": "Front",
@@ -2489,10 +3157,13 @@
 "flangeOffL": 18.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
+"note": "From Hope literature, unverified.",
 "weight": "0 g",
 "spokes": "sp"
 },
 {
+"id": 248,
 "mfg": "Hope",
 "model": "PRO III SP 6B",
 "position": "Rear",
@@ -2505,10 +3176,13 @@
 "flangeOffL": 32.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
+"note": "From Hope literature, unverified.",
 "weight": "0 g",
 "spokes": "sp"
 },
 {
+"id": 572,
 "mfg": "Hope",
 "model": "RS4",
 "position": "Front",
@@ -2524,6 +3198,7 @@
 "weight": "135 g"
 },
 {
+"id": 504,
 "mfg": "Hope",
 "model": "RS4",
 "position": "Rear",
@@ -2536,9 +3211,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 16.5,
 "midFlangeOffset": -9.0,
+"holeDia": 2.6,
 "weight": "262 g"
 },
 {
+"id": 506,
 "mfg": "Hope",
 "model": "RS4 Center Lock",
 "position": "Rear",
@@ -2551,9 +3228,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "272 g"
 },
 {
+"id": 505,
 "mfg": "Hope",
 "model": "RS4 CL",
 "position": "Front",
@@ -2566,9 +3245,11 @@
 "flangeOffL": 21.7,
 "flangeOffR": 32.7,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
 "weight": "126 g"
 },
 {
+"id": 287,
 "mfg": "Industry Nine",
 "model": "Classic CX Disc",
 "position": "Front",
@@ -2581,9 +3262,11 @@
 "flangeOffL": 21.2,
 "flangeOffR": 36.4,
 "midFlangeOffset": 7.6,
+"holeDia": 2.6,
 "weight": "124 g"
 },
 {
+"id": 286,
 "mfg": "Industry Nine",
 "model": "Classic CX Disc",
 "position": "Rear",
@@ -2596,9 +3279,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 20.5,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "255 g"
 },
 {
+"id": 75,
 "mfg": "Industry Nine",
 "model": "Classic front",
 "position": "Front",
@@ -2611,9 +3296,11 @@
 "flangeOffL": 22.7,
 "flangeOffR": 38.2,
 "midFlangeOffset": 7.8,
+"holeDia": 2.5,
 "weight": "180 g"
 },
 {
+"id": 74,
 "mfg": "Industry Nine",
 "model": "Classic rear",
 "position": "Rear",
@@ -2626,9 +3313,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 21.9,
 "midFlangeOffset": -6.3,
+"holeDia": 2.5,
 "weight": "360 g"
 },
 {
+"id": 76,
 "mfg": "Industry Nine",
 "model": "DH 150",
 "position": "Rear",
@@ -2641,9 +3330,11 @@
 "flangeOffL": 30.8,
 "flangeOffR": 28.7,
 "midFlangeOffset": -1.1,
+"holeDia": 2.5,
 "weight": "390 g"
 },
 {
+"id": 677,
 "mfg": "Industry Nine",
 "model": "Hydra Boost SingleSpeed",
 "position": "Rear",
@@ -2656,9 +3347,11 @@
 "flangeOffL": 38.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": 0.5,
+"holeDia": 2.6,
 "weight": "275 g"
 },
 {
+"id": 654,
 "mfg": "Industry Nine",
 "model": "Hydra Classic",
 "position": "Rear",
@@ -2671,9 +3364,11 @@
 "flangeOffL": 38.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 525,
 "mfg": "Industry Nine",
 "model": "Hydra Classic Mountain 6 Bolt",
 "position": "Rear",
@@ -2686,9 +3381,11 @@
 "flangeOffL": 38.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "268 g"
 },
 {
+"id": 77,
 "mfg": "Industry Nine",
 "model": "Singlespeed",
 "position": "Rear",
@@ -2701,9 +3398,11 @@
 "flangeOffL": 36.8,
 "flangeOffR": 37.3,
 "midFlangeOffset": 0.3,
+"holeDia": 2.5,
 "weight": "360 g"
 },
 {
+"id": 356,
 "mfg": "Industry Nine",
 "model": "Torch Classic",
 "position": "Front",
@@ -2716,9 +3415,45 @@
 "flangeOffL": 26.8,
 "flangeOffR": 42.3,
 "midFlangeOffset": 7.8,
+"holeDia": 2.6,
 "weight": "135 g"
 },
 {
+"id": 366,
+"mfg": "Industry Nine",
+"model": "Torch Classic",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 1 (SS, <27mm)",
+"flangeDiaL": 58.4,
+"flangeDiaR": 60.4,
+"flangeOffL": 34.4,
+"flangeOffR": 36.2,
+"midFlangeOffset": 0.9,
+"holeDia": 2.6,
+"weight": "0 g"
+},
+{
+"id": 358,
+"mfg": "Industry Nine",
+"model": "Torch Classic",
+"position": "Rear",
+"oln": 142,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 57.9,
+"flangeDiaR": 60.4,
+"flangeOffL": 34.6,
+"flangeOffR": 21.4,
+"midFlangeOffset": -6.6,
+"holeDia": 2.6,
+"weight": "0 g"
+},
+{
+"id": 357,
 "mfg": "Industry Nine",
 "model": "Torch Classic",
 "position": "Rear",
@@ -2731,9 +3466,11 @@
 "flangeOffL": 39.0,
 "flangeOffR": 24.0,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
 "weight": "265 g"
 },
 {
+"id": 364,
 "mfg": "Industry Nine",
 "model": "Torch Classic Fat Bike",
 "position": "Front",
@@ -2746,9 +3483,11 @@
 "flangeOffL": 46.8,
 "flangeOffR": 47.4,
 "midFlangeOffset": 0.3,
+"holeDia": 2.6,
 "weight": "190 g"
 },
 {
+"id": 590,
 "mfg": "Industry Nine",
 "model": "Torch Classic Road Disc CL Rear",
 "position": "Rear",
@@ -2761,9 +3500,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
 "weight": "235 g"
 },
 {
+"id": 712,
 "mfg": "Jones",
 "model": "135/142-F",
 "position": "Front",
@@ -2776,9 +3517,11 @@
 "flangeOffL": 41.0,
 "flangeOffR": 41.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 711,
 "mfg": "Jones",
 "model": "150-F",
 "position": "Front",
@@ -2791,9 +3534,11 @@
 "flangeOffL": 47.0,
 "flangeOffR": 47.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "211 g"
 },
 {
+"id": 568,
 "mfg": "Joytech",
 "model": "A165DSE",
 "position": "Front",
@@ -2809,6 +3554,7 @@
 "weight": "239 g"
 },
 {
+"id": 569,
 "mfg": "Joytech",
 "model": "A166DSE",
 "position": "Rear",
@@ -2821,9 +3567,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "428 g"
 },
 {
+"id": 425,
 "mfg": "Joytech",
 "model": "D342TSE",
 "position": "Rear",
@@ -2836,9 +3584,11 @@
 "flangeOffL": 34.6,
 "flangeOffR": 20.8,
 "midFlangeOffset": -6.9,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 260,
 "mfg": "Joytech",
 "model": "singlespeed hub",
 "position": "Rear",
@@ -2851,9 +3601,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": -0.5,
+"holeDia": 2.7,
 "weight": "442 g"
 },
 {
+"id": 497,
 "mfg": "Koozer",
 "model": "XM490",
 "position": "Front",
@@ -2866,9 +3618,11 @@
 "flangeOffL": 21.2,
 "flangeOffR": 36.8,
 "midFlangeOffset": 7.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 496,
 "mfg": "Koozer",
 "model": "XM490",
 "position": "Rear",
@@ -2881,9 +3635,11 @@
 "flangeOffL": 34.7,
 "flangeOffR": 22.0,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "300 g"
 },
 {
+"id": 728,
 "mfg": "Level Components",
 "model": "Highest Flange",
 "position": "Front",
@@ -2899,6 +3655,7 @@
 "weight": "337 g"
 },
 {
+"id": 727,
 "mfg": "Level Components",
 "model": "Highest Flange",
 "position": "Rear",
@@ -2914,6 +3671,7 @@
 "weight": "408 g"
 },
 {
+"id": 453,
 "mfg": "Linus",
 "model": "Altair",
 "position": "Rear",
@@ -2926,9 +3684,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 19.5,
 "midFlangeOffset": -3.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 309,
 "mfg": "Linus",
 "model": "OEM front hub",
 "position": "Front",
@@ -2941,9 +3701,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "0 g"
 },
 {
+"id": 430,
 "mfg": "Magura",
 "model": "Pro",
 "position": "Front",
@@ -2956,9 +3718,11 @@
 "flangeOffL": 20.4,
 "flangeOffR": 34.0,
 "midFlangeOffset": 6.8,
+"holeDia": 2.6,
 "weight": "166 g"
 },
 {
+"id": 327,
 "mfg": "Marin",
 "model": "Pine Mountain QR boost front",
 "position": "Front",
@@ -2971,9 +3735,11 @@
 "flangeOffL": 27.2,
 "flangeOffR": 41.0,
 "midFlangeOffset": 6.9,
+"holeDia": 2.6,
 "weight": "268 g"
 },
 {
+"id": 79,
 "mfg": "Miche",
 "model": "Primato high-flange",
 "position": "Front",
@@ -2986,9 +3752,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "240 g"
 },
 {
+"id": 80,
 "mfg": "Miche",
 "model": "Primato high-flange",
 "position": "Rear",
@@ -3001,9 +3769,28 @@
 "flangeOffL": 32.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "346 g"
 },
 {
+"id": 78,
+"mfg": "Miche",
+"model": "Primato high-flange",
+"position": "Rear",
+"oln": 120,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, fixed (1.37x24)",
+"flangeDiaL": 60.0,
+"flangeDiaR": 60.0,
+"flangeOffL": 44.0,
+"flangeOffR": 31.0,
+"midFlangeOffset": -6.5,
+"holeDia": 2.5,
+"weight": "346 g"
+},
+{
+"id": 398,
 "mfg": "Miche",
 "model": "Primato low-flange",
 "position": "Front",
@@ -3016,9 +3803,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 399,
 "mfg": "Miche",
 "model": "Primato low-flange",
 "position": "Rear",
@@ -3031,9 +3820,11 @@
 "flangeOffL": 45.0,
 "flangeOffR": 30.5,
 "midFlangeOffset": -7.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 573,
 "mfg": "Miche",
 "model": "Primato Syntesi",
 "position": "Front",
@@ -3046,9 +3837,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 33.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "133 g"
 },
 {
+"id": 462,
 "mfg": "Miche",
 "model": "Primato Syntesi",
 "position": "Rear",
@@ -3061,9 +3854,11 @@
 "flangeOffL": 38.7,
 "flangeOffR": 16.1,
 "midFlangeOffset": -11.3,
+"holeDia": 2.6,
 "weight": "280 g"
 },
 {
+"id": 617,
 "mfg": "Miche",
 "model": "Race DX",
 "position": "Front",
@@ -3076,9 +3871,11 @@
 "flangeOffL": 21.0,
 "flangeOffR": 36.5,
 "midFlangeOffset": 7.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 618,
 "mfg": "Miche",
 "model": "Race DX",
 "position": "Rear",
@@ -3091,9 +3888,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 19.5,
 "midFlangeOffset": -7.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 461,
 "mfg": "Novatec",
 "model": "A165SBT track",
 "position": "Front",
@@ -3106,9 +3905,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "197 g"
 },
 {
+"id": 567,
 "mfg": "Novatec",
 "model": "A171",
 "position": "Front",
@@ -3121,9 +3922,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 36.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "107 g"
 },
 {
+"id": 509,
 "mfg": "Novatec",
 "model": "A186SBT",
 "position": "Rear",
@@ -3136,9 +3939,11 @@
 "flangeOffL": 29.5,
 "flangeOffR": 29.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "233 g"
 },
 {
+"id": 616,
 "mfg": "Novatec",
 "model": "A291SB-SL",
 "position": "Front",
@@ -3151,9 +3956,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "60 g"
 },
 {
+"id": 841,
 "mfg": "Novatec",
 "model": "D041SB-15",
 "position": "Front",
@@ -3166,9 +3973,12 @@
 "flangeOffL": 22.0,
 "flangeOffR": 36.5,
 "midFlangeOffset": 7.3,
+"holeDia": 2.6,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "194 g"
 },
 {
+"id": 531,
 "mfg": "Novatec",
 "model": "D102SB",
 "position": "Rear",
@@ -3181,9 +3991,11 @@
 "flangeOffL": 37.3,
 "flangeOffR": 37.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "350 g"
 },
 {
+"id": 330,
 "mfg": "Novatec",
 "model": "D201SB-15",
 "position": "Front",
@@ -3196,9 +4008,11 @@
 "flangeOffL": 46.7,
 "flangeOffR": 46.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 329,
 "mfg": "Novatec",
 "model": "D202SB",
 "position": "Rear",
@@ -3211,9 +4025,11 @@
 "flangeOffL": 47.3,
 "flangeOffR": 47.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "366 g"
 },
 {
+"id": 378,
 "mfg": "Novatec",
 "model": "D352SB",
 "position": "Rear",
@@ -3226,9 +4042,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 18.6,
 "midFlangeOffset": -7.5,
+"holeDia": 2.3,
 "weight": "1 g"
 },
 {
+"id": 592,
 "mfg": "Novatec",
 "model": "D771SB (D781SB)",
 "position": "Front",
@@ -3241,9 +4059,11 @@
 "flangeOffL": 22.1,
 "flangeOffR": 36.5,
 "midFlangeOffset": 7.2,
+"holeDia": 2.6,
 "weight": "160 g"
 },
 {
+"id": 593,
 "mfg": "Novatec",
 "model": "D772SB (D782SB)",
 "position": "Rear",
@@ -3256,9 +4076,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 18.8,
 "midFlangeOffset": -7.8,
+"holeDia": 2.6,
 "weight": "279 g"
 },
 {
+"id": 588,
 "mfg": "Novatec",
 "model": "D791SB-B15",
 "position": "Front",
@@ -3271,9 +4093,27 @@
 "flangeOffL": 26.8,
 "flangeOffR": 41.2,
 "midFlangeOffset": 7.2,
+"holeDia": 2.6,
 "weight": "153 g"
 },
 {
+"id": 1640,
+"mfg": "Novatec",
+"model": "DS042B",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 34.5,
+"flangeOffR": 19.5,
+"midFlangeOffset": -7.5,
+"weight": "0 g"
+},
+{
+"id": 615,
 "mfg": "Novatec",
 "model": "F482SB-SL-11S (F482SB-AA-11S)",
 "position": "Rear",
@@ -3286,9 +4126,11 @@
 "flangeOffL": 36.8,
 "flangeOffR": 16.4,
 "midFlangeOffset": -10.2,
+"holeDia": 2.6,
 "weight": "228 g"
 },
 {
+"id": 604,
 "mfg": "Nukeproof",
 "model": "Neutron",
 "position": "Front",
@@ -3301,9 +4143,11 @@
 "flangeOffL": 23.3,
 "flangeOffR": 38.7,
 "midFlangeOffset": 7.7,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 701,
 "mfg": "Nukeproof",
 "model": "Neutron",
 "position": "Front",
@@ -3316,9 +4160,28 @@
 "flangeOffL": 28.6,
 "flangeOffR": 43.0,
 "midFlangeOffset": 7.2,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 702,
+"mfg": "Nukeproof",
+"model": "Neutron",
+"position": "Front",
+"oln": 110,
+"axle": "20mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 45.0,
+"flangeOffL": 24.2,
+"flangeOffR": 36.2,
+"midFlangeOffset": 6.0,
+"holeDia": 2.6,
+"weight": "0 g"
+},
+{
+"id": 703,
 "mfg": "Nukeproof",
 "model": "Neutron",
 "position": "Rear",
@@ -3331,9 +4194,11 @@
 "flangeOffL": 35.6,
 "flangeOffR": 20.8,
 "midFlangeOffset": -7.4,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 704,
 "mfg": "Nukeproof",
 "model": "Neutron",
 "position": "Rear",
@@ -3349,6 +4214,7 @@
 "weight": "0 g"
 },
 {
+"id": 705,
 "mfg": "Nukeproof",
 "model": "Neutron",
 "position": "Rear",
@@ -3364,6 +4230,7 @@
 "weight": "0 g"
 },
 {
+"id": 199,
 "mfg": "NuVinci",
 "model": "N171",
 "position": "Rear",
@@ -3376,9 +4243,12 @@
 "flangeOffL": 25.6,
 "flangeOffR": 25.2,
 "midFlangeOffset": -0.2,
+"holeDia": 2.9,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "3850 g"
 },
 {
+"id": 198,
 "mfg": "NuVinci",
 "model": "N330/N360/N380",
 "position": "Rear",
@@ -3391,9 +4261,11 @@
 "flangeOffL": 26.0,
 "flangeOffR": 26.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.9,
 "weight": "2450 g"
 },
 {
+"id": 362,
 "mfg": "Onyx",
 "model": "FAT ISO 150/15",
 "position": "Front",
@@ -3406,9 +4278,11 @@
 "flangeOffL": 44.1,
 "flangeOffR": 44.1,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "278 g"
 },
 {
+"id": 801,
 "mfg": "Onyx",
 "model": "FAT ISO XD 177/12",
 "position": "Rear",
@@ -3421,9 +4295,11 @@
 "flangeOffL": 43.3,
 "flangeOffR": 37.4,
 "midFlangeOffset": -3.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 802,
 "mfg": "Onyx",
 "model": "MTB BOOST CL XD 148/12",
 "position": "Rear",
@@ -3436,9 +4312,11 @@
 "flangeOffL": 36.9,
 "flangeOffR": 22.9,
 "midFlangeOffset": -7.0,
+"holeDia": 2.4,
 "weight": "448 g"
 },
 {
+"id": 349,
 "mfg": "Onyx",
 "model": "MTB BOOST ISO XD 148/12",
 "position": "Rear",
@@ -3451,9 +4329,11 @@
 "flangeOffL": 36.9,
 "flangeOffR": 24.2,
 "midFlangeOffset": -6.4,
+"holeDia": 2.4,
 "weight": "470 g"
 },
 {
+"id": 315,
 "mfg": "Onyx",
 "model": "MTB CL HG 135/QR",
 "position": "Rear",
@@ -3466,9 +4346,11 @@
 "flangeOffL": 33.9,
 "flangeOffR": 19.9,
 "midFlangeOffset": -7.0,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 637,
 "mfg": "Onyx",
 "model": "Vesper MTB BOOST CL 110/15",
 "position": "Front",
@@ -3481,9 +4363,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 42.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 636,
 "mfg": "Onyx",
 "model": "Vesper MTB BOOST CL XDR 148/12",
 "position": "Rear",
@@ -3496,9 +4380,11 @@
 "flangeOffL": 36.9,
 "flangeOffR": 22.5,
 "midFlangeOffset": -7.2,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 518,
 "mfg": "Onyx",
 "model": "Vesper MTB BOOST ISO 110/15",
 "position": "Front",
@@ -3511,9 +4397,11 @@
 "flangeOffL": 26.8,
 "flangeOffR": 42.3,
 "midFlangeOffset": 7.8,
+"holeDia": 2.6,
 "weight": "177 g"
 },
 {
+"id": 517,
 "mfg": "Onyx",
 "model": "Vesper MTB BOOST ISO XDR 148/12",
 "position": "Rear",
@@ -3526,9 +4414,11 @@
 "flangeOffL": 35.7,
 "flangeOffR": 22.5,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
 "weight": "410 g"
 },
 {
+"id": 594,
 "mfg": "Paul Components",
 "model": "15mm Boost Disk Fhub",
 "position": "Front",
@@ -3541,9 +4431,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 38.5,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "180 g"
 },
 {
+"id": 363,
 "mfg": "Paul Components",
 "model": "Disc FHUB",
 "position": "Front",
@@ -3556,9 +4448,11 @@
 "flangeOffL": 24.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 5.0,
+"holeDia": 2.6,
 "weight": "198 g"
 },
 {
+"id": 82,
 "mfg": "Paul Components",
 "model": "Disk FHUB",
 "position": "Front",
@@ -3571,9 +4465,11 @@
 "flangeOffL": 24.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 4.0,
+"holeDia": 2.5,
 "weight": "180 g"
 },
 {
+"id": 83,
 "mfg": "Paul Components",
 "model": "Disk WHUB",
 "position": "Front",
@@ -3586,9 +4482,11 @@
 "flangeOffL": 41.0,
 "flangeOffR": 41.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "210 g"
 },
 {
+"id": 85,
 "mfg": "Paul Components",
 "model": "Disk WORD",
 "position": "Rear",
@@ -3604,6 +4502,7 @@
 "weight": "280 g"
 },
 {
+"id": 81,
 "mfg": "Paul Components",
 "model": "FHUB",
 "position": "Front",
@@ -3616,9 +4515,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 36.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "128 g"
 },
 {
+"id": 86,
 "mfg": "Paul Components",
 "model": "Fixed/Disk WORD",
 "position": "Rear",
@@ -3631,9 +4532,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "324 g"
 },
 {
+"id": 87,
 "mfg": "Paul Components",
 "model": "High Flange Front",
 "position": "Front",
@@ -3649,6 +4552,7 @@
 "weight": "178 g"
 },
 {
+"id": 88,
 "mfg": "Paul Components",
 "model": "High Flange Rear",
 "position": "Rear",
@@ -3661,9 +4565,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "290 g"
 },
 {
+"id": 237,
 "mfg": "Paul Components",
 "model": "RHUB disc",
 "position": "Rear",
@@ -3679,6 +4585,7 @@
 "weight": "0 g"
 },
 {
+"id": 84,
 "mfg": "Paul Components",
 "model": "WORD",
 "position": "Rear",
@@ -3691,9 +4598,11 @@
 "flangeOffL": 39.5,
 "flangeOffR": 39.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "215 g"
 },
 {
+"id": 300,
 "mfg": "Peacock Groove",
 "model": "trike mk1",
 "position": "Rear",
@@ -3706,9 +4615,11 @@
 "flangeOffL": 26.0,
 "flangeOffR": 26.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 390,
 "mfg": "Phil Wood",
 "model": "7spd FW",
 "position": "Rear",
@@ -3721,9 +4632,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -5.5,
+"holeDia": 2.6,
 "weight": "374 g"
 },
 {
+"id": 326,
 "mfg": "Phil Wood",
 "model": "Brompton",
 "position": "Front",
@@ -3739,6 +4652,7 @@
 "weight": "224 g"
 },
 {
+"id": 713,
 "mfg": "Phil Wood",
 "model": "freewheel",
 "position": "Rear",
@@ -3754,6 +4668,7 @@
 "weight": "0 g"
 },
 {
+"id": 135,
 "mfg": "Phil Wood",
 "model": "high-flange track",
 "position": "Front",
@@ -3769,6 +4684,7 @@
 "weight": "225 g"
 },
 {
+"id": 137,
 "mfg": "Phil Wood",
 "model": "high-flange track",
 "position": "Rear",
@@ -3784,6 +4700,24 @@
 "weight": "417 g"
 },
 {
+"id": 136,
+"mfg": "Phil Wood",
+"model": "high-flange track",
+"position": "Rear",
+"oln": 120,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, fixed (1.37x24)",
+"flangeDiaL": 67.0,
+"flangeDiaR": 67.0,
+"flangeOffL": 42.5,
+"flangeOffR": 29.0,
+"midFlangeOffset": -6.8,
+"holeDia": 2.4,
+"weight": "389 g"
+},
+{
+"id": 163,
 "mfg": "Phil Wood",
 "model": "KISS-OFF",
 "position": "Front",
@@ -3796,9 +4730,28 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "330 g"
 },
 {
+"id": 159,
+"mfg": "Phil Wood",
+"model": "KISS-OFF",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "rim brake",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 28.0,
+"flangeOffR": 28.0,
+"midFlangeOffset": 0.0,
+"holeDia": 2.4,
+"weight": "235 g"
+},
+{
+"id": 162,
 "mfg": "Phil Wood",
 "model": "KISS-OFF",
 "position": "Rear",
@@ -3811,9 +4764,45 @@
 "flangeOffL": 36.5,
 "flangeOffR": 36.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "422 g"
 },
 {
+"id": 161,
+"mfg": "Phil Wood",
+"model": "KISS-OFF",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, flip-flop (all combos)",
+"flangeDiaL": 57.8,
+"flangeDiaR": 57.8,
+"flangeOffL": 37.8,
+"flangeOffR": 37.8,
+"midFlangeOffset": 0.0,
+"holeDia": 2.4,
+"weight": "423 g"
+},
+{
+"id": 160,
+"mfg": "Phil Wood",
+"model": "KISS-OFF",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, standard (1.37x24)",
+"flangeDiaL": 57.8,
+"flangeDiaR": 57.8,
+"flangeOffL": 39.3,
+"flangeOffR": 39.3,
+"midFlangeOffset": 0.0,
+"holeDia": 2.4,
+"weight": "420 g"
+},
+{
+"id": 164,
 "mfg": "Phil Wood",
 "model": "low-flange track",
 "position": "Front",
@@ -3826,9 +4815,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "185 g"
 },
 {
+"id": 166,
 "mfg": "Phil Wood",
 "model": "low-flange track",
 "position": "Rear",
@@ -3844,6 +4835,24 @@
 "weight": "377 g"
 },
 {
+"id": 165,
+"mfg": "Phil Wood",
+"model": "low-flange track",
+"position": "Rear",
+"oln": 120,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, fixed (1.37x24)",
+"flangeDiaL": 48.2,
+"flangeDiaR": 48.2,
+"flangeOffL": 44.0,
+"flangeOffR": 30.0,
+"midFlangeOffset": -7.0,
+"holeDia": 2.4,
+"weight": "349 g"
+},
+{
+"id": 151,
 "mfg": "Phil Wood",
 "model": "MTB",
 "position": "Front",
@@ -3859,6 +4868,7 @@
 "weight": "211 g"
 },
 {
+"id": 152,
 "mfg": "Phil Wood",
 "model": "MTB",
 "position": "Rear",
@@ -3871,9 +4881,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.3,
+"holeDia": 2.4,
 "weight": "511 g"
 },
 {
+"id": 154,
 "mfg": "Phil Wood",
 "model": "MTB disc",
 "position": "Front",
@@ -3886,9 +4898,28 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "283 g"
 },
 {
+"id": 153,
+"mfg": "Phil Wood",
+"model": "MTB disc",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 67.0,
+"flangeDiaR": 67.0,
+"flangeOffL": 20.5,
+"flangeOffR": 34.5,
+"midFlangeOffset": 7.0,
+"holeDia": 2.4,
+"weight": "330 g"
+},
+{
+"id": 155,
 "mfg": "Phil Wood",
 "model": "MTB disc",
 "position": "Front",
@@ -3901,9 +4932,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "283 g"
 },
 {
+"id": 156,
 "mfg": "Phil Wood",
 "model": "MTB disc",
 "position": "Front",
@@ -3916,9 +4949,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "283 g"
 },
 {
+"id": 157,
 "mfg": "Phil Wood",
 "model": "MTB disc",
 "position": "Rear",
@@ -3931,9 +4966,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.3,
+"holeDia": 2.4,
 "weight": "549 g"
 },
 {
+"id": 158,
 "mfg": "Phil Wood",
 "model": "MTB disc",
 "position": "Rear",
@@ -3949,6 +4986,7 @@
 "weight": "579 g"
 },
 {
+"id": 145,
 "mfg": "Phil Wood",
 "model": "road/cross",
 "position": "Front",
@@ -3961,9 +4999,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "187 g"
 },
 {
+"id": 146,
 "mfg": "Phil Wood",
 "model": "road/cross",
 "position": "Rear",
@@ -3976,9 +5016,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.3,
+"holeDia": 2.4,
 "weight": "511 g"
 },
 {
+"id": 147,
 "mfg": "Phil Wood",
 "model": "road/cross",
 "position": "Rear",
@@ -3991,9 +5033,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.3,
+"holeDia": 2.4,
 "weight": "518 g"
 },
 {
+"id": 138,
 "mfg": "Phil Wood",
 "model": "tandem cassette drum brake",
 "position": "Rear",
@@ -4006,9 +5050,11 @@
 "flangeOffL": 27.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -2.5,
+"holeDia": 2.4,
 "weight": "523 g"
 },
 {
+"id": 139,
 "mfg": "Phil Wood",
 "model": "tandem cassette drum brake",
 "position": "Rear",
@@ -4021,9 +5067,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "532 g"
 },
 {
+"id": 140,
 "mfg": "Phil Wood",
 "model": "tandem cassette drum brake",
 "position": "Rear",
@@ -4036,9 +5084,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "545 g"
 },
 {
+"id": 143,
 "mfg": "Phil Wood",
 "model": "tandem disc front",
 "position": "Front",
@@ -4051,9 +5101,28 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "283 g"
 },
 {
+"id": 142,
+"mfg": "Phil Wood",
+"model": "tandem disc front",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 54.7,
+"flangeDiaR": 54.7,
+"flangeOffL": 20.5,
+"flangeOffR": 34.5,
+"midFlangeOffset": 7.0,
+"holeDia": 2.4,
+"weight": "330 g"
+},
+{
+"id": 144,
 "mfg": "Phil Wood",
 "model": "tandem disc front",
 "position": "Front",
@@ -4066,9 +5135,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "283 g"
 },
 {
+"id": 141,
 "mfg": "Phil Wood",
 "model": "tandem front",
 "position": "Front",
@@ -4084,6 +5155,7 @@
 "weight": "211 g"
 },
 {
+"id": 148,
 "mfg": "Phil Wood",
 "model": "touring",
 "position": "Front",
@@ -4096,9 +5168,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "211 g"
 },
 {
+"id": 149,
 "mfg": "Phil Wood",
 "model": "touring",
 "position": "Rear",
@@ -4111,9 +5185,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.3,
+"holeDia": 2.4,
 "weight": "510 g"
 },
 {
+"id": 150,
 "mfg": "Phil Wood",
 "model": "touring",
 "position": "Rear",
@@ -4126,9 +5202,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.3,
+"holeDia": 2.4,
 "weight": "518 g"
 },
 {
+"id": 316,
 "mfg": "Phil Wood",
 "model": "touring freewheel",
 "position": "Rear",
@@ -4141,9 +5219,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -5.5,
+"holeDia": 2.7,
 "weight": "316 g"
 },
 {
+"id": 394,
 "mfg": "PMP",
 "model": "Road",
 "position": "Front",
@@ -4156,9 +5236,11 @@
 "flangeOffL": 35.7,
 "flangeOffR": 35.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 395,
 "mfg": "PMP",
 "model": "Road",
 "position": "Rear",
@@ -4171,9 +5253,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 16.0,
 "midFlangeOffset": -10.3,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 522,
 "mfg": "PowerTap",
 "model": "G3 and G3C",
 "position": "Rear",
@@ -4186,9 +5270,11 @@
 "flangeOffL": 38.0,
 "flangeOffR": 17.4,
 "midFlangeOffset": -10.3,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 523,
 "mfg": "PowerTap",
 "model": "Pro MTB Disc",
 "position": "Rear",
@@ -4201,9 +5287,11 @@
 "flangeOffL": 31.3,
 "flangeOffR": 18.5,
 "midFlangeOffset": -6.4,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 256,
 "mfg": "PowerTap",
 "model": "Pro Track",
 "position": "Rear",
@@ -4216,9 +5304,11 @@
 "flangeOffL": 21.5,
 "flangeOffR": 28.0,
 "midFlangeOffset": 3.3,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 521,
 "mfg": "PowerTap",
 "model": "SL+",
 "position": "Rear",
@@ -4231,9 +5321,11 @@
 "flangeOffL": 33.9,
 "flangeOffR": 15.9,
 "midFlangeOffset": -9.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 463,
 "mfg": "Project 321",
 "model": "1.0 Lefty Hub",
 "position": "Front",
@@ -4246,9 +5338,11 @@
 "flangeOffL": 18.4,
 "flangeOffR": 31.6,
 "midFlangeOffset": 6.6,
+"holeDia": 2.5,
 "weight": "114 g"
 },
 {
+"id": 564,
 "mfg": "Project 321",
 "model": "Boost",
 "position": "Front",
@@ -4261,9 +5355,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 2.0,
+"holeDia": 2.5,
 "weight": "181 g"
 },
 {
+"id": 464,
 "mfg": "Project 321",
 "model": "Boost Rear Hub",
 "position": "Rear",
@@ -4276,9 +5372,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 24.0,
 "midFlangeOffset": -5.0,
+"holeDia": 2.5,
 "weight": "282 g"
 },
 {
+"id": 403,
 "mfg": "RaceFace",
 "model": "Vault J412",
 "position": "Front",
@@ -4291,9 +5389,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 32.0,
 "midFlangeOffset": 4.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 404,
 "mfg": "RaceFace",
 "model": "Vault J414",
 "position": "Front",
@@ -4306,9 +5406,11 @@
 "flangeOffL": 27.5,
 "flangeOffR": 37.0,
 "midFlangeOffset": 4.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 405,
 "mfg": "RaceFace",
 "model": "Vault J421",
 "position": "Rear",
@@ -4324,6 +5426,7 @@
 "weight": "0 g"
 },
 {
+"id": 407,
 "mfg": "RaceFace",
 "model": "Vault J422",
 "position": "Rear",
@@ -4336,9 +5439,11 @@
 "flangeOffL": 41.0,
 "flangeOffR": 27.5,
 "midFlangeOffset": -6.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 406,
 "mfg": "RaceFace",
 "model": "Vault J424",
 "position": "Rear",
@@ -4351,9 +5456,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 23.0,
 "midFlangeOffset": -6.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 172,
 "mfg": "Rohloff",
 "model": "Speedhub",
 "position": "Rear",
@@ -4366,9 +5473,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "1825 g"
 },
 {
+"id": 323,
 "mfg": "Rohloff",
 "model": "Speedhub XL",
 "position": "Rear",
@@ -4381,9 +5490,11 @@
 "flangeOffL": 46.5,
 "flangeOffR": 46.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "0 g"
 },
 {
+"id": 324,
 "mfg": "Rohloff",
 "model": "Speedhub XXL",
 "position": "Rear",
@@ -4396,9 +5507,27 @@
 "flangeOffL": 46.5,
 "flangeOffR": 46.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "0 g"
 },
 {
+"id": 1639,
+"mfg": "Salsa",
+"model": "12x148 MTB rear hub",
+"position": "Rear",
+"oln": 148,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 37.0,
+"flangeOffR": 23.5,
+"midFlangeOffset": -6.8,
+"weight": "401 g"
+},
+{
+"id": 281,
 "mfg": "Salsa",
 "model": "Conversion 135/142",
 "position": "Front",
@@ -4411,9 +5540,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 36.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "220 g"
 },
 {
+"id": 288,
 "mfg": "Salsa",
 "model": "Conversion 135/142 **with 150mm Bluto endcaps installed**",
 "position": "Front",
@@ -4426,9 +5557,12 @@
 "flangeOffL": 43.5,
 "flangeOffR": 28.5,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
+"note": "With 150 mm endcaps fitted: the flanges sit 7.5 mm left of centre. Not the native 150 mm hub.",
 "weight": "0 g"
 },
 {
+"id": 284,
 "mfg": "Salsa",
 "model": "Conversion 170/177",
 "position": "Rear",
@@ -4441,9 +5575,11 @@
 "flangeOffL": 44.1,
 "flangeOffR": 37.6,
 "midFlangeOffset": -3.3,
+"holeDia": 2.6,
 "weight": "417 g"
 },
 {
+"id": 325,
 "mfg": "Salsa",
 "model": "Conversion 190/197",
 "position": "Rear",
@@ -4456,9 +5592,11 @@
 "flangeOffL": 54.0,
 "flangeOffR": 47.0,
 "midFlangeOffset": -3.5,
+"holeDia": 2.6,
 "weight": "422 g"
 },
 {
+"id": 285,
 "mfg": "Salsa",
 "model": "Fat Conversion",
 "position": "Front",
@@ -4471,9 +5609,11 @@
 "flangeOffL": 42.0,
 "flangeOffR": 42.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "226 g"
 },
 {
+"id": 214,
 "mfg": "Salsa",
 "model": "Mukluk rear hub",
 "position": "Rear",
@@ -4486,9 +5626,11 @@
 "flangeOffL": 44.0,
 "flangeOffR": 37.0,
 "midFlangeOffset": -3.5,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 259,
 "mfg": "Sanyo",
 "model": "H27 dynamo (Panasonic NWM789)",
 "position": "Front",
@@ -4501,9 +5643,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "560 g"
 },
 {
+"id": 269,
 "mfg": "Sarma",
 "model": "135mm fatbike front",
 "position": "Front",
@@ -4516,9 +5660,11 @@
 "flangeOffL": 35.3,
 "flangeOffR": 47.3,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "250 g"
 },
 {
+"id": 276,
 "mfg": "Sarma",
 "model": "150mm fatbike front",
 "position": "Front",
@@ -4531,9 +5677,11 @@
 "flangeOffL": 43.0,
 "flangeOffR": 55.0,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "265 g"
 },
 {
+"id": 270,
 "mfg": "Sarma",
 "model": "170mm fatbike rear",
 "position": "Rear",
@@ -4546,9 +5694,11 @@
 "flangeOffL": 48.0,
 "flangeOffR": 35.6,
 "midFlangeOffset": -6.2,
+"holeDia": 2.6,
 "weight": "360 g"
 },
 {
+"id": 271,
 "mfg": "Sarma",
 "model": "190mm fatbike rear",
 "position": "Rear",
@@ -4561,9 +5711,11 @@
 "flangeOffL": 58.0,
 "flangeOffR": 45.6,
 "midFlangeOffset": -6.2,
+"holeDia": 2.6,
 "weight": "375 g"
 },
 {
+"id": 409,
 "mfg": "Shimano",
 "model": "105 FH-1050",
 "position": "Rear",
@@ -4576,9 +5728,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 20.0,
 "midFlangeOffset": -7.2,
+"holeDia": 2.6,
 "weight": "333 g"
 },
 {
+"id": 383,
 "mfg": "Shimano",
 "model": "105 FH-1055",
 "position": "Rear",
@@ -4591,9 +5745,11 @@
 "flangeOffL": 36.6,
 "flangeOffR": 17.9,
 "midFlangeOffset": -9.4,
+"holeDia": 2.6,
 "weight": "338 g"
 },
 {
+"id": 89,
 "mfg": "Shimano",
 "model": "105 FH-5600 / FH-5700",
 "position": "Rear",
@@ -4606,9 +5762,11 @@
 "flangeOffL": 37.0,
 "flangeOffR": 18.0,
 "midFlangeOffset": -9.5,
+"holeDia": 2.5,
 "weight": "348 g"
 },
 {
+"id": 313,
 "mfg": "Shimano",
 "model": "105 FH-5800",
 "position": "Rear",
@@ -4621,9 +5779,11 @@
 "flangeOffL": 36.7,
 "flangeOffR": 16.6,
 "midFlangeOffset": -10.1,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 607,
 "mfg": "Shimano",
 "model": "105 FH-R7000",
 "position": "Rear",
@@ -4636,9 +5796,11 @@
 "flangeOffL": 36.7,
 "flangeOffR": 17.2,
 "midFlangeOffset": -9.8,
+"holeDia": 2.4,
 "weight": "368 g"
 },
 {
+"id": 452,
 "mfg": "Shimano",
 "model": "105 FH-R7070",
 "position": "Rear",
@@ -4651,9 +5813,11 @@
 "flangeOffL": 33.8,
 "flangeOffR": 18.9,
 "midFlangeOffset": -7.5,
+"holeDia": 2.6,
 "weight": "364 g"
 },
 {
+"id": 408,
 "mfg": "Shimano",
 "model": "105 HB-1050",
 "position": "Front",
@@ -4666,9 +5830,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "139 g"
 },
 {
+"id": 751,
 "mfg": "Shimano",
 "model": "105 HB-1055",
 "position": "Front",
@@ -4681,9 +5847,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 101,
 "mfg": "Shimano",
 "model": "105 HB-5600",
 "position": "Front",
@@ -4696,9 +5864,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "148 g"
 },
 {
+"id": 203,
 "mfg": "Shimano",
 "model": "105 HB-5700",
 "position": "Front",
@@ -4711,9 +5881,11 @@
 "flangeOffL": 34.2,
 "flangeOffR": 34.2,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 606,
 "mfg": "Shimano",
 "model": "105 HB-R7000",
 "position": "Front",
@@ -4726,9 +5898,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "155 g"
 },
 {
+"id": 459,
 "mfg": "Shimano",
 "model": "105 HB-R7070",
 "position": "Front",
@@ -4741,9 +5915,11 @@
 "flangeOffL": 22.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "165 g"
 },
 {
+"id": 424,
 "mfg": "Shimano",
 "model": "600 FH-6401",
 "position": "Rear",
@@ -4756,9 +5932,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -8.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 423,
 "mfg": "Shimano",
 "model": "600 HB-6400",
 "position": "Front",
@@ -4771,9 +5949,11 @@
 "flangeOffL": 34.7,
 "flangeOffR": 34.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 903,
 "mfg": "Shimano",
 "model": "Acera FH-M290",
 "position": "Rear",
@@ -4786,9 +5966,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 22.0,
 "midFlangeOffset": -5.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 190,
 "mfg": "Shimano",
 "model": "Alfine 11-speed SG-S700, SG-S705, SG-S7001-11, SG-S7051-11",
 "position": "Rear",
@@ -4801,11 +5983,13 @@
 "flangeOffL": 29.5,
 "flangeOffR": 24.0,
 "midFlangeOffset": -2.8,
+"holeDia": 2.9,
 "weight": "1600 g"
 },
 {
+"id": 278,
 "mfg": "Shimano",
-"model": "Alfine DH-S501 and DH-3D72",
+"model": "Alfine DH-S501",
 "position": "Front",
 "oln": 100,
 "axle": "9mm",
@@ -4816,9 +6000,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 28.5,
 "midFlangeOffset": 4.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 391,
 "mfg": "Shimano",
 "model": "Alfine DH-S701 (6v 1.5w)",
 "position": "Front",
@@ -4831,9 +6017,11 @@
 "flangeOffL": 22.4,
 "flangeOffR": 28.6,
 "midFlangeOffset": 3.1,
+"holeDia": 2.6,
 "weight": "432 g"
 },
 {
+"id": 169,
 "mfg": "Shimano",
 "model": "Alfine SG-S7001-8 and SG-S500 (8-spd)",
 "position": "Rear",
@@ -4846,9 +6034,11 @@
 "flangeOffL": 30.9,
 "flangeOffR": 23.6,
 "midFlangeOffset": -3.7,
+"holeDia": 2.9,
 "weight": "1680 g"
 },
 {
+"id": 433,
 "mfg": "Shimano",
 "model": "Capreo FH-F700",
 "position": "Rear",
@@ -4861,9 +6051,12 @@
 "flangeOffL": 35.7,
 "flangeOffR": 19.1,
 "midFlangeOffset": -8.3,
+"holeDia": 2.6,
+"note": "Dimensions found online, unverified.",
 "weight": "0 g"
 },
 {
+"id": 312,
 "mfg": "Shimano",
 "model": "CB-E110",
 "position": "Rear",
@@ -4876,9 +6069,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": 0.0,
+"holeDia": 3.0,
 "weight": "0 g"
 },
 {
+"id": 485,
 "mfg": "Shimano",
 "model": "Claris FH-2400",
 "position": "Rear",
@@ -4891,9 +6086,11 @@
 "flangeOffL": 35.9,
 "flangeOffR": 19.1,
 "midFlangeOffset": -8.4,
+"holeDia": 3.0,
 "weight": "459 g"
 },
 {
+"id": 536,
 "mfg": "Shimano",
 "model": "Claris HB-2400",
 "position": "Front",
@@ -4906,9 +6103,11 @@
 "flangeOffL": 34.2,
 "flangeOffR": 34.2,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "214 g"
 },
 {
+"id": 417,
 "mfg": "Shimano",
 "model": "Deore FH-M475",
 "position": "Rear",
@@ -4921,9 +6120,11 @@
 "flangeOffL": 35.4,
 "flangeOffR": 21.8,
 "midFlangeOffset": -6.8,
+"holeDia": 2.6,
 "weight": "448 g"
 },
 {
+"id": 721,
 "mfg": "Shimano",
 "model": "Deore FH-M510",
 "position": "Rear",
@@ -4936,9 +6137,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 20.0,
 "midFlangeOffset": -7.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 90,
 "mfg": "Shimano",
 "model": "Deore FH-M525",
 "position": "Rear",
@@ -4951,9 +6154,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "512 g"
 },
 {
+"id": 91,
 "mfg": "Shimano",
 "model": "Deore FH-M530",
 "position": "Rear",
@@ -4966,9 +6171,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.3,
+"holeDia": 2.5,
 "weight": "389 g"
 },
 {
+"id": 192,
 "mfg": "Shimano",
 "model": "Deore FH-M590 & FH-T610",
 "position": "Rear",
@@ -4981,9 +6188,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 19.5,
 "midFlangeOffset": -7.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 416,
 "mfg": "Shimano",
 "model": "Deore FH-M6000",
 "position": "Rear",
@@ -4996,9 +6205,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 21.0,
 "midFlangeOffset": -6.0,
+"holeDia": 2.6,
 "weight": "364 g"
 },
 {
+"id": 571,
 "mfg": "Shimano",
 "model": "Deore FH-M618",
 "position": "Rear",
@@ -5011,9 +6222,11 @@
 "flangeOffL": 33.6,
 "flangeOffR": 20.8,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "357 g"
 },
 {
+"id": 722,
 "mfg": "Shimano",
 "model": "Deore HB-M510",
 "position": "Front",
@@ -5026,9 +6239,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 104,
 "mfg": "Shimano",
 "model": "Deore HB-M525A",
 "position": "Front",
@@ -5044,6 +6259,7 @@
 "weight": "250 g"
 },
 {
+"id": 105,
 "mfg": "Shimano",
 "model": "Deore HB-M530",
 "position": "Front",
@@ -5056,9 +6272,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "201 g"
 },
 {
+"id": 193,
 "mfg": "Shimano",
 "model": "Deore HB-M590",
 "position": "Front",
@@ -5071,9 +6289,11 @@
 "flangeOffL": 34.2,
 "flangeOffR": 34.2,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "146 g"
 },
 {
+"id": 652,
 "mfg": "Shimano",
 "model": "Deore HB-M595",
 "position": "Front",
@@ -5086,9 +6306,12 @@
 "flangeOffL": 22.9,
 "flangeOffR": 33.2,
 "midFlangeOffset": 5.2,
+"holeDia": 2.6,
+"note": "User-submitted, unconfirmed.",
 "weight": "192 g"
 },
 {
+"id": 413,
 "mfg": "Shimano",
 "model": "Deore HB-M6000, SLX HB-M7000",
 "position": "Front",
@@ -5101,9 +6324,12 @@
 "flangeOffL": 23.0,
 "flangeOffR": 34.2,
 "midFlangeOffset": 5.6,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "185 g"
 },
 {
+"id": 449,
 "mfg": "Shimano",
 "model": "Deore HB-M6010-B",
 "position": "Front",
@@ -5116,9 +6342,12 @@
 "flangeOffL": 28.2,
 "flangeOffR": 39.0,
 "midFlangeOffset": 5.4,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "0 g"
 },
 {
+"id": 1389,
 "mfg": "Shimano",
 "model": "Deore HB-MT410-B",
 "position": "Front",
@@ -5134,6 +6363,7 @@
 "weight": "171 g"
 },
 {
+"id": 693,
 "mfg": "Shimano",
 "model": "Deore LX DH-T675",
 "position": "Front",
@@ -5146,9 +6376,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 28.5,
 "midFlangeOffset": 4.0,
+"holeDia": 2.6,
 "weight": "559 g"
 },
 {
+"id": 520,
 "mfg": "Shimano",
 "model": "Deore LX FH-M550",
 "position": "Rear",
@@ -5161,9 +6393,12 @@
 "flangeOffL": 32.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -5.0,
+"holeDia": 2.6,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "0 g"
 },
 {
+"id": 102,
 "mfg": "Shimano",
 "model": "Deore LX HB-M580 & HB-T610 & HB-T620",
 "position": "Front",
@@ -5176,9 +6411,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "201 g"
 },
 {
+"id": 388,
 "mfg": "Shimano",
 "model": "Deore LX M570",
 "position": "Rear",
@@ -5191,9 +6428,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 19.7,
 "midFlangeOffset": -8.2,
+"holeDia": 2.6,
 "weight": "368 g"
 },
 {
+"id": 103,
 "mfg": "Shimano",
 "model": "Deore LX M585",
 "position": "Front",
@@ -5206,9 +6445,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 5.0,
+"holeDia": 2.5,
 "weight": "201 g"
 },
 {
+"id": 692,
 "mfg": "Shimano",
 "model": "Deore XT DH-T785",
 "position": "Front",
@@ -5221,9 +6462,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 28.6,
 "midFlangeOffset": 4.1,
+"holeDia": 2.6,
 "weight": "503 g"
 },
 {
+"id": 428,
 "mfg": "Shimano",
 "model": "Deore XT DH-T785-1D",
 "position": "Front",
@@ -5236,9 +6479,11 @@
 "flangeOffL": 22.4,
 "flangeOffR": 28.6,
 "midFlangeOffset": 3.1,
+"holeDia": 2.6,
 "weight": "425 g"
 },
 {
+"id": 445,
 "mfg": "Shimano",
 "model": "Deore XT DH-T8000-3D",
 "position": "Front",
@@ -5251,9 +6496,12 @@
 "flangeOffL": 20.6,
 "flangeOffR": 28.6,
 "midFlangeOffset": 4.0,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "503 g"
 },
 {
+"id": 631,
 "mfg": "Shimano",
 "model": "Deore XT FH-M732",
 "position": "Rear",
@@ -5266,9 +6514,12 @@
 "flangeOffL": 36.5,
 "flangeOffR": 24.5,
 "midFlangeOffset": -6.0,
+"holeDia": 2.6,
+"note": "Spoke-hole diameter is a guess.",
 "weight": "0 g"
 },
 {
+"id": 97,
 "mfg": "Shimano",
 "model": "Deore XT FH-M756",
 "position": "Rear",
@@ -5281,9 +6532,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "422 g"
 },
 {
+"id": 98,
 "mfg": "Shimano",
 "model": "Deore XT FH-M770",
 "position": "Rear",
@@ -5296,9 +6549,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.5,
 "weight": "408 g"
 },
 {
+"id": 191,
 "mfg": "Shimano",
 "model": "Deore XT FH-M775",
 "position": "Rear",
@@ -5311,9 +6566,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "336 g"
 },
 {
+"id": 231,
 "mfg": "Shimano",
 "model": "Deore XT FH-M785",
 "position": "Rear",
@@ -5326,9 +6583,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 20.2,
 "midFlangeOffset": -6.7,
+"holeDia": 2.7,
 "weight": "335 g"
 },
 {
+"id": 472,
 "mfg": "Shimano",
 "model": "Deore XT FH-M8000",
 "position": "Rear",
@@ -5341,9 +6600,12 @@
 "flangeOffL": 34.1,
 "flangeOffR": 20.3,
 "midFlangeOffset": -6.9,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "331 g"
 },
 {
+"id": 344,
 "mfg": "Shimano",
 "model": "Deore XT FH-M8010-B",
 "position": "Rear",
@@ -5356,9 +6618,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 23.7,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "359 g"
 },
 {
+"id": 613,
 "mfg": "Shimano",
 "model": "Deore XT FH-M8110",
 "position": "Rear",
@@ -5371,9 +6635,11 @@
 "flangeOffL": 32.8,
 "flangeOffR": 19.4,
 "midFlangeOffset": -6.7,
+"holeDia": 2.6,
 "weight": "305 g"
 },
 {
+"id": 534,
 "mfg": "Shimano",
 "model": "Deore XT FH-M8110-B",
 "position": "Rear",
@@ -5386,9 +6652,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 22.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.5,
 "weight": "304 g"
 },
 {
+"id": 446,
 "mfg": "Shimano",
 "model": "Deore XT FH-T780",
 "position": "Rear",
@@ -5401,9 +6669,12 @@
 "flangeOffL": 33.8,
 "flangeOffR": 20.6,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "338 g"
 },
 {
+"id": 696,
 "mfg": "Shimano",
 "model": "Deore XT HB-M750",
 "position": "Front",
@@ -5416,9 +6687,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 110,
 "mfg": "Shimano",
 "model": "Deore XT HB-M756",
 "position": "Front",
@@ -5431,9 +6704,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "238 g"
 },
 {
+"id": 111,
 "mfg": "Shimano",
 "model": "Deore XT HB-M770",
 "position": "Front",
@@ -5446,9 +6721,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 33.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "217 g"
 },
 {
+"id": 499,
 "mfg": "Shimano",
 "model": "Deore XT HB-M775",
 "position": "Front",
@@ -5461,9 +6738,12 @@
 "flangeOffL": 24.8,
 "flangeOffR": 35.8,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
+"note": "Submitted dimensions looked wrong and were replaced with a retailer’s; unconfirmed.",
 "weight": "174 g"
 },
 {
+"id": 230,
 "mfg": "Shimano",
 "model": "Deore XT HB-M785",
 "position": "Front",
@@ -5476,9 +6756,11 @@
 "flangeOffL": 22.7,
 "flangeOffR": 34.2,
 "midFlangeOffset": 5.8,
+"holeDia": 2.6,
 "weight": "170 g"
 },
 {
+"id": 662,
 "mfg": "Shimano",
 "model": "Deore XT HB-M8000",
 "position": "Front",
@@ -5491,9 +6773,12 @@
 "flangeOffL": 22.6,
 "flangeOffR": 34.6,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "167 g"
 },
 {
+"id": 448,
 "mfg": "Shimano",
 "model": "Deore XT HB-M8010, SLX HB-M7010, Deore HB-M6010",
 "position": "Front",
@@ -5506,9 +6791,11 @@
 "flangeOffL": 23.3,
 "flangeOffR": 33.9,
 "midFlangeOffset": 5.3,
+"holeDia": 2.6,
 "weight": "155 g"
 },
 {
+"id": 614,
 "mfg": "Shimano",
 "model": "Deore XT HB-M8110",
 "position": "Front",
@@ -5521,9 +6808,11 @@
 "flangeOffL": 22.9,
 "flangeOffR": 34.3,
 "midFlangeOffset": 5.7,
+"holeDia": 2.6,
 "weight": "142 g"
 },
 {
+"id": 481,
 "mfg": "Shimano",
 "model": "Deore XT HB-T780",
 "position": "Front",
@@ -5536,9 +6825,11 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "153 g"
 },
 {
+"id": 527,
 "mfg": "Shimano",
 "model": "DH-3D32-QR",
 "position": "Front",
@@ -5551,9 +6842,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 4.0,
+"holeDia": 2.6,
 "weight": "685 g"
 },
 {
+"id": 612,
 "mfg": "Shimano",
 "model": "DH-3D37-NT",
 "position": "Front",
@@ -5566,9 +6859,27 @@
 "flangeOffL": 20.4,
 "flangeOffR": 27.6,
 "midFlangeOffset": 3.6,
+"holeDia": 2.6,
 "weight": "680 g"
 },
 {
+"id": 1719,
+"mfg": "Shimano",
+"model": "DH-3D72",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "disc, Centerlock",
+"drive": "n/a (front)",
+"flangeDiaL": 70.0,
+"flangeDiaR": 70.0,
+"flangeOffL": 20.0,
+"flangeOffR": 28.5,
+"midFlangeOffset": 4.3,
+"weight": "0 g"
+},
+{
+"id": 227,
 "mfg": "Shimano",
 "model": "DH-3N72",
 "position": "Front",
@@ -5581,9 +6892,11 @@
 "flangeOffL": 28.1,
 "flangeOffR": 28.1,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "560 g"
 },
 {
+"id": 1219,
 "mfg": "Shimano",
 "model": "DH-C6000-2R-N",
 "position": "Front",
@@ -5596,9 +6909,11 @@
 "flangeOffL": 23.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 4.5,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 562,
 "mfg": "Shimano",
 "model": "DH-UR700-3D",
 "position": "Front",
@@ -5611,9 +6926,11 @@
 "flangeOffL": 21.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 3.5,
+"holeDia": 2.6,
 "weight": "476 g"
 },
 {
+"id": 434,
 "mfg": "Shimano",
 "model": "DH-UR705-3D",
 "position": "Front",
@@ -5626,9 +6943,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 3.5,
+"holeDia": 2.6,
 "weight": "477 g"
 },
 {
+"id": 660,
 "mfg": "Shimano",
 "model": "Dura-Ace FH-7700",
 "position": "Rear",
@@ -5641,9 +6960,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 19.7,
 "midFlangeOffset": -7.4,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 92,
 "mfg": "Shimano",
 "model": "Dura-Ace FH-7900",
 "position": "Rear",
@@ -5656,9 +6977,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.0,
+"holeDia": 2.5,
 "weight": "254 g"
 },
 {
+"id": 133,
 "mfg": "Shimano",
 "model": "Dura-Ace HB-7600 track",
 "position": "Front",
@@ -5671,9 +6994,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 34.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.3,
 "weight": "0 g"
 },
 {
+"id": 134,
 "mfg": "Shimano",
 "model": "Dura-Ace HB-7600 track",
 "position": "Rear",
@@ -5686,9 +7011,11 @@
 "flangeOffL": 30.5,
 "flangeOffR": 30.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.3,
 "weight": "0 g"
 },
 {
+"id": 661,
 "mfg": "Shimano",
 "model": "Dura-Ace HB-7700",
 "position": "Front",
@@ -5701,9 +7028,11 @@
 "flangeOffL": 37.0,
 "flangeOffR": 37.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "0 g"
 },
 {
+"id": 106,
 "mfg": "Shimano",
 "model": "DXR MX70",
 "position": "Front",
@@ -5716,9 +7045,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 93,
 "mfg": "Shimano",
 "model": "DXR MX70",
 "position": "Rear",
@@ -5731,9 +7062,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 26.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 173,
 "mfg": "Shimano",
 "model": "Dynamo DH-3N80",
 "position": "Front",
@@ -5746,9 +7079,11 @@
 "flangeOffL": 28.5,
 "flangeOffR": 28.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "486 g"
 },
 {
+"id": 305,
 "mfg": "Shimano",
 "model": "FH-M4050",
 "position": "Rear",
@@ -5761,9 +7096,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 447,
 "mfg": "Shimano",
 "model": "FH-M6010",
 "position": "Rear",
@@ -5776,9 +7113,12 @@
 "flangeOffL": 33.6,
 "flangeOffR": 20.8,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "0 g"
 },
 {
+"id": 450,
 "mfg": "Shimano",
 "model": "FH-M6010-B",
 "position": "Rear",
@@ -5791,9 +7131,12 @@
 "flangeOffL": 36.6,
 "flangeOffR": 23.8,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
+"note": "Offsets derived from Shimano figures assuming 3 mm thick flanges.",
 "weight": "0 g"
 },
 {
+"id": 664,
 "mfg": "Shimano",
 "model": "FH-MT200-B",
 "position": "Rear",
@@ -5806,9 +7149,11 @@
 "flangeOffL": 36.9,
 "flangeOffR": 23.6,
 "midFlangeOffset": -6.7,
+"holeDia": 2.6,
 "weight": "403 g"
 },
 {
+"id": 541,
 "mfg": "Shimano",
 "model": "FH-RM40",
 "position": "Rear",
@@ -5821,9 +7166,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 22.5,
 "midFlangeOffset": -5.3,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 272,
 "mfg": "Shimano",
 "model": "FH-RM40-8",
 "position": "Rear",
@@ -5836,9 +7183,11 @@
 "flangeOffL": 35.8,
 "flangeOffR": 19.8,
 "midFlangeOffset": -8.0,
+"holeDia": 2.6,
 "weight": "373 g"
 },
 {
+"id": 475,
 "mfg": "Shimano",
 "model": "FH-RM65",
 "position": "Rear",
@@ -5851,9 +7200,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 20.4,
 "midFlangeOffset": -6.8,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 488,
 "mfg": "Shimano",
 "model": "FH-RS505",
 "position": "Rear",
@@ -5866,9 +7217,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 17.5,
 "midFlangeOffset": -8.3,
+"holeDia": 2.6,
 "weight": "378 g"
 },
 {
+"id": 221,
 "mfg": "Shimano",
 "model": "HB-M475",
 "position": "Front",
@@ -5881,9 +7234,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 33.2,
 "midFlangeOffset": 5.6,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 236,
 "mfg": "Shimano",
 "model": "HB-M778",
 "position": "Front",
@@ -5896,9 +7251,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 33.5,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 791,
 "mfg": "Shimano",
 "model": "HB-MT900-B",
 "position": "Front",
@@ -5914,6 +7271,7 @@
 "weight": "158 g"
 },
 {
+"id": 495,
 "mfg": "Shimano",
 "model": "HB-RS400",
 "position": "Front",
@@ -5926,9 +7284,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "148 g"
 },
 {
+"id": 1190,
 "mfg": "Shimano",
 "model": "HB-RS770",
 "position": "Front",
@@ -5944,6 +7304,7 @@
 "weight": "127 g"
 },
 {
+"id": 107,
 "mfg": "Shimano",
 "model": "HF08 Tandem",
 "position": "Front",
@@ -5956,9 +7317,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "294 g"
 },
 {
+"id": 94,
 "mfg": "Shimano",
 "model": "HF08 Tandem",
 "position": "Rear",
@@ -5971,9 +7334,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 23.0,
 "midFlangeOffset": -2.5,
+"holeDia": 2.6,
 "weight": "538 g"
 },
 {
+"id": 95,
 "mfg": "Shimano",
 "model": "LX M580",
 "position": "Rear",
@@ -5986,9 +7351,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 17.5,
 "midFlangeOffset": -8.3,
+"holeDia": 2.5,
 "weight": "389 g"
 },
 {
+"id": 1274,
 "mfg": "Shimano",
 "model": "Nexus DH-C6000-3R",
 "position": "Front",
@@ -6004,6 +7371,7 @@
 "weight": "962 g"
 },
 {
+"id": 332,
 "mfg": "Shimano",
 "model": "Nexus Inter 3",
 "position": "Rear",
@@ -6016,9 +7384,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "0 g"
 },
 {
+"id": 526,
 "mfg": "Shimano",
 "model": "Nexus Inter-3 SG-3C41",
 "position": "Rear",
@@ -6031,9 +7401,11 @@
 "flangeOffL": 28.7,
 "flangeOffR": 26.3,
 "midFlangeOffset": -1.2,
+"holeDia": 2.6,
 "weight": "1120 g"
 },
 {
+"id": 432,
 "mfg": "Shimano",
 "model": "Nexus Inter-3 SG-3D55",
 "position": "Rear",
@@ -6046,9 +7418,11 @@
 "flangeOffL": 27.5,
 "flangeOffR": 24.0,
 "midFlangeOffset": -1.8,
+"holeDia": 2.6,
 "weight": "945 g"
 },
 {
+"id": 226,
 "mfg": "Shimano",
 "model": "Nexus Inter-3 SG-3R40",
 "position": "Rear",
@@ -6061,9 +7435,11 @@
 "flangeOffL": 24.5,
 "flangeOffR": 24.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "0 g"
 },
 {
+"id": 167,
 "mfg": "Shimano",
 "model": "Nexus Inter-7",
 "position": "Rear",
@@ -6076,13 +7452,32 @@
 "flangeOffL": 29.5,
 "flangeOffR": 22.0,
 "midFlangeOffset": -3.8,
+"holeDia": 2.8,
 "weight": "1465 g"
 },
 {
+"id": 1825,
+"mfg": "Shimano",
+"model": "Nexus Inter-7 SG-C3001-7C (steel shell)",
+"position": "Rear",
+"oln": 127,
+"axle": "3/8\" (9.5mm)",
+"brake": "coaster brake",
+"drive": "single cog driver",
+"flangeDiaL": 83.6,
+"flangeDiaR": 84.0,
+"flangeOffL": 31.3,
+"flangeOffR": 21.8,
+"midFlangeOffset": -4.8,
+"holeDia": 2.9,
+"weight": "1908 g"
+},
+{
+"id": 168,
 "mfg": "Shimano",
 "model": "Nexus Inter-8",
 "position": "Rear",
-"oln": 132,
+"oln": 132.5,
 "axle": "3/8\" (9.5mm)",
 "brake": "Roller brake",
 "drive": "single cog driver",
@@ -6091,9 +7486,11 @@
 "flangeOffL": 29.3,
 "flangeOffR": 24.5,
 "midFlangeOffset": -2.4,
+"holeDia": 2.6,
 "weight": "1630 g"
 },
 {
+"id": 189,
 "mfg": "Shimano",
 "model": "Nexus NX-30 Dynohub",
 "position": "Front",
@@ -6106,9 +7503,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 1471,
 "mfg": "Shimano",
 "model": "Nexus SG-C7000-5D",
 "position": "Rear",
@@ -6124,6 +7523,7 @@
 "weight": "0 g"
 },
 {
+"id": 386,
 "mfg": "Shimano",
 "model": "RSX FH-A410",
 "position": "Rear",
@@ -6136,9 +7536,11 @@
 "flangeOffL": 35.3,
 "flangeOffR": 19.2,
 "midFlangeOffset": -8.1,
+"holeDia": 2.6,
 "weight": "346 g"
 },
 {
+"id": 228,
 "mfg": "Shimano",
 "model": "SLX FH-M665",
 "position": "Rear",
@@ -6151,9 +7553,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 20.3,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
 "weight": "382 g"
 },
 {
+"id": 258,
 "mfg": "Shimano",
 "model": "SLX FH-M675",
 "position": "Rear",
@@ -6166,9 +7570,11 @@
 "flangeOffL": 32.8,
 "flangeOffR": 20.4,
 "midFlangeOffset": -6.2,
+"holeDia": 2.5,
 "weight": "384 g"
 },
 {
+"id": 347,
 "mfg": "Shimano",
 "model": "SLX FH-M7010-B",
 "position": "Rear",
@@ -6181,9 +7587,11 @@
 "flangeOffL": 36.6,
 "flangeOffR": 23.8,
 "midFlangeOffset": -6.4,
+"holeDia": 2.6,
 "weight": "360 g"
 },
 {
+"id": 229,
 "mfg": "Shimano",
 "model": "SLX HB-M665",
 "position": "Front",
@@ -6196,9 +7604,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 33.8,
 "midFlangeOffset": 5.4,
+"holeDia": 2.6,
 "weight": "195 g"
 },
 {
+"id": 623,
 "mfg": "Shimano",
 "model": "SLX HB-M675",
 "position": "Front",
@@ -6211,9 +7621,11 @@
 "flangeOffL": 23.3,
 "flangeOffR": 33.9,
 "midFlangeOffset": 5.3,
+"holeDia": 2.6,
 "weight": "189 g"
 },
 {
+"id": 508,
 "mfg": "Shimano",
 "model": "SLX HB-M7010-B",
 "position": "Front",
@@ -6226,9 +7638,12 @@
 "flangeOffL": 28.2,
 "flangeOffR": 39.0,
 "midFlangeOffset": 5.4,
+"holeDia": 2.6,
+"note": "Offsets adjusted from Shimano figures to approximate the flange midpoint.",
 "weight": "158 g"
 },
 {
+"id": 1046,
 "mfg": "Shimano",
 "model": "SLX HB-M7110-B",
 "position": "Front",
@@ -6244,6 +7659,7 @@
 "weight": "147 g"
 },
 {
+"id": 384,
 "mfg": "Shimano",
 "model": "STX FH-MC30 Parallax",
 "position": "Rear",
@@ -6256,9 +7672,11 @@
 "flangeOffL": 33.6,
 "flangeOffR": 21.6,
 "midFlangeOffset": -6.0,
+"holeDia": 2.6,
 "weight": "368 g"
 },
 {
+"id": 385,
 "mfg": "Shimano",
 "model": "STX RC FH-MC38A Parallax",
 "position": "Rear",
@@ -6271,9 +7689,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 19.7,
 "midFlangeOffset": -7.7,
+"holeDia": 2.6,
 "weight": "380 g"
 },
 {
+"id": 6,
 "mfg": "Shimano",
 "model": "Tiagra 4500 & 4600",
 "position": "Front",
@@ -6286,9 +7706,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "148 g"
 },
 {
+"id": 5,
 "mfg": "Shimano",
 "model": "Tiagra FH-4500",
 "position": "Rear",
@@ -6301,9 +7723,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 18.5,
 "midFlangeOffset": -8.5,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 96,
 "mfg": "Shimano",
 "model": "Ultegra FH-6600",
 "position": "Rear",
@@ -6316,9 +7740,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 19.0,
 "midFlangeOffset": -8.8,
+"holeDia": 2.5,
 "weight": "347 g"
 },
 {
+"id": 740,
 "mfg": "Shimano",
 "model": "Ultegra FH-6700",
 "position": "Rear",
@@ -6331,9 +7757,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 19.0,
 "midFlangeOffset": -8.8,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 389,
 "mfg": "Shimano",
 "model": "Ultegra FH-6800",
 "position": "Rear",
@@ -6346,9 +7774,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 17.0,
 "midFlangeOffset": -9.8,
+"holeDia": 2.6,
 "weight": "328 g"
 },
 {
+"id": 109,
 "mfg": "Shimano",
 "model": "Ultegra HB-6600",
 "position": "Front",
@@ -6361,9 +7791,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "140 g"
 },
 {
+"id": 750,
 "mfg": "Shimano",
 "model": "Ultegra HB-6700",
 "position": "Front",
@@ -6376,9 +7808,12 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
+"note": "Unconfirmed whether the offset is to the flange midpoint or its outer face.",
 "weight": "0 g"
 },
 {
+"id": 749,
 "mfg": "Shimano",
 "model": "Ultegra HB-6800",
 "position": "Front",
@@ -6391,9 +7826,12 @@
 "flangeOffL": 34.3,
 "flangeOffR": 34.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"note": "Offsets adjusted from Shimano figures to approximate the flange midpoint.",
 "weight": "158 g"
 },
 {
+"id": 1239,
 "mfg": "Shimano",
 "model": "vintage 3 Speed Hub",
 "position": "Rear",
@@ -6406,9 +7844,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 26.0,
 "midFlangeOffset": 0.5,
+"holeDia": 2.8,
 "weight": "1012 g"
 },
 {
+"id": 1517,
 "mfg": "Shimano",
 "model": "XT HB-M8010-B",
 "position": "Front",
@@ -6424,6 +7864,7 @@
 "weight": "158 g"
 },
 {
+"id": 1292,
 "mfg": "Shimano",
 "model": "XT HB-M8110-B",
 "position": "Front",
@@ -6439,6 +7880,7 @@
 "weight": "147 g"
 },
 {
+"id": 668,
 "mfg": "Shimano",
 "model": "XTR FH-M900",
 "position": "Rear",
@@ -6451,9 +7893,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 21.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "372 g"
 },
 {
+"id": 353,
 "mfg": "Shimano",
 "model": "XTR FH-M9010-B",
 "position": "Rear",
@@ -6466,9 +7910,11 @@
 "flangeOffL": 36.7,
 "flangeOffR": 23.5,
 "midFlangeOffset": -6.6,
+"holeDia": 2.6,
 "weight": "277 g"
 },
 {
+"id": 99,
 "mfg": "Shimano",
 "model": "XTR FH-M970",
 "position": "Rear",
@@ -6481,9 +7927,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "276 g"
 },
 {
+"id": 100,
 "mfg": "Shimano",
 "model": "XTR FH-M975",
 "position": "Rear",
@@ -6496,9 +7944,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -6.5,
+"holeDia": 2.5,
 "weight": "270 g"
 },
 {
+"id": 1434,
 "mfg": "Shimano",
 "model": "XTR HB-M9010-B",
 "position": "Front",
@@ -6514,6 +7964,7 @@
 "weight": "155 g"
 },
 {
+"id": 800,
 "mfg": "Shimano",
 "model": "XTR HB-M9110-B",
 "position": "Front",
@@ -6529,6 +7980,7 @@
 "weight": "137 g"
 },
 {
+"id": 112,
 "mfg": "Shimano",
 "model": "XTR HB-M970",
 "position": "Front",
@@ -6541,9 +7993,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 35.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "140 g"
 },
 {
+"id": 113,
 "mfg": "Shimano",
 "model": "XTR HB-M975",
 "position": "Front",
@@ -6556,9 +8010,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 5.5,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 114,
 "mfg": "Shimano",
 "model": "XTR HB-M976, Zee HB-M640",
 "position": "Front",
@@ -6571,9 +8027,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 484,
 "mfg": "Shimano",
 "model": "Zee FH-M648",
 "position": "Rear",
@@ -6586,9 +8044,11 @@
 "flangeOffL": 33.2,
 "flangeOffR": 20.2,
 "midFlangeOffset": -6.5,
+"holeDia": 2.6,
 "weight": "357 g"
 },
 {
+"id": 685,
 "mfg": "Shutter Precision",
 "model": "PD-7",
 "position": "Front",
@@ -6601,9 +8061,11 @@
 "flangeOffL": 23.4,
 "flangeOffR": 23.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "419 g"
 },
 {
+"id": 680,
 "mfg": "Shutter Precision",
 "model": "PD-7 Switchable",
 "position": "Front",
@@ -6616,9 +8078,11 @@
 "flangeOffL": 24.9,
 "flangeOffR": 19.9,
 "midFlangeOffset": -2.5,
+"holeDia": 2.5,
 "weight": "700 g"
 },
 {
+"id": 303,
 "mfg": "Shutter Precision",
 "model": "PD-8",
 "position": "Front",
@@ -6631,9 +8095,11 @@
 "flangeOffL": 23.5,
 "flangeOffR": 23.8,
 "midFlangeOffset": 0.2,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 864,
 "mfg": "Shutter Precision",
 "model": "PD-8X",
 "position": "Front",
@@ -6649,6 +8115,7 @@
 "weight": "465 g"
 },
 {
+"id": 328,
 "mfg": "Shutter Precision",
 "model": "PD-8X-110",
 "position": "Front",
@@ -6661,9 +8128,11 @@
 "flangeOffL": 28.4,
 "flangeOffR": 28.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "475 g"
 },
 {
+"id": 609,
 "mfg": "Shutter Precision",
 "model": "PD-8X-150",
 "position": "Front",
@@ -6676,9 +8145,11 @@
 "flangeOffL": 47.3,
 "flangeOffR": 47.3,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "530 g"
 },
 {
+"id": 774,
 "mfg": "Shutter Precision",
 "model": "PL-7",
 "position": "Front",
@@ -6691,9 +8162,11 @@
 "flangeOffL": 23.4,
 "flangeOffR": 23.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "409 g"
 },
 {
+"id": 827,
 "mfg": "Shutter Precision",
 "model": "PL-8",
 "position": "Front",
@@ -6706,9 +8179,11 @@
 "flangeOffL": 24.0,
 "flangeOffR": 23.5,
 "midFlangeOffset": -0.3,
+"holeDia": 2.7,
 "weight": "406 g"
 },
 {
+"id": 431,
 "mfg": "Shutter Precision",
 "model": "PL-8X",
 "position": "Front",
@@ -6721,9 +8196,11 @@
 "flangeOffL": 23.4,
 "flangeOffR": 23.4,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "468 g"
 },
 {
+"id": 297,
 "mfg": "Shutter Precision",
 "model": "PV-8 and SV-8",
 "position": "Front",
@@ -6739,6 +8216,7 @@
 "weight": "0 g"
 },
 {
+"id": 382,
 "mfg": "Shutter Precision",
 "model": "SV-8",
 "position": "Front",
@@ -6751,9 +8229,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -4.5,
+"holeDia": 2.6,
 "weight": "362 g"
 },
 {
+"id": 302,
 "mfg": "Shutter Precision",
 "model": "SV-9",
 "position": "Front",
@@ -6761,14 +8241,15 @@
 "axle": "8mm",
 "brake": "rim brake",
 "drive": "n/a (front)",
-"flangeDiaL": 45.0,
-"flangeDiaR": 45.0,
-"flangeOffL": 28.2,
-"flangeOffR": 18.3,
-"midFlangeOffset": -5.0,
+"flangeDiaL": 44.5,
+"flangeDiaR": 44.5,
+"flangeOffL": 28.0,
+"flangeOffR": 19.0,
+"midFlangeOffset": -4.5,
 "weight": "308 g"
 },
 {
+"id": 317,
 "mfg": "Shutter Precision",
 "model": "SV-9",
 "position": "Front",
@@ -6781,9 +8262,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 23.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 337,
 "mfg": "SON Nabendynamo",
 "model": "SON for Catrike",
 "position": "Front",
@@ -6796,9 +8279,12 @@
 "flangeOffL": 16.3,
 "flangeOffR": 23.7,
 "midFlangeOffset": 3.7,
+"holeDia": 2.4,
+"note": "Trike hub with a one-sided mount, so no OLN. Entered as a right-hand wheel; the original wheel was not dishless.",
 "weight": "570 g"
 },
 {
+"id": 186,
 "mfg": "SON Nabendynamo",
 "model": "SON XS (J-bend)",
 "position": "Front",
@@ -6811,9 +8297,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "390 g"
 },
 {
+"id": 331,
 "mfg": "SON Nabendynamo",
 "model": "SON XS (straight-pull spoke version)",
 "position": "Front",
@@ -6826,10 +8314,12 @@
 "flangeOffL": 23.5,
 "flangeOffR": 23.5,
 "midFlangeOffset": 0.0,
+"note": "Original evenly spaced version, radial only. The later paired-slot version differs.",
 "weight": "380 g",
 "spokes": "sp"
 },
 {
+"id": 185,
 "mfg": "SON Nabendynamo",
 "model": "SON XS100",
 "position": "Front",
@@ -6842,9 +8332,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "400 g"
 },
 {
+"id": 217,
 "mfg": "SON Nabendynamo",
 "model": "SON28",
 "position": "Front",
@@ -6857,9 +8349,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 31.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "440 g"
 },
 {
+"id": 1503,
 "mfg": "SON Nabendynamo",
 "model": "SON28 12x100",
 "position": "Front",
@@ -6875,6 +8369,24 @@
 "weight": "425 g"
 },
 {
+"id": 602,
+"mfg": "SON Nabendynamo",
+"model": "SON28 12x100",
+"position": "Front",
+"oln": 100,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 59.0,
+"flangeDiaR": 54.0,
+"flangeOffL": 21.0,
+"flangeOffR": 27.5,
+"midFlangeOffset": 3.3,
+"holeDia": 2.6,
+"weight": "442 g"
+},
+{
+"id": 262,
 "mfg": "SON Nabendynamo",
 "model": "SON28 135",
 "position": "Front",
@@ -6887,9 +8399,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "528 g"
 },
 {
+"id": 387,
 "mfg": "SON Nabendynamo",
 "model": "SON28 15x100",
 "position": "Front",
@@ -6902,9 +8416,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 25.5,
 "midFlangeOffset": 1.3,
+"holeDia": 2.6,
 "weight": "464 g"
 },
 {
+"id": 548,
 "mfg": "SON Nabendynamo",
 "model": "SON28 15x110",
 "position": "Front",
@@ -6920,6 +8436,7 @@
 "weight": "484 g"
 },
 {
+"id": 333,
 "mfg": "SON Nabendynamo",
 "model": "SON28 15x150",
 "position": "Front",
@@ -6932,9 +8449,11 @@
 "flangeOffL": 41.5,
 "flangeOffR": 41.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "534 g"
 },
 {
+"id": 3,
 "mfg": "SON Nabendynamo",
 "model": "SON28 classic",
 "position": "Front",
@@ -6947,9 +8466,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 216,
 "mfg": "SON Nabendynamo",
 "model": "SON28 disc 6-bolt",
 "position": "Front",
@@ -6962,9 +8483,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 25.5,
 "midFlangeOffset": 1.5,
+"holeDia": 2.8,
 "weight": "458 g"
 },
 {
+"id": 218,
 "mfg": "SON Nabendynamo",
 "model": "SON28 disc Centerlock",
 "position": "Front",
@@ -6977,9 +8500,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 25.5,
 "midFlangeOffset": 1.5,
+"holeDia": 2.8,
 "weight": "430 g"
 },
 {
+"id": 250,
 "mfg": "SON Nabendynamo",
 "model": "SON28 klassic WITH CUSTOM SPACER!",
 "position": "Front",
@@ -6992,9 +8517,12 @@
 "flangeOffL": 4.5,
 "flangeOffR": 47.5,
 "midFlangeOffset": 21.5,
+"holeDia": 2.5,
+"note": "Theoretical dimensions for a custom 135 mm spacer and axle extension.",
 "weight": "0 g"
 },
 {
+"id": 301,
 "mfg": "SON Nabendynamo",
 "model": "SON28 tandem (2015+)",
 "position": "Front",
@@ -7007,9 +8535,11 @@
 "flangeOffL": 31.6,
 "flangeOffR": 31.6,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 4,
 "mfg": "SON Nabendynamo",
 "model": "SON28B classic",
 "position": "Front",
@@ -7022,9 +8552,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 4.0,
+"holeDia": 2.5,
 "weight": "596 g"
 },
 {
+"id": 187,
 "mfg": "SON Nabendynamo",
 "model": "SONdelux",
 "position": "Front",
@@ -7037,9 +8569,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.7,
 "weight": "390 g"
 },
 {
+"id": 503,
 "mfg": "SON Nabendynamo",
 "model": "SONdelux 12",
 "position": "Front",
@@ -7052,9 +8586,11 @@
 "flangeOffL": 21.5,
 "flangeOffR": 27.0,
 "midFlangeOffset": 2.8,
+"holeDia": 2.7,
 "weight": "400 g"
 },
 {
+"id": 188,
 "mfg": "SON Nabendynamo",
 "model": "SONdelux disc",
 "position": "Front",
@@ -7067,9 +8603,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": 1.0,
+"holeDia": 2.7,
 "weight": "390 g"
 },
 {
+"id": 350,
 "mfg": "SON Nabendynamo",
 "model": "SONdelux Wide Body",
 "position": "Front",
@@ -7082,9 +8620,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "410 g"
 },
 {
+"id": 422,
 "mfg": "Spank",
 "model": "Spike F15/20",
 "position": "Front",
@@ -7097,9 +8637,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
 "weight": "190 g"
 },
 {
+"id": 601,
 "mfg": "Specialized",
 "model": "Axis",
 "position": "Front",
@@ -7112,9 +8654,11 @@
 "flangeOffL": 24.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 514,
 "mfg": "Specialized",
 "model": "Axis",
 "position": "Rear",
@@ -7127,9 +8671,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 17.7,
 "midFlangeOffset": -7.2,
+"holeDia": 2.7,
 "weight": "399 g"
 },
 {
+"id": 116,
 "mfg": "SRAM",
 "model": "406, 506",
 "position": "Front",
@@ -7142,9 +8688,11 @@
 "flangeOffL": 21.9,
 "flangeOffR": 32.9,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
 "weight": "230 g"
 },
 {
+"id": 118,
 "mfg": "SRAM",
 "model": "406, 506",
 "position": "Rear",
@@ -7157,9 +8705,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 20.4,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "420 g"
 },
 {
+"id": 355,
 "mfg": "SRAM",
 "model": "716",
 "position": "Front",
@@ -7172,9 +8722,11 @@
 "flangeOffL": 25.5,
 "flangeOffR": 35.5,
 "midFlangeOffset": 5.0,
+"holeDia": 2.6,
 "weight": "190 g"
 },
 {
+"id": 345,
 "mfg": "SRAM",
 "model": "746 X7",
 "position": "Rear",
@@ -7191,6 +8743,7 @@
 "src": "manufacturer"
 },
 {
+"id": 785,
 "mfg": "SRAM",
 "model": "900",
 "position": "Front",
@@ -7206,6 +8759,7 @@
 "weight": "150 g"
 },
 {
+"id": 354,
 "mfg": "SRAM",
 "model": "900",
 "position": "Front",
@@ -7218,9 +8772,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": 6.0,
+"holeDia": 2.6,
 "weight": "160 g"
 },
 {
+"id": 547,
 "mfg": "SRAM",
 "model": "900",
 "position": "Rear",
@@ -7237,6 +8793,7 @@
 "src": "manufacturer"
 },
 {
+"id": 346,
 "mfg": "SRAM",
 "model": "900",
 "position": "Rear",
@@ -7253,6 +8810,7 @@
 "src": "manufacturer"
 },
 {
+"id": 119,
 "mfg": "SRAM",
 "model": "Dual Drive II",
 "position": "Rear",
@@ -7265,9 +8823,11 @@
 "flangeOffL": 32.9,
 "flangeOffR": 18.2,
 "midFlangeOffset": -7.4,
+"holeDia": 2.6,
 "weight": "970 g"
 },
 {
+"id": 273,
 "mfg": "SRAM",
 "model": "G8 Coaster",
 "position": "Rear",
@@ -7280,9 +8840,11 @@
 "flangeOffL": 40.5,
 "flangeOffR": 40.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "2188 g"
 },
 {
+"id": 274,
 "mfg": "SRAM",
 "model": "G8 Disc",
 "position": "Rear",
@@ -7295,9 +8857,11 @@
 "flangeOffL": 40.5,
 "flangeOffR": 40.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "2088 g"
 },
 {
+"id": 275,
 "mfg": "SRAM",
 "model": "G8 Rim brake",
 "position": "Rear",
@@ -7310,9 +8874,79 @@
 "flangeOffL": 40.5,
 "flangeOffR": 40.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "2088 g"
 },
 {
+"id": 511,
+"mfg": "SRAM",
+"model": "i-Motion 9",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, 6-bolt",
+"drive": "single cog driver",
+"flangeDiaL": 93.6,
+"flangeDiaR": 93.6,
+"flangeOffL": 26.5,
+"flangeOffR": 31.5,
+"midFlangeOffset": 2.5,
+"holeDia": 2.8,
+"weight": "1960 g"
+},
+{
+"id": 335,
+"mfg": "SRAM",
+"model": "MTH 716",
+"position": "Front",
+"oln": 100,
+"axle": "15mm thru",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 22.3,
+"flangeOffR": 32.3,
+"midFlangeOffset": 5.0,
+"holeDia": 2.5,
+"weight": "0 g"
+},
+{
+"id": 334,
+"mfg": "SRAM",
+"model": "MTH 746",
+"position": "Rear",
+"oln": 142,
+"axle": "12mm thru",
+"brake": "disc, 6-bolt",
+"drive": "XD driver",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 34.0,
+"flangeOffR": 20.4,
+"midFlangeOffset": -6.8,
+"holeDia": 2.5,
+"weight": "398 g"
+},
+{
+"id": 170,
+"mfg": "SRAM",
+"model": "Spectro P5",
+"position": "Rear",
+"oln": 122,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "single cog driver",
+"flangeDiaL": 75.0,
+"flangeDiaR": 75.0,
+"flangeOffL": 29.0,
+"flangeOffR": 29.0,
+"midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"weight": "1330 g"
+},
+{
+"id": 171,
 "mfg": "SRAM",
 "model": "Spectro S7",
 "position": "Rear",
@@ -7325,9 +8959,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "1694 g"
 },
 {
+"id": 120,
 "mfg": "SRAM",
 "model": "Torpedo",
 "position": "Rear",
@@ -7343,6 +8979,7 @@
 "weight": "480 g"
 },
 {
+"id": 115,
 "mfg": "SRAM",
 "model": "X.9",
 "position": "Front",
@@ -7355,9 +8992,11 @@
 "flangeOffL": 21.9,
 "flangeOffR": 32.9,
 "midFlangeOffset": 5.5,
+"holeDia": 2.5,
 "weight": "190 g"
 },
 {
+"id": 117,
 "mfg": "SRAM",
 "model": "X.9",
 "position": "Rear",
@@ -7370,9 +9009,11 @@
 "flangeOffL": 34.4,
 "flangeOffR": 20.4,
 "midFlangeOffset": -7.0,
+"holeDia": 2.5,
 "weight": "415 g"
 },
 {
+"id": 771,
 "mfg": "SRAM",
 "model": "X0",
 "position": "Front",
@@ -7388,6 +9029,7 @@
 "weight": "0 g"
 },
 {
+"id": 763,
 "mfg": "SRAM",
 "model": "X0 Boost Front Hub",
 "position": "Front",
@@ -7403,6 +9045,7 @@
 "weight": "0 g"
 },
 {
+"id": 174,
 "mfg": "Sturmey Archer",
 "model": "AW steel shell (vintage, also many other similar models)",
 "position": "Rear",
@@ -7415,9 +9058,28 @@
 "flangeOffL": 27.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.8,
 "weight": "0 g"
 },
 {
+"id": 1726,
+"mfg": "Sturmey Archer",
+"model": "Brompton 12spd",
+"position": "Rear",
+"oln": 112,
+"axle": "13/32\"",
+"brake": "rim brake",
+"drive": "Shimano 1 (SS, <27mm)",
+"flangeDiaL": 68.0,
+"flangeDiaR": 68.0,
+"flangeOffL": 19.5,
+"flangeOffR": 17.0,
+"midFlangeOffset": -1.3,
+"holeDia": 3.0,
+"weight": "0 g"
+},
+{
+"id": 1139,
 "mfg": "Sturmey Archer",
 "model": "BSR",
 "position": "Rear",
@@ -7430,9 +9092,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": 0.0,
+"holeDia": 3.0,
 "weight": "948 g"
 },
 {
+"id": 314,
 "mfg": "Sturmey Archer",
 "model": "BWR",
 "position": "Rear",
@@ -7445,9 +9109,11 @@
 "flangeOffL": 24.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -1.0,
+"holeDia": 3.0,
 "weight": "0 g"
 },
 {
+"id": 539,
 "mfg": "Sturmey Archer",
 "model": "HDS10",
 "position": "Front",
@@ -7460,9 +9126,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 31.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "825 g"
 },
 {
+"id": 556,
 "mfg": "Sturmey Archer",
 "model": "HDS20",
 "position": "Front",
@@ -7475,9 +9143,11 @@
 "flangeOffL": 23.6,
 "flangeOffR": 31.4,
 "midFlangeOffset": 3.9,
+"holeDia": 2.6,
 "weight": "825 g"
 },
 {
+"id": 742,
 "mfg": "Sturmey Archer",
 "model": "RX-RD5",
 "position": "Rear",
@@ -7490,9 +9160,11 @@
 "flangeOffL": 50.1,
 "flangeOffR": 30.4,
 "midFlangeOffset": -9.9,
+"holeDia": 2.6,
 "weight": "2232 g"
 },
 {
+"id": 741,
 "mfg": "Sturmey Archer",
 "model": "RXL-RD5",
 "position": "Rear",
@@ -7505,9 +9177,11 @@
 "flangeOffL": 50.1,
 "flangeOffR": 30.4,
 "midFlangeOffset": -9.9,
+"holeDia": 2.6,
 "weight": "2412 g"
 },
 {
+"id": 197,
 "mfg": "Sturmey Archer",
 "model": "S2C",
 "position": "Rear",
@@ -7520,9 +9194,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 25.0,
 "midFlangeOffset": -2.0,
+"holeDia": 2.5,
 "weight": "0 g"
 },
 {
+"id": 200,
 "mfg": "Sturmey Archer",
 "model": "S3X fixed",
 "position": "Rear",
@@ -7535,9 +9211,11 @@
 "flangeOffL": 30.5,
 "flangeOffR": 23.0,
 "midFlangeOffset": -3.8,
+"holeDia": 2.4,
 "weight": "980 g"
 },
 {
+"id": 201,
 "mfg": "Sturmey Archer",
 "model": "S3X fixed",
 "position": "Rear",
@@ -7550,9 +9228,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 21.5,
 "midFlangeOffset": -4.8,
+"holeDia": 2.4,
 "weight": "990 g"
 },
 {
+"id": 865,
 "mfg": "Sturmey Archer",
 "model": "SC coaster brake",
 "position": "Rear",
@@ -7565,9 +9245,11 @@
 "flangeOffL": 25.7,
 "flangeOffR": 25.7,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "918 g"
 },
 {
+"id": 401,
 "mfg": "Sturmey Archer",
 "model": "SRF3",
 "position": "Rear",
@@ -7580,9 +9262,11 @@
 "flangeOffL": 26.0,
 "flangeOffR": 28.0,
 "midFlangeOffset": 1.0,
+"holeDia": 2.8,
 "weight": "1044 g"
 },
 {
+"id": 415,
 "mfg": "Sturmey Archer",
 "model": "SX-RK3",
 "position": "Rear",
@@ -7595,9 +9279,11 @@
 "flangeOffL": 43.5,
 "flangeOffR": 52.1,
 "midFlangeOffset": 4.3,
+"holeDia": 2.6,
 "weight": "1400 g"
 },
 {
+"id": 125,
 "mfg": "Sturmey Archer",
 "model": "X-FD",
 "position": "Front",
@@ -7610,9 +9296,11 @@
 "flangeOffL": 29.0,
 "flangeOffR": 29.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "770 g"
 },
 {
+"id": 127,
 "mfg": "Sturmey Archer",
 "model": "X-FDD",
 "position": "Front",
@@ -7625,9 +9313,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "1220 g"
 },
 {
+"id": 764,
 "mfg": "Sturmey Archer",
 "model": "X-RD",
 "position": "Rear",
@@ -7640,9 +9330,11 @@
 "flangeOffL": 38.2,
 "flangeOffR": 26.0,
 "midFlangeOffset": -6.1,
+"holeDia": 2.6,
 "weight": "795 g"
 },
 {
+"id": 129,
 "mfg": "Sturmey Archer",
 "model": "X-RD",
 "position": "Rear",
@@ -7655,9 +9347,11 @@
 "flangeOffL": 43.5,
 "flangeOffR": 20.7,
 "midFlangeOffset": -11.4,
+"holeDia": 2.6,
 "weight": "835 g"
 },
 {
+"id": 744,
 "mfg": "Sturmey Archer",
 "model": "X-RD3",
 "position": "Rear",
@@ -7670,9 +9364,11 @@
 "flangeOffL": 39.0,
 "flangeOffR": 26.9,
 "midFlangeOffset": -6.1,
+"holeDia": 2.6,
 "weight": "1400 g"
 },
 {
+"id": 130,
 "mfg": "Sturmey Archer",
 "model": "X-RDC",
 "position": "Rear",
@@ -7685,9 +9381,11 @@
 "flangeOffL": 43.8,
 "flangeOffR": 20.4,
 "midFlangeOffset": -11.7,
+"holeDia": 2.6,
 "weight": "950 g"
 },
 {
+"id": 232,
 "mfg": "Sturmey Archer",
 "model": "X-RF8 (w)",
 "position": "Rear",
@@ -7700,9 +9398,11 @@
 "flangeOffL": 23.2,
 "flangeOffR": 30.8,
 "midFlangeOffset": 3.8,
+"holeDia": 2.9,
 "weight": "1740 g"
 },
 {
+"id": 611,
 "mfg": "Sturmey Archer",
 "model": "X-RF8 (w) [respaced for Brompton]",
 "position": "Rear",
@@ -7715,9 +9415,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 22.2,
 "midFlangeOffset": -5.7,
+"holeDia": 2.9,
 "weight": "0 g"
 },
 {
+"id": 429,
 "mfg": "Sturmey Archer",
 "model": "X-RK8 (W) IHW8K.XBLS.HA2",
 "position": "Rear",
@@ -7730,9 +9432,11 @@
 "flangeOffL": 27.3,
 "flangeOffR": 31.2,
 "midFlangeOffset": 2.0,
+"holeDia": 2.6,
 "weight": "1880 g"
 },
 {
+"id": 765,
 "mfg": "Sturmey Archer",
 "model": "X-SD",
 "position": "Front",
@@ -7745,9 +9449,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 27.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "730 g"
 },
 {
+"id": 766,
 "mfg": "Sturmey Archer",
 "model": "X-SDD",
 "position": "Front",
@@ -7760,9 +9466,11 @@
 "flangeOffL": 33.8,
 "flangeOffR": 33.8,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "1200 g"
 },
 {
+"id": 126,
 "mfg": "Sturmey Archer",
 "model": "XL-FD",
 "position": "Front",
@@ -7775,9 +9483,11 @@
 "flangeOffL": 26.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 3.0,
+"holeDia": 2.6,
 "weight": "970 g"
 },
 {
+"id": 128,
 "mfg": "Sturmey Archer",
 "model": "XL-FDD",
 "position": "Front",
@@ -7790,9 +9500,11 @@
 "flangeOffL": 28.0,
 "flangeOffR": 31.4,
 "midFlangeOffset": 1.7,
+"holeDia": 2.6,
 "weight": "1350 g"
 },
 {
+"id": 745,
 "mfg": "Sturmey Archer",
 "model": "XL-RD3",
 "position": "Rear",
@@ -7805,9 +9517,11 @@
 "flangeOffL": 41.3,
 "flangeOffR": 25.0,
 "midFlangeOffset": -8.2,
+"holeDia": 2.6,
 "weight": "1580 g"
 },
 {
+"id": 296,
 "mfg": "Sturmey Archer",
 "model": "XL-SD",
 "position": "Front",
@@ -7820,9 +9534,11 @@
 "flangeOffL": 26.5,
 "flangeOffR": 26.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "960 g"
 },
 {
+"id": 715,
 "mfg": "Sturmey Archer",
 "model": "XL-SDD",
 "position": "Front",
@@ -7835,9 +9551,11 @@
 "flangeOffL": 29.7,
 "flangeOffR": 29.7,
 "midFlangeOffset": 0.0,
+"holeDia": 3.0,
 "weight": "1339 g"
 },
 {
+"id": 47,
 "mfg": "Sun",
 "model": "Abbah DH/ Lawwill",
 "position": "Front",
@@ -7850,9 +9568,11 @@
 "flangeOffL": 24.5,
 "flangeOffR": 35.5,
 "midFlangeOffset": 5.5,
+"holeDia": 2.4,
 "weight": "216 g"
 },
 {
+"id": 46,
 "mfg": "Sun",
 "model": "Abbah DH/ Lawwill",
 "position": "Rear",
@@ -7865,9 +9585,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 20.5,
 "midFlangeOffset": -7.5,
+"holeDia": 2.4,
 "weight": "425 g"
 },
 {
+"id": 45,
 "mfg": "Sun",
 "model": "Abbah DH/ Lawwill",
 "position": "Rear",
@@ -7883,6 +9605,7 @@
 "weight": "475 g"
 },
 {
+"id": 48,
 "mfg": "Sun",
 "model": "Abbah S.O.S.",
 "position": "Front",
@@ -7895,9 +9618,11 @@
 "flangeOffL": 21.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 7.0,
+"holeDia": 2.4,
 "weight": "214 g"
 },
 {
+"id": 49,
 "mfg": "Sun",
 "model": "Abbah S.O.S.",
 "position": "Rear",
@@ -7910,9 +9635,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 21.0,
 "midFlangeOffset": -6.8,
+"holeDia": 2.4,
 "weight": "421 g"
 },
 {
+"id": 27,
 "mfg": "Sun",
 "model": "City Flea",
 "position": "Front",
@@ -7925,9 +9652,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "85 g"
 },
 {
+"id": 28,
 "mfg": "Sun",
 "model": "City Flea",
 "position": "Rear",
@@ -7940,9 +9669,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -8.5,
+"holeDia": 2.4,
 "weight": "230 g"
 },
 {
+"id": 31,
 "mfg": "Sun",
 "model": "Country Flea",
 "position": "Front",
@@ -7958,6 +9689,7 @@
 "weight": "85 g"
 },
 {
+"id": 32,
 "mfg": "Sun",
 "model": "Country Flea",
 "position": "Rear",
@@ -7973,6 +9705,7 @@
 "weight": "240 g"
 },
 {
+"id": 42,
 "mfg": "Sun",
 "model": "Demon",
 "position": "Front",
@@ -7985,9 +9718,11 @@
 "flangeOffL": 20.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 7.5,
+"holeDia": 2.4,
 "weight": "203 g"
 },
 {
+"id": 43,
 "mfg": "Sun",
 "model": "Demon",
 "position": "Rear",
@@ -8003,6 +9738,7 @@
 "weight": "420 g"
 },
 {
+"id": 44,
 "mfg": "Sun",
 "model": "Demon",
 "position": "Rear",
@@ -8015,9 +9751,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 26.0,
 "midFlangeOffset": -2.5,
+"holeDia": 2.4,
 "weight": "420 g"
 },
 {
+"id": 33,
 "mfg": "Sun",
 "model": "Dirty Flea",
 "position": "Front",
@@ -8030,9 +9768,11 @@
 "flangeOffL": 25.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 2.5,
+"holeDia": 2.4,
 "weight": "173 g"
 },
 {
+"id": 34,
 "mfg": "Sun",
 "model": "Dirty Flea",
 "position": "Rear",
@@ -8045,9 +9785,11 @@
 "flangeOffL": 31.0,
 "flangeOffR": 20.0,
 "midFlangeOffset": -5.5,
+"holeDia": 2.4,
 "weight": "285 g"
 },
 {
+"id": 37,
 "mfg": "Sun",
 "model": "Disc Jockey",
 "position": "Front",
@@ -8063,6 +9805,7 @@
 "weight": "218 g"
 },
 {
+"id": 38,
 "mfg": "Sun",
 "model": "Disc Jockey",
 "position": "Rear",
@@ -8078,6 +9821,7 @@
 "weight": "449 g"
 },
 {
+"id": 36,
 "mfg": "Sun",
 "model": "Eco Hub",
 "position": "Front",
@@ -8093,6 +9837,7 @@
 "weight": "159 g"
 },
 {
+"id": 35,
 "mfg": "Sun",
 "model": "Eco Hub",
 "position": "Rear",
@@ -8108,6 +9853,7 @@
 "weight": "285 g"
 },
 {
+"id": 29,
 "mfg": "Sun",
 "model": "Eco Road",
 "position": "Front",
@@ -8120,9 +9866,11 @@
 "flangeOffL": 39.0,
 "flangeOffR": 39.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "218 g"
 },
 {
+"id": 30,
 "mfg": "Sun",
 "model": "Eco Road",
 "position": "Rear",
@@ -8138,6 +9886,7 @@
 "weight": "330 g"
 },
 {
+"id": 41,
 "mfg": "Sun",
 "model": "Jumping Flea",
 "position": "Front",
@@ -8150,9 +9899,11 @@
 "flangeOffL": 22.6,
 "flangeOffR": 33.2,
 "midFlangeOffset": 5.3,
+"holeDia": 2.4,
 "weight": "192 g"
 },
 {
+"id": 39,
 "mfg": "Sun",
 "model": "Jumping Flea",
 "position": "Rear",
@@ -8168,6 +9919,7 @@
 "weight": "330 g"
 },
 {
+"id": 40,
 "mfg": "Sun",
 "model": "Jumping Flea",
 "position": "Rear",
@@ -8180,9 +9932,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 28.2,
 "midFlangeOffset": -2.7,
+"holeDia": 2.4,
 "weight": "330 g"
 },
 {
+"id": 560,
 "mfg": "Sun",
 "model": "Superstock",
 "position": "Front",
@@ -8195,9 +9949,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "0 g"
 },
 {
+"id": 561,
 "mfg": "Sun",
 "model": "Superstock",
 "position": "Rear",
@@ -8213,6 +9969,7 @@
 "weight": "0 g"
 },
 {
+"id": 52,
 "mfg": "Surly",
 "model": "Ultra New Disc",
 "position": "Front",
@@ -8228,6 +9985,7 @@
 "weight": "288 g"
 },
 {
+"id": 265,
 "mfg": "Surly",
 "model": "Ultra New Disc Fatbike Front",
 "position": "Front",
@@ -8243,6 +10001,7 @@
 "weight": "337 g"
 },
 {
+"id": 280,
 "mfg": "Surly",
 "model": "Ultra New Fixed Disc",
 "position": "Rear",
@@ -8255,9 +10014,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 37.5,
 "midFlangeOffset": 2.0,
+"holeDia": 2.6,
 "weight": "345 g"
 },
 {
+"id": 123,
 "mfg": "Surly",
 "model": "Ultra New MTB Non-Disc",
 "position": "Rear",
@@ -8270,9 +10031,11 @@
 "flangeOffL": 38.0,
 "flangeOffR": 38.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "328 g"
 },
 {
+"id": 51,
 "mfg": "Surly",
 "model": "Ultra New Non-Disc",
 "position": "Front",
@@ -8288,6 +10051,7 @@
 "weight": "244 g"
 },
 {
+"id": 122,
 "mfg": "Surly",
 "model": "Ultra New rear road",
 "position": "Rear",
@@ -8300,9 +10064,28 @@
 "flangeOffL": 33.0,
 "flangeOffR": 31.5,
 "midFlangeOffset": -0.8,
+"holeDia": 2.4,
+"note": "Asymmetric shell: right is the freewheel side.",
 "weight": "328 g"
 },
 {
+"id": 124,
+"mfg": "Surly",
+"model": "Ultra New Singlespeed Disc",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, 6-bolt",
+"drive": "threaded, standard (1.37x24)",
+"flangeDiaL": 58.0,
+"flangeDiaR": 58.0,
+"flangeOffL": 34.0,
+"flangeOffR": 38.5,
+"midFlangeOffset": 2.3,
+"weight": "362 g"
+},
+{
+"id": 279,
 "mfg": "Surly",
 "model": "Ultra New Singlespeed Disc",
 "position": "Rear",
@@ -8315,9 +10098,11 @@
 "flangeOffL": null,
 "flangeOffR": null,
 "midFlangeOffset": null,
+"note": "Freespoke lists no dimensions for this record; see the other entry of this name.",
 "weight": ""
 },
 {
+"id": 121,
 "mfg": "Surly",
 "model": "Ultra New Track",
 "position": "Rear",
@@ -8330,9 +10115,11 @@
 "flangeOffL": 30.0,
 "flangeOffR": 30.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "314 g"
 },
 {
+"id": 179,
 "mfg": "The Hive",
 "model": "Chub Fixed",
 "position": "Rear",
@@ -8345,9 +10132,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "296 g"
 },
 {
+"id": 180,
 "mfg": "The Hive",
 "model": "Chub Fixed",
 "position": "Rear",
@@ -8360,9 +10149,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "296 g"
 },
 {
+"id": 178,
 "mfg": "The Hive",
 "model": "Chub Road/Track",
 "position": "Front",
@@ -8375,9 +10166,11 @@
 "flangeOffL": 39.5,
 "flangeOffR": 39.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "96 g"
 },
 {
+"id": 181,
 "mfg": "The Hive",
 "model": "Chub SS Disc",
 "position": "Front",
@@ -8390,9 +10183,11 @@
 "flangeOffL": 20.6,
 "flangeOffR": 28.3,
 "midFlangeOffset": 3.9,
+"holeDia": 2.6,
 "weight": "160 g"
 },
 {
+"id": 184,
 "mfg": "The Hive",
 "model": "Chub SS Disc",
 "position": "Rear",
@@ -8405,9 +10200,11 @@
 "flangeOffL": 32.7,
 "flangeOffR": 44.1,
 "midFlangeOffset": 5.7,
+"holeDia": 2.6,
 "weight": "292 g"
 },
 {
+"id": 182,
 "mfg": "The Hive",
 "model": "Chub Thru Axle 15mm",
 "position": "Front",
@@ -8420,9 +10217,11 @@
 "flangeOffL": 19.5,
 "flangeOffR": 34.3,
 "midFlangeOffset": 7.4,
+"holeDia": 2.6,
 "weight": "215 g"
 },
 {
+"id": 183,
 "mfg": "The Hive",
 "model": "Chub Thru Axle 20mm",
 "position": "Front",
@@ -8435,9 +10234,11 @@
 "flangeOffL": 19.5,
 "flangeOffR": 34.3,
 "midFlangeOffset": 7.4,
+"holeDia": 2.6,
 "weight": "215 g"
 },
 {
+"id": 883,
 "mfg": "Tune",
 "model": "ClimbHill",
 "position": "Rear",
@@ -8450,9 +10251,11 @@
 "flangeOffL": 33.8,
 "flangeOffR": 20.6,
 "midFlangeOffset": -6.6,
+"holeDia": 2.4,
 "weight": "218 g"
 },
 {
+"id": 683,
 "mfg": "Tune",
 "model": "Fat King",
 "position": "Front",
@@ -8465,9 +10268,11 @@
 "flangeOffL": 46.6,
 "flangeOffR": 47.6,
 "midFlangeOffset": 0.5,
+"holeDia": 2.4,
 "weight": "156 g"
 },
 {
+"id": 775,
 "mfg": "Tune",
 "model": "Fat Kong",
 "position": "Rear",
@@ -8480,9 +10285,11 @@
 "flangeOffL": 37.7,
 "flangeOffR": 38.7,
 "midFlangeOffset": 0.5,
+"holeDia": 2.4,
 "weight": "247 g"
 },
 {
+"id": 684,
 "mfg": "Tune",
 "model": "Fat Kong",
 "position": "Rear",
@@ -8495,9 +10302,11 @@
 "flangeOffL": 48.7,
 "flangeOffR": 47.9,
 "midFlangeOffset": -0.4,
+"holeDia": 2.4,
 "weight": "255 g"
 },
 {
+"id": 882,
 "mfg": "Tune",
 "model": "KillHill",
 "position": "Front",
@@ -8510,9 +10319,11 @@
 "flangeOffL": 22.4,
 "flangeOffR": 32.0,
 "midFlangeOffset": 4.8,
+"holeDia": 2.4,
 "weight": "120 g"
 },
 {
+"id": 585,
 "mfg": "Tune",
 "model": "KingKong Boost",
 "position": "Front",
@@ -8525,9 +10336,11 @@
 "flangeOffL": 27.4,
 "flangeOffR": 37.0,
 "midFlangeOffset": 4.8,
+"holeDia": 2.4,
 "weight": "123 g"
 },
 {
+"id": 641,
 "mfg": "Tune",
 "model": "MAG",
 "position": "Rear",
@@ -8540,9 +10353,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 17.0,
 "midFlangeOffset": -9.3,
+"holeDia": 2.4,
 "weight": "178 g"
 },
 {
+"id": 642,
 "mfg": "Tune",
 "model": "MIG",
 "position": "Front",
@@ -8555,9 +10370,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 35.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "74 g"
 },
 {
+"id": 861,
 "mfg": "Velo Orange",
 "model": "Disc Front Hub",
 "position": "Front",
@@ -8570,9 +10387,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 35.3,
 "midFlangeOffset": 6.7,
+"holeDia": 2.6,
 "weight": "160 g"
 },
 {
+"id": 862,
 "mfg": "Velo Orange",
 "model": "Disc Rear Hub",
 "position": "Rear",
@@ -8585,9 +10404,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 16.8,
 "midFlangeOffset": -8.9,
+"holeDia": 2.6,
 "weight": "360 g"
 },
 {
+"id": 1334,
 "mfg": "Velo Orange",
 "model": "Front Hub",
 "position": "Front",
@@ -8600,9 +10421,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "155 g"
 },
 {
+"id": 233,
 "mfg": "Velo Orange",
 "model": "Grand Cru High Flange Freewheel",
 "position": "Rear",
@@ -8615,9 +10438,11 @@
 "flangeOffL": 39.8,
 "flangeOffR": 20.3,
 "midFlangeOffset": -9.8,
+"holeDia": 2.7,
 "weight": "229 g"
 },
 {
+"id": 257,
 "mfg": "Velo Orange",
 "model": "Grand Cru High Flange Front",
 "position": "Front",
@@ -8630,9 +10455,11 @@
 "flangeOffL": 33.5,
 "flangeOffR": 33.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "185 g"
 },
 {
+"id": 308,
 "mfg": "Velo Orange",
 "model": "Grand Cru Touring",
 "position": "Rear",
@@ -8645,9 +10472,11 @@
 "flangeOffL": 39.3,
 "flangeOffR": 17.0,
 "midFlangeOffset": -11.2,
+"holeDia": 2.6,
 "weight": "342 g"
 },
 {
+"id": 501,
 "mfg": "Velo Orange",
 "model": "Grand Cru Touring",
 "position": "Rear",
@@ -8660,9 +10489,28 @@
 "flangeOffL": 34.2,
 "flangeOffR": 18.5,
 "midFlangeOffset": -7.8,
+"holeDia": 2.6,
 "weight": "350 g"
 },
 {
+"id": 427,
+"mfg": "Velo Orange",
+"model": "Grand Cru Touring",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 62.0,
+"flangeDiaR": 62.0,
+"flangeOffL": 37.5,
+"flangeOffR": 19.5,
+"midFlangeOffset": -9.0,
+"holeDia": 2.5,
+"weight": "350 g"
+},
+{
+"id": 970,
 "mfg": "Velo Orange",
 "model": "Rear Cassette Hub",
 "position": "Rear",
@@ -8678,6 +10526,7 @@
 "weight": "285 g"
 },
 {
+"id": 971,
 "mfg": "Velo Orange",
 "model": "Rear Cassette Hub",
 "position": "Rear",
@@ -8690,9 +10539,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 17.0,
 "midFlangeOffset": -8.8,
+"holeDia": 2.6,
 "weight": "285 g"
 },
 {
+"id": 234,
 "mfg": "Velocity",
 "model": "ATB Lightweight Disc",
 "position": "Front",
@@ -8705,9 +10556,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 36.0,
 "midFlangeOffset": 7.0,
+"holeDia": 2.8,
 "weight": "140 g"
 },
 {
+"id": 468,
 "mfg": "Velocity",
 "model": "Disc Race",
 "position": "Rear",
@@ -8720,9 +10573,11 @@
 "flangeOffL": 34.7,
 "flangeOffR": 19.2,
 "midFlangeOffset": -7.8,
+"holeDia": 2.7,
 "weight": "290 g"
 },
 {
+"id": 470,
 "mfg": "Velocity",
 "model": "Fat Hub",
 "position": "Front",
@@ -8735,9 +10590,11 @@
 "flangeOffL": 46.5,
 "flangeOffR": 46.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "258 g"
 },
 {
+"id": 469,
 "mfg": "Velocity",
 "model": "Fat Hub",
 "position": "Rear",
@@ -8750,9 +10607,11 @@
 "flangeOffL": 46.0,
 "flangeOffR": 46.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "335 g"
 },
 {
+"id": 1720,
 "mfg": "Velocity",
 "model": "H106-DN701",
 "position": "Front",
@@ -8768,6 +10627,7 @@
 "weight": "174 g"
 },
 {
+"id": 1501,
 "mfg": "Velocity",
 "model": "H149-DA201",
 "position": "Rear",
@@ -8780,9 +10640,11 @@
 "flangeOffL": 34.0,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.0,
+"holeDia": 2.6,
 "weight": "458 g"
 },
 {
+"id": 442,
 "mfg": "Velocity",
 "model": "Road",
 "position": "Front",
@@ -8798,6 +10660,7 @@
 "weight": "118 g"
 },
 {
+"id": 441,
 "mfg": "Velocity",
 "model": "Road",
 "position": "Rear",
@@ -8810,9 +10673,11 @@
 "flangeOffL": 37.5,
 "flangeOffR": 16.7,
 "midFlangeOffset": -10.4,
+"holeDia": 2.6,
 "weight": "414 g"
 },
 {
+"id": 213,
 "mfg": "Velocity",
 "model": "Road Disc",
 "position": "Rear",
@@ -8825,9 +10690,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 17.5,
 "midFlangeOffset": -7.0,
+"holeDia": 2.8,
 "weight": "358 g"
 },
 {
+"id": 339,
 "mfg": "Velocity",
 "model": "Sport Road",
 "position": "Rear",
@@ -8840,9 +10707,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 16.0,
 "midFlangeOffset": -10.0,
+"holeDia": 2.7,
 "weight": "380 g"
 },
 {
+"id": 473,
 "mfg": "Velocity",
 "model": "Track Hub Front",
 "position": "Front",
@@ -8855,9 +10724,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "270 g"
 },
 {
+"id": 474,
 "mfg": "Velocity",
 "model": "Track Hub Rear",
 "position": "Rear",
@@ -8870,9 +10741,11 @@
 "flangeOffL": 31.5,
 "flangeOffR": 31.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "325 g"
 },
 {
+"id": 1177,
 "mfg": "Velocity",
 "model": "unknown older disc hub (Chosen?)",
 "position": "Rear",
@@ -8888,6 +10761,7 @@
 "weight": "298 g"
 },
 {
+"id": 597,
 "mfg": "White Industries",
 "model": "CLD",
 "position": "Front",
@@ -8900,9 +10774,11 @@
 "flangeOffL": 20.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 7.0,
+"holeDia": 2.6,
 "weight": "145 g"
 },
 {
+"id": 589,
 "mfg": "White Industries",
 "model": "CLD",
 "position": "Rear",
@@ -8915,9 +10791,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "265 g"
 },
 {
+"id": 598,
 "mfg": "White Industries",
 "model": "CLD+",
 "position": "Front",
@@ -8930,9 +10808,11 @@
 "flangeOffL": 25.8,
 "flangeOffR": 38.5,
 "midFlangeOffset": 6.4,
+"holeDia": 2.6,
 "weight": "183 g"
 },
 {
+"id": 599,
 "mfg": "White Industries",
 "model": "CLD+",
 "position": "Rear",
@@ -8945,9 +10825,11 @@
 "flangeOffL": 36.5,
 "flangeOffR": 22.5,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "294 g"
 },
 {
+"id": 11,
 "mfg": "White Industries",
 "model": "Eccentric Disc ENO",
 "position": "Rear",
@@ -8960,9 +10842,11 @@
 "flangeOffL": 32.0,
 "flangeOffR": 32.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "384 g"
 },
 {
+"id": 10,
 "mfg": "White Industries",
 "model": "Eccentric ENO",
 "position": "Rear",
@@ -8975,9 +10859,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "322 g"
 },
 {
+"id": 9,
 "mfg": "White Industries",
 "model": "Eccentric ENO",
 "position": "Rear",
@@ -8990,9 +10876,145 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "322 g"
 },
 {
+"id": 8,
+"mfg": "White Industries",
+"model": "Eccentric ENO",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "threaded, standard (1.37x24)",
+"flangeDiaL": 48.0,
+"flangeDiaR": 48.0,
+"flangeOffL": 32.5,
+"flangeOffR": 32.5,
+"midFlangeOffset": 0.0,
+"holeDia": 2.6,
+"weight": "322 g"
+},
+{
+"id": 15,
+"mfg": "White Industries",
+"model": "H2",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "rim brake",
+"drive": "n/a (front)",
+"flangeDiaL": 35.0,
+"flangeDiaR": 35.0,
+"flangeOffL": 35.8,
+"flangeOffR": 35.8,
+"midFlangeOffset": 0.0,
+"weight": "97 g"
+},
+{
+"id": 20,
+"mfg": "White Industries",
+"model": "H3 (Campagnolo)",
+"position": "Rear",
+"oln": 130,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Campagnolo 11",
+"flangeDiaL": 40.5,
+"flangeDiaR": 55.0,
+"flangeOffL": 38.0,
+"flangeOffR": 16.0,
+"midFlangeOffset": -11.0,
+"holeDia": 2.6,
+"weight": "252 g"
+},
+{
+"id": 19,
+"mfg": "White Industries",
+"model": "H3 (Shimano)",
+"position": "Rear",
+"oln": 130,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Shimano 8/9/10/DynaSys (34.95mm)",
+"flangeDiaL": 40.5,
+"flangeDiaR": 55.0,
+"flangeOffL": 36.0,
+"flangeOffR": 18.0,
+"midFlangeOffset": -9.0,
+"holeDia": 2.6,
+"weight": "252 g"
+},
+{
+"id": 16,
+"mfg": "White Industries",
+"model": "MI5",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "rim brake",
+"drive": "n/a (front)",
+"flangeDiaL": 38.5,
+"flangeDiaR": 38.5,
+"flangeOffL": 36.0,
+"flangeOffR": 36.0,
+"midFlangeOffset": 0.0,
+"weight": "115 g"
+},
+{
+"id": 729,
+"mfg": "White Industries",
+"model": "MI5",
+"position": "Rear",
+"oln": 130,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Shimano 11 road (36.75mm)",
+"flangeDiaL": 55.0,
+"flangeDiaR": 55.0,
+"flangeOffL": 37.0,
+"flangeOffR": 19.0,
+"midFlangeOffset": -9.0,
+"holeDia": 2.6,
+"weight": "262 g"
+},
+{
+"id": 21,
+"mfg": "White Industries",
+"model": "MI5",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "rim brake",
+"drive": "Shimano 11 road (36.75mm)",
+"flangeDiaL": 54.5,
+"flangeDiaR": 54.5,
+"flangeOffL": 38.5,
+"flangeOffR": 18.5,
+"midFlangeOffset": -10.0,
+"holeDia": 2.6,
+"weight": "270 g"
+},
+{
+"id": 17,
+"mfg": "White Industries",
+"model": "MI6",
+"position": "Front",
+"oln": 100,
+"axle": "9mm",
+"brake": "disc, 6-bolt",
+"drive": "n/a (front)",
+"flangeDiaL": 60.0,
+"flangeDiaR": 60.0,
+"flangeOffL": 21.0,
+"flangeOffR": 33.0,
+"midFlangeOffset": 6.0,
+"holeDia": 2.6,
+"weight": "199 g"
+},
+{
+"id": 22,
 "mfg": "White Industries",
 "model": "MI6",
 "position": "Rear",
@@ -9008,6 +11030,7 @@
 "weight": "306 g"
 },
 {
+"id": 224,
 "mfg": "White Industries",
 "model": "Racer X",
 "position": "Front",
@@ -9020,9 +11043,11 @@
 "flangeOffL": 36.0,
 "flangeOffR": 36.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "148 g"
 },
 {
+"id": 225,
 "mfg": "White Industries",
 "model": "Racer X",
 "position": "Rear",
@@ -9035,9 +11060,11 @@
 "flangeOffL": 33.7,
 "flangeOffR": 23.1,
 "midFlangeOffset": -5.3,
+"holeDia": 2.6,
 "weight": "272 g"
 },
 {
+"id": 14,
 "mfg": "White Industries",
 "model": "Standard Disc ENO",
 "position": "Rear",
@@ -9053,6 +11080,7 @@
 "weight": "332 g"
 },
 {
+"id": 12,
 "mfg": "White Industries",
 "model": "Standard ENO",
 "position": "Rear",
@@ -9065,9 +11093,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "268 g"
 },
 {
+"id": 13,
 "mfg": "White Industries",
 "model": "Standard ENO",
 "position": "Rear",
@@ -9080,9 +11110,11 @@
 "flangeOffL": 32.5,
 "flangeOffR": 32.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "268 g"
 },
 {
+"id": 657,
 "mfg": "White Industries",
 "model": "T11",
 "position": "Front",
@@ -9098,6 +11130,7 @@
 "weight": "92 g"
 },
 {
+"id": 700,
 "mfg": "White Industries",
 "model": "T11",
 "position": "Rear",
@@ -9110,9 +11143,11 @@
 "flangeOffL": 35.0,
 "flangeOffR": 18.0,
 "midFlangeOffset": -8.5,
+"holeDia": 2.6,
 "weight": "252 g"
 },
 {
+"id": 176,
 "mfg": "White Industries",
 "model": "Track (flip/flop)",
 "position": "Rear",
@@ -9125,9 +11160,11 @@
 "flangeOffL": 26.0,
 "flangeOffR": 30.5,
 "midFlangeOffset": 2.3,
+"holeDia": 2.5,
 "weight": "293 g"
 },
 {
+"id": 175,
 "mfg": "White Industries",
 "model": "Track (non flip/flop)",
 "position": "Rear",
@@ -9140,9 +11177,11 @@
 "flangeOffL": 35.5,
 "flangeOffR": 30.0,
 "midFlangeOffset": -2.8,
+"holeDia": 2.5,
 "weight": "293 g"
 },
 {
+"id": 177,
 "mfg": "White Industries",
 "model": "Track front",
 "position": "Front",
@@ -9155,9 +11194,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 33.0,
 "midFlangeOffset": 0.0,
+"holeDia": 2.5,
 "weight": "223 g"
 },
 {
+"id": 18,
 "mfg": "White Industries",
 "model": "Venti",
 "position": "Front",
@@ -9170,9 +11211,11 @@
 "flangeOffL": 23.0,
 "flangeOffR": 34.0,
 "midFlangeOffset": 5.5,
+"holeDia": 2.6,
 "weight": "210 g"
 },
 {
+"id": 380,
 "mfg": "White Industries",
 "model": "XMR",
 "position": "Front",
@@ -9185,9 +11228,11 @@
 "flangeOffL": 22.0,
 "flangeOffR": 33.2,
 "midFlangeOffset": 5.6,
+"holeDia": 2.6,
 "weight": "178 g"
 },
 {
+"id": 379,
 "mfg": "White Industries",
 "model": "XMR",
 "position": "Rear",
@@ -9200,9 +11245,11 @@
 "flangeOffL": 33.0,
 "flangeOffR": 19.0,
 "midFlangeOffset": -7.0,
+"holeDia": 2.6,
 "weight": "306 g"
 },
 {
+"id": 367,
 "mfg": "White Industries",
 "model": "XMR Boost",
 "position": "Front",
@@ -9215,9 +11262,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 38.5,
 "midFlangeOffset": 5.8,
+"holeDia": 2.6,
 "weight": "180 g"
 },
 {
+"id": 368,
 "mfg": "White Industries",
 "model": "XMR Boost",
 "position": "Rear",
@@ -9233,6 +11282,7 @@
 "weight": "306 g"
 },
 {
+"id": 708,
 "mfg": "WTB",
 "model": "Freewheel (Grease Guard)",
 "position": "Front",
@@ -9245,9 +11295,11 @@
 "flangeOffL": 38.5,
 "flangeOffR": 38.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.6,
 "weight": "157 g"
 },
 {
+"id": 709,
 "mfg": "WTB",
 "model": "Freewheel (Grease Guard)",
 "position": "Rear",
@@ -9260,9 +11312,12 @@
 "flangeOffL": 29.5,
 "flangeOffR": 25.5,
 "midFlangeOffset": -2.0,
+"holeDia": 2.6,
+"note": "Left/right split of the flange spacing was estimated from an image.",
 "weight": "236 g"
 },
 {
+"id": 411,
 "mfg": "WTB",
 "model": "LASERDISC Lite",
 "position": "Front",
@@ -9275,9 +11330,11 @@
 "flangeOffL": 22.5,
 "flangeOffR": 35.0,
 "midFlangeOffset": 6.3,
+"holeDia": 2.5,
 "weight": "120 g"
 },
 {
+"id": 215,
 "mfg": "WTB",
 "model": "Laserdisc Lite",
 "position": "Rear",
@@ -9290,9 +11347,11 @@
 "flangeOffL": 27.0,
 "flangeOffR": 21.5,
 "midFlangeOffset": -2.8,
+"holeDia": 2.5,
 "weight": "265 g"
 },
 {
+"id": 540,
 "mfg": "WTB",
 "model": "LaserDisc Single Duty",
 "position": "Rear",
@@ -9305,9 +11364,12 @@
 "flangeOffL": 28.5,
 "flangeOffR": 35.5,
 "midFlangeOffset": 3.5,
+"holeDia": 2.6,
+"note": "From published specs, unconfirmed.",
 "weight": "285 g"
 },
 {
+"id": 512,
 "mfg": "WTB",
 "model": "Momentum (Grease Guard)",
 "position": "Front",
@@ -9320,9 +11382,11 @@
 "flangeOffL": 34.5,
 "flangeOffR": 34.5,
 "midFlangeOffset": 0.0,
+"holeDia": 2.4,
 "weight": "162 g"
 },
 {
+"id": 510,
 "mfg": "WTB",
 "model": "New Paradigm (Grease Guard)",
 "position": "Rear",
@@ -9335,6 +11399,7 @@
 "flangeOffL": 35.5,
 "flangeOffR": 21.0,
 "midFlangeOffset": -7.3,
+"holeDia": 2.4,
 "weight": "384 g"
 }
 ]

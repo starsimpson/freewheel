@@ -21,9 +21,8 @@ _Prepared 2026-07-06 for moving this project to another builder's Claude Code._
 > - **Invalid or incomplete builds show no length.** Blank inputs no longer count as zero.
 > - **Asymmetric rims** have a flip control. Rim-angle threshold defaults to 8°.
 > - **Bench sync** merges per item, newest edit wins, with tombstones for deletions.
-> - **Catalogue gap:** the scrape kept one row per mfg/model/position/OLN, so variants are
->   missing (e.g. DT Swiss 350 rear 142 and 148 in 6-bolt). It needs a re-scrape keyed on
->   Freespoke's own ids. Spoke-hole diameter, ERD source and comments were not captured either.
+> - **Catalogue re-scraped 2026-12-30**, keyed on Freespoke's own ids: **673 hubs** (was 622) and
+>   **571 rims** (was 561). See "Catalogue re-scrape" in §3 for sources, fields and what is missing.
 > - Tests: `npm test`. Bump `?v=N` on all three shared scripts together (now `v=7`).
 
 ---
@@ -136,7 +135,27 @@ Chronological, grouped. (Commit hashes in parentheses.)
   paginated listing (`/rims?Page=N`, `/hubs?Page=N`) was archived across 2024–2026. Pulled
   every page, parsed by mapping each page's header, deduped. Result: **561 rims, 622 hubs**
   (`data/rims.json`, `data/hubs.json`). Asymmetric L/R flange values are parsed into
-  structured fields. (`89a4750`)
+  structured fields. (`89a4750`) *Superseded by the re-scrape below.*
+- **Catalogue re-scrape (2026-12-30).** The first scrape kept one row per mfg/model/position/OLN.
+  Every row now carries Freespoke's `id` (its `/hub/NNN` or `/rim/NNN` number) and every variant is
+  kept. The Wayback Machine refused automated requests (429, code N3), so the pages came from
+  **Common Crawl** captures of kstoerz.com, 2018 to September 2025.
+  - *Totals.* Freespoke's last captured hub page (2025-09-07) counts 674 hubs; 673 are here. Its last
+    rim page (2025-06-15) lists 574 records by manufacturer, one of them a test entry (`zztest`, left
+    out); 571 of the other 573 are here. **Not recovered:** one Enviolo hub, one Sun rim and one Tern
+    rim, all added to Freespoke after most captures were made.
+  - *New fields.* Hubs: `holeDia` (587 rows). Rims: `erdSource` = `manufacturer` / `measured` /
+    `estimate` (226 rows). Both: `note`, in our own words, where Freespoke's comments affect a
+    dimension (washers, internal nipples, guessed ERDs, unverified offsets). Freespoke's comments are
+    not copied verbatim. A missing field means no detail page was captured, or the record changed
+    after it was. `holeDia` is shown but not sent to the calculator.
+  - *27 Mavic ERDs are guesses* (published SSD + 3 mm, or SSD and a catalogue), per Freespoke's author.
+  - *Existing rows changed:* Shutter Precision SV-9 74 mm (Freespoke revised it in 2025), Nexus Inter-8
+    OLN 132 → 132.5 (had been truncated), Alfine DH-S501 (DH-3D72 is now its own record), and the
+    Surly Ultra New Singlespeed Disc rear, which now has dimensions. Freespoke's second, empty Surly
+    record (id 279) is kept blank with a note. Three rims have no ERD on Freespoke and stay blank.
+  - *Do not overwrite on a future scrape:* `src: "manufacturer"` rows (hub ids 345, 346, 547),
+    `spokes: "sp"`, `lacing: "2:1"`.
 - A red-herring: 2015 `/rims/filter??Page=N` captures (double `?`) all returned page 1 —
   the owner corrected the pagination URL, which unblocked the scrape.
 - **Provenance model**: every value carries a source tier (`Catalogue` / `Measured` /
@@ -215,8 +234,8 @@ Every tracked file and what it contributes:
 | `bench.html` | The **Bench page**: Account panel (sign in/out), device-local/synced banner, editable Rims & Hubs tables, the folded-in **Measure** tools (two-spoke ERD helper + hub flange-dimension helper), and Export/Import + share-link. |
 | `rims.html` | Browsable **rim database** (sortable/filterable table, Source chips). Row actions: `+ bench` and `use` (sends ERD + parsed per-side offsets to the calculator). |
 | `hubs.html` | Browsable **hub database**, same pattern; `use` sends flange diameter + centre-to-flange (L/R) to the calculator. |
-| `data/rims.json` | **561 rims** scraped from the Archive. Fields incl. mfg, model, iso, erd, offsetDrilling, offsetAvg, widths, weight. |
-| `data/hubs.json` | **622 hubs**. Fields incl. mfg, model, position, oln, axle/brake/drive, flangeDia L/R, flangeOff L/R, midFlangeOffset, weight. |
+| `data/rims.json` | **571 rims** from archived Freespoke pages. Fields: id, mfg, model, iso, erd, erdSource, offsetDrilling, offsetAvg, widths, height, note, weight. |
+| `data/hubs.json` | **673 hubs**. Fields: id, mfg, model, position, oln, axle/brake/drive, flangeDia L/R, flangeOff L/R, midFlangeOffset, holeDia, note, weight; some have spokes, lacing, src. |
 | `render.yaml` | Render static-site blueprint (build = none, publish = repo root, cache header). |
 | `package.json` | Just the `test` script (`node tests/spoke.test.cjs`). No dependencies. |
 | `README.md` | Short project readme (features, run locally, deploy). |
@@ -283,8 +302,8 @@ Paste this into the new project's first conversation:
 > `spokecalc.js` (shared with `tests/spoke.test.cjs` — run `node tests/spoke.test.cjs`,
 > currently 28 passing; bump `spokecalc.js?v=N` in `index.html` when the math changes).
 > Voice is terse and professional for expert wheelbuilders — no thinking-out-loud, no
-> editorializing. The rim/hub DB (`data/*.json`, 561 rims / 622 hubs) was scraped from the
-> Internet Archive and is all unverified "Catalogue" provenance. The optional login/sync is
+> editorializing. The rim/hub DB (`data/*.json`, 571 rims / 673 hubs) was scraped from
+> archived Freespoke pages and is all unverified "Catalogue" provenance. The optional login/sync is
 > Supabase (keys in `cloud.js`) — I'll need to point it at **my own** Supabase project
 > (create it, run the `benches` table + RLS SQL, swap the URL/key) and my own Render deploy.
 > Workflow: verify in the browser, run tests, then commit + push to `main` (I review on the

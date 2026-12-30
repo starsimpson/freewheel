@@ -715,7 +715,7 @@ function populateBench(){
   $('benchRim').innerHTML = '<option value="">Rim — none / manual</option>' +
     b.rims.map(r=>`<option value="${escAttr(r.id)}">${escAttr((r.mfg||'?')+' '+(r.model||'')+' · '+(r.iso||'?')+' · ERD '+(dim(r.erd)||'?'))}</option>`).join('');
   $('benchHub').innerHTML = '<option value="">Hub — none / manual</option>' +
-    b.hubs.map(h=>`<option value="${escAttr(h.id)}">${escAttr((h.mfg||'?')+' '+(h.model||'')+' · '+(h.position||'?')+' · '+(h.oln||'?'))}</option>`).join('');
+    b.hubs.map(h=>`<option value="${escAttr(h.id)}">${escAttr((h.mfg||'?')+' '+(h.model||'')+' · '+[h.position||'?',h.oln||'?',h.axle,h.brake].filter(Boolean).join(' · '))}</option>`).join('');
   $('benchRim').value = b.rims.some(r=>r.id===keepR) ? keepR : '';
   $('benchHub').value = b.hubs.some(h=>h.id===keepH) ? keepH : '';
 }
