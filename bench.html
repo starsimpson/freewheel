@@ -23,7 +23,7 @@
     border:1px solid transparent; border-bottom:none; border-radius:8px 8px 0 0; margin-bottom:-1px}
   nav.tabs a:hover{color:var(--ink)}
   nav.tabs a.on{color:var(--ink); font-weight:600; background:#fff; border-color:var(--rule)}
-  main{max-width:1180px; margin:0 auto; padding:18px 20px 60px; display:grid; gap:20px}
+  main{max-width:1180px; margin:0 auto; padding:18px 20px 60px; display:grid; grid-template-columns:minmax(0,1fr); gap:20px}
   .banner{background:var(--amberbg); border:1px solid #f0e0b8; color:var(--amber);
     border-radius:9px; padding:12px 14px; font-size:13px; display:flex; gap:10px; align-items:flex-start}
   .banner b{color:#7a5200}
@@ -40,6 +40,10 @@
   tbody input:hover, tbody select:hover{border-color:var(--rule)}
   tbody input:focus, tbody select:focus{outline:none; border-color:var(--accent); background:#fff}
   tbody input.txt{min-width:90px}
+  tbody select{min-width:112px}
+  tbody input::placeholder{color:#c4c4c4}
+  tbody input.bad{border-color:var(--warn); color:var(--warn)}
+  #rimWrap,#hubWrap{overflow-x:auto}
   tbody input.num{text-align:right; min-width:56px}
   .src{font:600 10px/1.4 var(--mono); padding:1px 6px; border-radius:9px; background:#eef0f3; color:#586173}
   .src.you{background:#e7f6ec; color:#0a7d33}
@@ -59,6 +63,7 @@
   .msg{font-size:12px}
   .msg.err{color:var(--warn)} .msg.ok{color:#0a7d33}
   a{color:var(--accent)}
+  [hidden]{display:none !important}
   .btn:disabled{opacity:.4; cursor:default}
   .measure code{font-family:var(--mono); background:#f3f3f3; padding:1px 5px; border-radius:4px}
   .measure .calc{padding:14px; background:#fafbff; border:1px solid var(--rule); border-radius:8px; margin-top:8px}
@@ -111,14 +116,15 @@
 
   <div class="panel measure">
     <h2>Measure a rim — ERD</h2>
-    <p style="margin:6px 0"><code>ERD = S₁ + S₂ + G</code> — the straight line from one flush point through the centre to the other.</p>
+    <p style="margin:6px 0"><code>ERD = S₁ + S₂ + G</code> — the straight line from one flush point through the centre to the other. All three are taken at the <b>inside of the elbow</b>.</p>
     <div class="calc">
       <div class="mrow">
         <div class="fld"><label>S₁ <small>elbow → flush, mm</small></label><input id="s1" type="number" step="0.1" placeholder="289"></div>
         <div class="fld"><label>S₂ <small>elbow → flush, mm</small></label><input id="s2" type="number" step="0.1" placeholder="289"></div>
-        <div class="fld"><label>G <small>elbow gap, − if overlap</small></label><input id="g" type="number" step="0.1" placeholder="24"></div>
+        <div class="fld"><label>G <small>inside elbow → inside elbow, − if overlap</small></label><input id="g" type="number" step="0.1" placeholder="24"></div>
         <button class="btn" id="useErd" disabled>use this ERD →</button>
       </div>
+      <label id="keepOffRow" hidden style="display:block;margin-top:10px;font-size:13px"><input type="checkbox" id="keepOff"> Same rim as the calculator's: keep its drilling offset (<span id="keepOffVal"></span>)</label>
       <div class="out" id="erdOut"></div>
     </div>
     <details>
@@ -128,7 +134,7 @@
         <li>Thread a nipple onto each until the spoke end is <b>flush with the bottom of the screwdriver slot</b>.</li>
         <li>Measure each from the <b>inside of the elbow</b> to that flush point: <code>S₁</code> and <code>S₂</code>.</li>
         <li>Drop both into <b>two directly-opposite</b> spoke holes, nipples seated, spokes pointing toward the centre.</li>
-        <li>Measure the <b>gap between the two elbows</b> across the middle: <code>G</code> (negative if they overlap).</li>
+        <li>Pull both straight and measure across the middle from the <b>inside of one elbow to the inside of the other</b>: <code>G</code> (negative if they overlap). Gauging between the near faces of the wire instead reads two wire diameters short, about 4&nbsp;mm of ERD.</li>
       </ol>
     </details>
   </div>
@@ -148,8 +154,8 @@
     <details>
       <summary>How to take the measurements</summary>
       <ol>
-        <li><b>Flange PCD</b> (the spoke-hole circle): measure centre-to-centre across two opposite holes, or across the flange and subtract a hole diameter.</li>
-        <li><b>Centre-to-flange</b> (left and right): halve the over-locknut width to find the centre plane, then measure from a locknut face to each flange and subtract.</li>
+        <li><b>Flange PCD</b> (the spoke-hole circle): measure two opposite holes from outer edge to outer edge and subtract one hole diameter. Don't measure the outside of the flange.</li>
+        <li><b>Centre-to-flange</b> (left and right): halve the over-locknut width to find the centre plane, then measure from a locknut face (the end-cap face on a thru-axle hub) to the <b>middle of the flange's thickness</b>, and subtract that from half the width.</li>
       </ol>
     </details>
   </div>
@@ -175,8 +181,9 @@
   </div>
 </main>
 
-<script src="bench.js"></script>
-<script src="cloud.js"></script>
+<script src="spokecalc.js?v=7"></script>
+<script src="bench.js?v=7"></script>
+<script src="cloud.js?v=7"></script>
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
@@ -184,20 +191,23 @@ const $ = s => document.querySelector(s);
 // column specs: key, label, type ('text'|'num'|'int'|'pos')
 const RIM_COLS = [
   ['mfg','Manufacturer','text'],['model','Model','text'],['iso','ISO','int'],['erd','ERD','num'],
-  ['outerWidth','Outer W','num'],['innerWidth','Inner W','num'],['weight','Weight','text'],
+  ['offsetDrilling','Drilling offset','drill'],['outerWidth','Outer W','num'],['innerWidth','Inner W','num'],['weight','Weight','text'],
 ];
 const HUB_COLS = [
   ['mfg','Manufacturer','text'],['model','Model','text'],['position','Position','pos'],['oln','OLN','int'],
-  ['flangeDiaL','Flange Ø L','num'],['flangeDiaR','Flange Ø R','num'],
-  ['flangeOffL','Offset L','num'],['flangeOffR','Offset R','num'],['weight','Weight','text'],
+  ['flangeDiaL','PCD L','num'],['flangeDiaR','PCD R','num'],
+  ['flangeOffL','Centre-to-flange L','num'],['flangeOffR','Centre-to-flange R','num'],['spokes','Spokes','spokes'],['spOffL','SP offset L','num'],['spOffR','SP offset R','num'],['weight','Weight','text'],
 ];
 
 function parseVal(type, raw){
-  if(type==='text'||type==='pos') return raw;
-  if(raw==='') return null;
-  const n = (type==='int') ? parseInt(raw,10) : parseFloat(raw);
-  return isNaN(n) ? null : n;
+  if(type==='num'||type==='int') return Bench.num(raw);
+  return raw;
 }
+
+const esc = s => String(s==null?'':s).replace(/[<>&"]/g, c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+// an entry the calculator can't read is marked, not guessed at
+const bad = (type, raw) => String(raw).trim()!=='' && (type==='drill' ? !SpokeCalc.parseDrill(raw) : (type==='num'||type==='int') && Bench.num(raw)===null);
+const SELECTS = { pos:[['Front','Front'],['Rear','Rear']], spokes:[['','J-bend'],['sp','Straight-pull']] };
 
 function renderTable(wrap, cols, items, kind){
   if(!items.length){ wrap.innerHTML = `<div class="empty">No ${kind}s yet. Add one above, or use “+ bench” on the Rims / Hubs pages.</div>`; return; }
@@ -205,14 +215,15 @@ function renderTable(wrap, cols, items, kind){
   const rows = items.map(it => '<tr>' + cols.map(c=>{
     const [key,,type]=c;
     const val = it[key]==null ? '' : it[key];
-    if(type==='pos'){
-      return `<td><select data-id="${it.id}" data-key="${key}">`+
-        ['Front','Rear'].map(o=>`<option ${o===val?'selected':''}>${o}</option>`).join('')+`</select></td>`;
+    if(SELECTS[type]){
+      return `<td><select data-id="${esc(it.id)}" data-key="${key}" data-type="${type}">`+
+        SELECTS[type].map(([v,t])=>`<option value="${v}" ${v===val?'selected':''}>${t}</option>`).join('')+`</select></td>`;
     }
-    const cls = (type==='text') ? 'txt' : 'num';
-    return `<td><input class="${cls}" data-id="${it.id}" data-key="${key}" data-type="${type}" value="${String(val).replace(/"/g,'&quot;')}"></td>`;
+    const cls = (type==='text'||type==='drill') ? 'txt' : 'num';
+    const ph = type==='drill' ? ' placeholder="e.g. 3 L, -3 R"' : '';
+    return `<td><input class="${cls}" data-id="${esc(it.id)}" data-key="${key}" data-type="${type}"${ph} value="${esc(val)}"></td>`;
   }).join('') + `<td><span class="src ${it.src==='you'?'you':''}">${it.src==='you'?'Yours':'Catalogue'}</span></td>`
-    + `<td><button class="del" data-id="${it.id}" title="delete">×</button></td></tr>`).join('');
+    + `<td><button class="del" data-id="${esc(it.id)}" title="delete">×</button></td></tr>`).join('');
   wrap.innerHTML = `<table><thead>${head}</thead><tbody>${rows}</tbody></table>`;
 }
 
@@ -229,6 +240,7 @@ function onEdit(e){
   const id = el.getAttribute('data-id'); const key = el.getAttribute('data-key');
   if(!id || !key) return;
   const type = el.getAttribute('data-type') || (el.tagName==='SELECT' ? 'pos' : 'text');
+  el.classList.toggle('bad', bad(type, el.value));
   const patch = {}; patch[key] = parseVal(type, el.value);
   const isRim = !!Bench.load().rims.find(r=>r.id===id);
   (isRim ? Bench.updateRim : Bench.updateHub)(id, patch);
@@ -244,8 +256,8 @@ document.addEventListener('input', onEdit);
 document.addEventListener('change', onEdit);
 document.addEventListener('click', onDelete);
 
-$('#addRim').addEventListener('click', ()=>{ Bench.addRim({mfg:'',model:'',iso:622,erd:null,src:'you'}); refresh(); });
-$('#addHub').addEventListener('click', ()=>{ Bench.addHub({mfg:'',model:'',position:'Rear',oln:142,flangeDiaL:null,flangeDiaR:null,flangeOffL:null,flangeOffR:null,src:'you'}); refresh(); });
+$('#addRim').addEventListener('click', ()=>{ Bench.addRim({mfg:'',model:'',iso:622,erd:null,offsetDrilling:'',src:'you'}); refresh(); });
+$('#addHub').addEventListener('click', ()=>{ Bench.addHub({mfg:'',model:'',position:'Rear',oln:142,spokes:'',flangeDiaL:null,flangeDiaR:null,flangeOffL:null,flangeOffR:null,src:'you'}); refresh(); });
 
 $('#copyExp').addEventListener('click', ()=>{
   navigator.clipboard?.writeText($('#exp').value);
@@ -266,7 +278,7 @@ $('#impMerge').addEventListener('click', ()=>doImport('merge'));
 
 // share the bench as a no-account link (encodes the JSON in the URL)
 $('#shareLink').addEventListener('click', ()=>{
-  const url = location.origin + location.pathname + '#b=' + encodeURIComponent(JSON.stringify(Bench.load()));
+  const url = location.origin + location.pathname + '#b=' + encodeURIComponent(JSON.stringify(Bench.strip(Bench.load())));
   const m = $('#copyMsg');
   if(url.length > 8000){ m.textContent='Bench too large to share by link — use Copy instead.'; m.className='msg err'; return; }
   navigator.clipboard?.writeText(url);
@@ -277,7 +289,7 @@ $('#shareLink').addEventListener('click', ()=>{
 refresh();
 
 // if opened from a share link, load it into the import box for review
-(function(){
+function readShare(){
   const m = location.hash.match(/[#&]b=([^&]+)/);
   if(!m) return;
   try{
@@ -286,18 +298,19 @@ refresh();
     const msg = $('#impMsg'); msg.textContent = 'Shared bench loaded below — choose Import (replace) or (merge).'; msg.className='msg ok';
     history.replaceState(null, '', location.pathname);
   }catch(e){}
-})();
+}
+readShare();
+window.addEventListener('hashchange', readShare);
 
 // ---- optional cloud login + sync ----
 function renderAccount(u){
   const status=$('#acctStatus'), body=$('#acctBody'), box=$('#bannerBox'), text=$('#bannerText'), icon=box.querySelector('svg');
   if(u){
-    status.textContent='— synced';
-    body.innerHTML = `<div class="row" style="margin-top:0"><span class="msg">Signed in as <b>${(u.email||'you')}</b> — your bench syncs across devices.</span> <button class="btn ghost" id="signOut">Sign out</button></div>`;
+    body.innerHTML = `<div class="row" style="margin-top:0"><span class="msg">Signed in as <b>${esc(u.email||'you')}</b>.</span> <button class="btn ghost" id="signOut">Sign out</button></div>`;
     $('#signOut').addEventListener('click', ()=>Cloud.signOut());
     box.style.cssText='background:#e7f6ec;border:1px solid #bfe6cb;border-radius:9px;padding:12px 14px;font-size:13px;display:flex;gap:10px;align-items:flex-start;color:#0a7d33';
     if(icon) icon.style.display='none';
-    text.innerHTML='<b>Synced to your account.</b> This bench follows you onto any device you sign in on. Sign out and it stays on whatever device you are on — new edits won’t reach your account until you sign back in.';
+    text.innerHTML='<b>This bench syncs to your account</b> on any device you sign in on. Edits made while signed out are added the next time you sign in.';
   } else {
     status.textContent='— local only';
     box.style.cssText=''; if(icon) icon.style.display='';   // back to the amber device-local warning
@@ -316,7 +329,16 @@ function renderAccount(u){
     });
   }
 }
-if(window.Cloud){ Cloud.onUser(renderAccount); Cloud.onSync(refresh); }
+// a sync that lands while a cell is being edited waits until the edit is done
+function refreshWhenIdle(){
+  const a=document.activeElement;
+  if(a && a.matches('#rimWrap input, #rimWrap select, #hubWrap input, #hubWrap select')) a.addEventListener('blur', ()=>setTimeout(refreshWhenIdle,0), {once:true});
+  else refresh();
+}
+if(window.Cloud){
+  Cloud.onUser(renderAccount); Cloud.onSync(refreshWhenIdle);
+  Cloud.onStatus(s=>{ if(Cloud.user()) $('#acctStatus').textContent = {syncing:'— syncing…', synced:'— synced', error:'— not synced; will retry on the next edit'}[s] || ''; });
+}
 else { $('#acctBody').innerHTML='<span class="msg">Cloud sign-in is unavailable right now.</span>'; }
 
 // ---- measure helpers -> calculator inputs ----
@@ -325,6 +347,10 @@ function setCalc(obj){
   Object.assign(st,obj);
   try{ localStorage.setItem('spokes.state', JSON.stringify(st)); }catch(e){}
 }
+(function(){
+  let st={}; try{ st=JSON.parse(localStorage.getItem('spokes.state')||'{}')||{}; }catch(e){}
+  if(+st.oL||+st.oR||+st.ro){ $('#keepOffRow').hidden=false; $('#keepOffVal').textContent = (+st.oL||+st.oR) ? `${+st.oL||0} L, ${+st.oR||0} R` : `rim offset ${+st.ro}`; }
+})();
 let _erd=null;
 function recomputeErd(){
   const s1=parseFloat($('#s1').value), s2=parseFloat($('#s2').value), g=parseFloat($('#g').value);
@@ -335,18 +361,14 @@ function recomputeErd(){
   } else { _erd=null; $('#erdOut').textContent=''; $('#useErd').disabled=true; }
 }
 ['s1','s2','g'].forEach(id=>$('#'+id).addEventListener('input',recomputeErd));
-$('#useErd').addEventListener('click',()=>{ if(_erd!=null){ setCalc({erd:String(_erd.toFixed(1))}); location.href='index.html'; }});
+$('#useErd').addEventListener('click',()=>{ if(_erd!=null){ setCalc(Object.assign({erd:String(_erd.toFixed(1))}, $('#keepOff').checked ? {} : {oL:'0',oR:'0',ro:'0'})); location.href='index.html'; }});
 
 const hubIds=['hpcdL','hpcdR','hctfL','hctfR'];
-const hubCheck=()=>{ $('#useHub').disabled = !hubIds.some(id=>isFinite(parseFloat($('#'+id).value))); };
+const hubCheck=()=>{ $('#useHub').disabled = !hubIds.every(id=>isFinite(parseFloat($('#'+id).value))); };
 hubIds.forEach(id=>$('#'+id).addEventListener('input',hubCheck));
 $('#useHub').addEventListener('click',()=>{
-  const o={}, get=id=>parseFloat($('#'+id).value);
-  if(isFinite(get('hpcdL'))) o.dL=String(get('hpcdL'));
-  if(isFinite(get('hpcdR'))) o.dR=String(get('hpcdR'));
-  if(isFinite(get('hctfL'))) o.wL=String(get('hctfL'));
-  if(isFinite(get('hctfR'))) o.wR=String(get('hctfR'));
-  setCalc(o); location.href='index.html';
+  const get=id=>parseFloat($('#'+id).value);
+  setCalc(Bench.hubFields({flangeDiaL:get('hpcdL'),flangeDiaR:get('hpcdR'),flangeOffL:get('hctfL'),flangeOffR:get('hctfR')})); location.href='index.html';
 });
 </script>
 </body>

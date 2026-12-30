@@ -64,7 +64,8 @@
   .colhdr span:first-child{text-align:left}
 
   /* results */
-  .results{width:100%; border-collapse:collapse; font-size:13px}
+  .results{width:100%; border-collapse:collapse; font-size:13px; table-layout:fixed}
+  .results th:first-child{width:26%}
   .results th,.results td{padding:6px 8px; border-bottom:1px solid var(--rule); text-align:right}
   .results th:first-child,.results td:first-child{text-align:left; color:var(--muted)}
   .results thead th{color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:.06em}
@@ -88,6 +89,9 @@
   .dethead{font-size:11px; color:var(--muted); padding:6px 10px; border-top:1px solid var(--rule); text-align:center}
   svg text{font-family:var(--mono); fill:var(--ink)}
   svg text.halo{paint-order:stroke; stroke:#fff; stroke-width:3px; stroke-linejoin:round}
+  .mini{font:12px var(--mono); padding:4px 10px; margin-top:10px; border:1px solid var(--rule); background:#fff; border-radius:6px; cursor:pointer}
+  .mini:hover{border-color:var(--accent); color:var(--accent)}
+  [hidden]{display:none !important}
   .toggle{display:flex; gap:6px; margin:10px 0 0}
   .toggle button{font:12px var(--mono); padding:4px 10px; border:1px solid var(--rule);
     background:#fff; border-radius:6px; cursor:pointer}
@@ -100,7 +104,7 @@
   @media print{
     @page{ margin:12mm; }
     body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    header, nav.tabs, .foot, #permalink, .hint, #advnote, #patwarn,
+    header, nav.tabs, .foot, #permalink, .hint:not(#advnote):not(#patwarn),
     main > section:first-child { display:none !important; }
     main{ display:block !important; max-width:none !important; padding:0 !important; }
     .panel{ border:none !important; padding:0 !important; margin:0 0 8px !important; }
@@ -149,14 +153,15 @@
       <h2>Rim</h2>
       <div class="colhdr"><span>&nbsp;</span><span>Left</span><span>Right</span></div>
       <div class="grid">
-        <div class="lab">ERD <small>effective rim diameter, mm</small></div>
+        <div class="lab">ERD <small>to the bottom of the nipple slot, mm</small></div>
         <input id="erd" class="single" type="number" step="0.1" min="1" value="602.3" style="width:158px">
-        <div class="lab">Rim offset <small>asymmetric rim; + toward drive/right</small></div>
+        <div class="lab">Rim offset <small>+ shifts holes right; rear asym rims are usually −</small></div>
         <input id="ro" class="single" type="number" step="0.1" value="0" style="width:158px">
         <div class="lab">Drilling offset <small>+ moves L nipple left / R nipple right</small></div>
         <input id="oL" type="number" step="0.1" value="0">
         <input id="oR" type="number" step="0.1" value="0">
       </div>
+      <button type="button" class="mini" id="flipRim" title="Turn an asymmetric rim around. Catalogue rims load in rear-wheel orientation; a front disc wheel usually wants the reverse.">⇄ flip rim</button>
     </div>
 
     <div class="panel">
@@ -169,10 +174,8 @@
         <div class="lab">Flange PCD <small>spoke-hole circle dia, mm</small></div>
         <input id="dL" type="number" step="0.1" min="1" value="40.5">
         <input id="dR" type="number" step="0.1" min="1" value="55">
-        <div class="lab">Spoke-hole dia (flange) <small>hub drilling; ½ subtracted from length</small></div>
+        <div class="lab">Spoke-hole dia (flange) <small>½ subtracted from length; J-bend only</small></div>
         <input id="sd" class="single" type="number" step="0.1" min="0" value="2.6" style="width:158px">
-        <div class="lab">Flange thickness <small>at the spoke holes, mm — for clearance</small></div>
-        <input id="ft" class="single" type="number" step="0.1" min="0" value="2.6" style="width:158px">
       </div>
     </div>
 
@@ -185,11 +188,20 @@
         <input id="sg" class="single" type="number" step="0.1" min="0" value="2.0" style="width:158px">
         <div class="lab">Gauge at centre <small>thin section, mm — for stretch</small></div>
         <input id="sgc" class="single" type="number" step="0.1" min="0" value="1.8" style="width:158px">
-        <div class="lab">Spoke style <small>straight-pull omits the ½-hole</small></div>
+        <div class="lab">Spoke style</div>
         <select id="spStyle" class="single" style="width:158px">
           <option value="jbend">J-bend</option>
           <option value="sp">Straight-pull</option>
         </select>
+      </div>
+      <div id="spRow" hidden>
+        <div class="colhdr" style="margin-top:12px"><span>&nbsp;</span><span>Left</span><span>Right</span></div>
+        <div class="grid">
+          <div class="lab">Spoke offset <small>crossing point → head seat, ±mm, from the hub maker</small></div>
+          <input id="spL" type="number" step="0.1">
+          <input id="spR" type="number" step="0.1">
+        </div>
+        <p class="hint">Straight-pull PCD is the circle through the crossing points, not the head seats.</p>
       </div>
     </div>
 
@@ -199,8 +211,8 @@
       <div class="grid">
         <div class="lab"># Spokes <small>total holes</small></div>
         <select id="n" class="single">
-          <option>16</option><option>20</option><option>24</option><option>28</option>
-          <option selected>32</option><option>36</option><option>40</option><option>48</option>
+          <option>16</option><option>18</option><option>20</option><option>21</option>
+          <option>24</option><option>27</option><option>28</option><option selected>32</option><option>36</option><option>40</option><option>48</option>
         </select>
         <div class="lab">Lacing pattern <small>per side · CF = crow's foot</small></div>
         <select id="xL" style="width:74px">
@@ -217,12 +229,14 @@
         </select>
         <div class="lab">Hub offset <small>+ shifts whole hub right (fatbike)</small></div>
         <input id="ho" class="single" type="number" step="0.1" value="0" style="width:158px">
-        <div class="lab">Build tension <small>kgf; only used for stretch comp.</small></div>
+        <div class="lab">Build tension <small>tighter side, kgf; for stretch comp.</small></div>
         <input id="tension" class="single" type="number" step="5" value="110" style="width:158px">
         <div class="lab">Rim-angle warn <small>total angle at rim red above, °</small></div>
-        <input id="totalWarn" class="single" type="number" step="0.5" min="0" value="6" style="width:158px">
-        <div class="lab">2:1 triplet <small>right (drive) gets 2× the spokes</small></div>
+        <input id="totalWarn" class="single" type="number" step="0.5" min="0" value="8" style="width:158px">
+        <div class="lab">2:1 triplet <small>one flange gets 2× the spokes</small></div>
         <label class="single" style="justify-self:start; font:13px var(--mono); display:flex; gap:7px; align-items:center"><input id="triplet" type="checkbox" style="width:auto"> 2:1 lacing</label>
+        <div class="lab" id="heavyLab" hidden>2× side <small>rear: usually right; front disc: left</small></div>
+        <select id="heavy" class="single" hidden><option value="R">Right</option><option value="L">Left</option></select>
         <div class="lab">Spoke stretch <small>cut shorter by elongation at tension</small></div>
         <label class="single" style="justify-self:start; font:13px var(--mono); display:flex; gap:7px; align-items:center"><input id="stretch" type="checkbox" style="width:auto"> compensate</label>
       </div>
@@ -238,16 +252,16 @@
       <table class="results">
         <thead><tr><th></th><th>Left</th><th>Right</th></tr></thead>
         <tbody>
-          <tr class="big"><td title="Hub flange hole to thread end. = √(R²+r²+f²−2·R·r·cosθ) − ½·flange-hole. Geometric length unless spoke-stretch compensation is ticked.">Spoke length</td><td id="r_len_L"></td><td id="r_len_R"></td></tr>
-          <tr><td title="3-D gap between this spoke and the crossing neighbour's head: √(g² + flange-thickness²) − head-radius − elbow-radius, where g is the in-plane distance from that hole to the spoke line. Approximate; read the hub-detail diagram too.">Spoke head clearance</td><td id="r_clr_L"></td><td id="r_clr_R"></td></tr>
+          <tr class="big"><td title="Inside of the elbow to thread end. = √(R²+r²+f²−2·R·r·cosθ) − ½·flange-hole. Geometric length unless spoke-stretch compensation is ticked.">Spoke length</td><td id="r_len_L"></td><td id="r_len_R"></td></tr>
+          <tr><td title="Gap between this spoke and the head it passes next to its own hole, on the same face of the flange. Negative: the spoke lies over that head.">Spoke head clearance</td><td id="r_clr_L"></td><td id="r_clr_R"></td></tr>
           <tr><td title="Angle between the spoke and the plane of the wheel = atan(f / in-plane run). Bigger braces the wheel better laterally.">Bracing angle</td><td id="r_brace_L"></td><td id="r_brace_R"></td></tr>
-          <tr><td title="Tighter side pinned at 100%; the other is its true ratio (∝ 1/sin bracing). The offset rule-of-thumb is a close approximation.">Tension distribution</td><td id="r_tens_L"></td><td id="r_tens_R"></td></tr>
-          <tr><td title="How far off radial the spoke leaves the hub flange. 90° is a perfectly tangential exit.">Flange exit angle</td><td id="r_exit_L"></td><td id="r_exit_R"></td></tr>
-          <tr><td title="The angle the spoke makes with the rim, seen from the side (in the plane of the wheel).">Wrap angle (at rim)</td><td id="r_wrap_L"></td><td id="r_wrap_R"></td></tr>
+          <tr><td title="Tighter side pinned at 100%; the other is its true ratio (∝ 1 / (spokes on that side · sin bracing)).">Tension distribution</td><td id="r_tens_L"></td><td id="r_tens_R"></td></tr>
+          <tr><td title="How far off radial the spoke leaves the hub flange. 90° is tangential; more is past tangential.">Flange exit angle</td><td id="r_exit_L"></td><td id="r_exit_R"></td></tr>
+          <tr><td title="How far off radial the spoke meets the rim, seen from the side (in the plane of the wheel).">Wrap angle (at rim)</td><td id="r_wrap_L"></td><td id="r_wrap_R"></td></tr>
           <tr><td title="Total nipple-to-rim misalignment: the wrap angle (side view) and the bracing angle (edge-on) combined in 3-D.">Total angle at rim</td><td id="r_total_L"></td><td id="r_total_R"></td></tr>
         </tbody>
       </table>
-      <p class="hint">Hover any row label for its definition. The <b>order</b> line rounds to the nearest mm (and the nearest even length, since many spokes are stocked in 2&nbsp;mm steps); when in doubt, don't round <i>up</i> past the rim. <b>Head clearance</b> turns red when it's tight (the head and its crossing neighbour may foul — drop a cross, or check the hub-detail diagram). Crow's foot reports its two lengths (radial + crossed). Full method below.</p>
+      <p class="hint">Hover any row label for its definition. <b>Even-only</b> shows the 2&nbsp;mm stock lengths either side, and how far each is from the calculated length. <b>Head clearance</b> below zero means the spoke lies over its neighbour's head. Full method below.</p>
       <p class="hint" id="patwarn" style="font-weight:600;color:var(--warn);font-size:13px"></p>
       <p class="hint" id="advnote"></p>
     </div>
@@ -275,143 +289,125 @@
 
 <div class="foot">
   <details open>
-    <summary>The math — every formula, and the choices we made (please check our work)</summary>
+    <summary>The math: every formula, and where it is approximate</summary>
     <div style="max-width:820px">
 
-    <p><b>Why this is spelled out.</b> This tool is free, shows no ads, and tracks nothing — and
-    a spoke calculator is only worth using if you can trust it. Trust comes from being able to
-    <i>check it</i>, not from being asked to. So every number below is defined, every modelling
-    choice is stated plainly (including where we differ from other tools and where we're
-    deliberately approximate), the math lives in one small file —
-    <a href="https://github.com/starsimpson/freewheel/blob/main/spokecalc.js"><code>spokecalc.js</code></a>
-    — with a <a href="https://github.com/starsimpson/freewheel/blob/main/tests/spoke.test.cjs">test
-    suite</a> that cross-checks every length against an independent 3-D computation. <b>View
-    Source</b>, or read it on <a href="https://github.com/starsimpson/freewheel">GitHub</a>. If
-    you find an error, that's a bug we want to fix.</p>
+    <p>Every number is defined below, along with where it is approximate. The math lives in one file,
+    <a href="https://github.com/starsimpson/freewheel/blob/main/spokecalc.js"><code>spokecalc.js</code></a>,
+    and its <a href="https://github.com/starsimpson/freewheel/blob/main/tests/spoke.test.cjs">test suite</a>
+    checks it against published examples and against wheels built hole by hole from 3-D coordinates.
+    If you find an error, please report it on <a href="https://github.com/starsimpson/freewheel">GitHub</a>.</p>
 
     <h4 style="margin:14px 0 4px">Spoke length</h4>
     <p><code>L = √(R² + r² + f² − 2·R·r·cos θ) − ½·(flange spoke-hole dia)</code></p>
     <ul style="margin:4px 0 0">
-      <li><code>R = ERD / 2</code> — the rim's effective radius, the point the spoke end should reach.</li>
-      <li><code>r = flange PCD / 2</code> — radius of the hub's spoke-hole circle.</li>
-      <li><code>f</code> — axial centre-to-flange run, adjusted by hub offset and by rim offset. <b>Offset / asymmetric rims</b> drill each side's holes off-centre (e.g. <code>6.3 L, −6.3 R</code> shifts the whole bed sideways; <code>11 L, 11 R</code> widens it) — picking such a rim fills the per-side <b>drilling offsets</b> straight from the catalogue.</li>
-      <li><code>θ = crosses × 720 / spoke-count</code> — angle at the axle between a hub hole and its rim hole.</li>
-      <li>We subtract <b>half the hub flange hole</b> (the spoke seats against the far side of the hole). This is a <i>hub</i> dimension — that's why it lives in the Hub panel.</li>
+      <li><code>R = ERD / 2</code>. ERD here runs to the <b>bottom of the nipple's screwdriver slot</b>. Some makers publish the nipple-seat diameter instead, which makes spokes about 3&nbsp;mm short if entered as ERD.</li>
+      <li><code>r = flange PCD / 2</code>, the hub's spoke-hole circle, hole centre to hole centre.</li>
+      <li><code>f</code> is the sideways distance from the flange's centre to its rim holes: centre-to-flange, adjusted for hub offset, rim offset and drilling offset. <b>Asymmetric rims</b> shift both sides' holes the same way (<code>6.3 L, −6.3 R</code>); wide double-drilled rims move them apart (<code>11 L, 11 R</code>). Catalogue rims load in rear-wheel orientation, with the holes away from the drive side. <b>Flip rim</b> turns the rim around, as for most front disc wheels.</li>
+      <li><code>θ = crosses × 360 / (spokes on that flange)</code>, the angle at the axle between a hub hole and its rim hole.</li>
+      <li><b>Half the flange hole</b> comes off because the elbow bears on the hole's outer edge. L is measured from the inside of the elbow.</li>
     </ul>
 
-    <h4 style="margin:14px 0 4px">Three choices a careful builder should know about</h4>
-    <ul style="margin:4px 0 0">
-      <li><b>Spoke-stretch compensation (optional).</b> By default we report the <i>geometric</i> length, like spocalc, DT and Sapim. Tick <b>compensate</b> and each spoke is shortened by the elongation it takes at tension — <code>ΔL = T·L/(E·A)</code>, with <code>E = 200&nbsp;GPa</code> and <code>A = π·(centre&nbsp;gauge/2)²</code> (a spoke stretches in its thin centre, so we use the <b>centre</b> gauge). Each side stretches by its <i>own</i> tension share, not the full build tension.</li>
-      <li><b>Bench measurements beat catalogue specs.</b> Manufacturer ERD especially is often optimistic. When precision matters, measure your own rim (two-spoke method) and hub.</li>
-    </ul>
+    <h4 style="margin:14px 0 4px">Spoke stretch (optional)</h4>
+    <p>Lengths are <i>geometric</i> by default, like spocalc's. Tick <b>compensate</b> and each spoke is shortened by
+    <code>ΔL = T·L/(E·A)</code>, with <code>E = 200&nbsp;GPa</code> and <code>A = π·(centre&nbsp;gauge/2)²</code>. The build tension is the
+    tighter side's; the other side stretches by its own share. If you already round down to allow for stretch, leave this off.</p>
 
     <h4 style="margin:14px 0 4px">The other numbers</h4>
     <ul style="margin:4px 0 0">
-      <li><b>Bracing angle</b> = atan(f / in-plane&nbsp;run) — the spoke's angle to the wheel plane; more is better lateral support.</li>
-      <li><b>Tension distribution</b> — for the wheel to sit centred, T·sin(bracing) must match on both sides, so tension ∝ 1/sin(bracing). We pin the tighter side at 100% and show the other as its true ratio. The familiar "offset ratio" (e.g. 50%) is the small-angle approximation of the same thing.</li>
-      <li><b>Flange exit angle</b> — how far off radial the spoke leaves the hub; 90° is a perfectly tangential exit.</li>
-      <li><b>Wrap angle</b> — the angle the spoke makes with the rim, seen from the side. <b>Total angle at rim</b> combines the wrap angle with the bracing angle (edge-on) into the true 3-D misalignment of the spoke with the nipple: <code>acos(cos&nbsp;wrap · cos&nbsp;bracing)</code> — the larger it is, the more the nipple wants a washer or a swivelling seat.</li>
+      <li><b>Bracing angle</b> = atan(f / in-plane&nbsp;run), the spoke's angle to the wheel plane.</li>
+      <li><b>Tension distribution</b>: for the rim to sit centred, the sideways pull of each side must match, so tension ∝ 1&nbsp;/&nbsp;(spokes on that side · sin&nbsp;bracing). The tighter side is 100%.</li>
+      <li><b>Flange exit angle</b>: how far off radial the spoke leaves the hub. 90° is tangential; more is past tangential.</li>
+      <li><b>Wrap angle</b>: how far off radial the spoke meets the rim, seen from the side. <b>Total angle at rim</b> combines it with the bracing angle, <code>acos(cos&nbsp;wrap · cos&nbsp;bracing)</code>. The red threshold is yours to set. Rims with angled drilling tolerate more.</li>
     </ul>
 
-    <h4 style="margin:14px 0 4px">Head clearance (g) — how we compute it</h4>
-    <p>A spoke leaves its flange hole running <i>tangent</i> to a circle of radius
-    <code>p = R·r·sin θ / in-plane</code> (the circle the crossing spokes wrap around). Its nearest
-    crossing neighbour's hole sits one hole over, at flange angle
-    <code>φ = 360 / (spokes on that flange)</code>. <code>g</code> is the perpendicular distance from
-    that neighbour's hole to this spoke's straight line:</p>
-    <p style="margin:6px 0"><code>g = p·(cos φ − 1) + √(r² − p²)·sin φ</code>, then
-    <code>clearance = √(g² + flange_thickness²) − head_dia/2 − elbow_gauge/2</code></p>
-    <p>The neighbour's head sits on the far face of the flange (or recessed in its hole), so it's
-    offset from the passing spoke <i>axially</i> by roughly the flange thickness — the real gap is
-    that 3-D distance, less the passing spoke's radius (½ elbow gauge) and the head's radius
-    (½ head dia). Sanity check on <code>g</code>: a <b>radial</b> spoke has <code>p = 0</code>, so
-    <code>g = r·sin φ</code> (just the chord spacing between holes); as the lacing turns tangential
-    <code>p → r</code> and <code>g → r·(cos φ − 1)</code>, i.e. the spoke line crosses the neighbour
-    hole, and only the flange thickness keeps the head clear. It's an approximation of a genuinely
-    3-D interaction, so treat the number as a guide and read the hub-detail diagram (drawn at a
-    shared scale for both flanges) alongside it; for crow's foot it's computed on the crossed spokes.</p>
+    <h4 style="margin:14px 0 4px">Head clearance</h4>
+    <p>Heads alternate from one face of the flange to the other. A spoke lying on one face therefore runs past the head of
+    the <i>next hole in the direction it leans</i>, which sits on that same face. <code>g</code> is the distance from that hole's
+    centre to the spoke's centreline:</p>
+    <p style="margin:6px 0"><code>g = r·sin φ·cos β + r·(1 − cos φ)·sin β</code>, then
+    <code>clearance = g − ½·head dia − ½·elbow gauge</code></p>
+    <p>with <code>φ = 360 / (spokes on that flange)</code> and <code>β</code> the flange exit angle. Below zero, the spoke lies over
+    its neighbour's head and has to bend around it. This matches the usual rule that the most crosses a wheel takes is about
+    spokes&nbsp;÷&nbsp;9: 28h&nbsp;3× and 36h&nbsp;3× clear, 24h&nbsp;3× and 32h&nbsp;4× don't. It treats the spoke as straight and lying flat on
+    the flange, so near zero, trust the hub in your hand.</p>
 
     <h4 style="margin:14px 0 4px">Lacing patterns</h4>
-    <p>Each spoke's angle at the axle is <code>θ = crosses × 360 / (spokes on that flange)</code>.
-    We support <b>radial (0×) through 5-cross</b> (one length), <b>crow's foot</b> — a repeating
-    radial + crossed group that yields <i>two</i> lengths and needs the spokes-per-side divisible
-    by&nbsp;3 (24/36/48h) — and <b>2:1 "triplet"</b>, where the drive (right) flange carries twice
-    the spokes of the other. In 2:1 each flange uses its <i>own</i> spoke count for θ and for the
-    tension balance (so the heavy side runs slacker — the whole point of the pattern); it needs the
-    total divisible by&nbsp;6. <i>Honest caveat:</i> real 2:1 spaces the rim holes slightly
-    unevenly, so true lengths can sit a fraction of a millimetre off the even-distribution value we
-    report.</p>
+    <ul style="margin:4px 0 0">
+      <li><b>Radial to 5×</b>: one length per side. Crossed lacing needs an even number of spokes on the flange.</li>
+      <li><b>Crow's foot</b>: one radial spoke with a crossed pair over it, so two lengths. Needs spokes per side divisible by&nbsp;3.</li>
+      <li><b>2:1</b>: one flange carries twice the spokes, usually the drive side on a rear wheel and the rotor side on a front disc. θ and tension use each flange's own count. On an <b>evenly drilled rim</b> the double side's holes come in pairs that sit a quarter of a hole pitch off even spacing. That gives two ways to lace a crossed double side, with different lengths (3.4&nbsp;mm apart at 24h&nbsp;3×), and both are shown. A rim drilled specially for 2:1 has its own spacing; the evenly-spaced-per-side length is given for reference.</li>
+    </ul>
 
     <h4 style="margin:14px 0 4px">Straight-pull hubs</h4>
-    <p>Set <b>Spoke style → straight-pull</b> and we drop the ½-hole term, since a straight-pull
-    head seats in the flange hole instead of wrapping a J-bend elbow around it. Straight-pull
-    geometry varies by hub, so treat this as first-order and use the maker's own flange figures
-    when you have them.</p>
+    <p>For crossed straight-pull, PCD is the circle through the points where each pair of spokes crosses at the hub. That point sits
+    midway between two rim holes and isn't counted as a cross, so <code>θ = (crosses + ½) × 360 / (spokes on that flange)</code>. Then
+    the <b>spoke offset</b>, from the crossing point to the head's seat, is added; it can be negative. Both figures come from the hub
+    maker, and an error in the offset goes straight into the length, so no length is shown without it. Radial straight-pull needs neither.</p>
 
     </div>
   </details>
-  <p style="margin-top:14px">Free and open. No data leaves your browser — it's one static page, all
-  calculations in JavaScript you can read. Source on
-  <a href="https://github.com/starsimpson/freewheel">GitHub</a>. © 2026.</p>
+  <p style="margin-top:14px">All calculations run in your browser. Your bench stays there too, unless you sign in to sync it.
+  Source on <a href="https://github.com/starsimpson/freewheel">GitHub</a>. © 2026.</p>
   <p>The rim &amp; hub database was recovered from the <b>Internet Archive</b>'s Wayback Machine. If this
   site is useful to you, please <a href="https://archive.org/donate/">donate to the Archive</a> — they
   saved this data so it could live on.</p>
 </div>
 
-<script src="spokecalc.js?v=6"></script>
-<script src="bench.js"></script>
-<script src="cloud.js"></script>
+<script src="spokecalc.js?v=7"></script>
+<script src="bench.js?v=7"></script>
+<script src="cloud.js?v=7"></script>
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
 const SVGNS = "http://www.w3.org/2000/svg";
 // the pure math lives in spokecalc.js (shared with the test suite)
-const { D2R, R2D, compute } = SpokeCalc;
+const { D2R, R2D, compute, parseDrill, flipRim } = SpokeCalc;
 
-const FIELDS = ["erd","ro","oL","oR","sd","ft","sg","sgc","headD","wL","wR","dL","dR","n","xL","xR","spStyle","ho","tension","totalWarn"];
-const STRINGS = ["xL","xR","spStyle"];        // selects read as strings
-const BOOLS = ["stretch","triplet"];          // checkboxes
+const FIELDS = ["erd","ro","oL","oR","sd","sg","sgc","headD","wL","wR","dL","dR","n","xL","xR","spStyle","spL","spR","heavy","ho","tension","totalWarn"];
+const STRINGS = ["xL","xR","spStyle","heavy"];   // selects read as strings
+const BOOLS = ["stretch","triplet"];             // checkboxes
+const ZERO_IF_BLANK = ["ro","oL","oR","ho","totalWarn"];   // blank means "none"; any other blank stays NaN
 
 // ---- read inputs ----
 function read(){
   const v = {};
   for(const f of FIELDS){
-    if(STRINGS.includes(f)) v[f] = $(f).value;
-    else v[f] = parseFloat($(f).value) || 0;
+    if(STRINGS.includes(f)){ v[f] = $(f).value; continue; }
+    const x = parseFloat($(f).value);
+    v[f] = (isNaN(x) && ZERO_IF_BLANK.includes(f)) ? 0 : x;
   }
-  v.n = Math.max(8, Math.round(v.n));
-  for(const k of ['erd','dL','dR']) v[k] = Math.max(0.1, v[k]);   // diameters must be positive
-  for(const k of ['sd','sg','sgc','headD']) v[k] = Math.max(0, v[k]);
   for(const b of BOOLS) v[b] = $(b).checked;
   return v;
 }
 
 // ---- formatting / results table ----
-function fmt(x,dp=1){ return (x).toFixed(dp); }
-function setText(id,txt,cls){ const e=$(id); e.textContent=txt; e.className = (cls||"")+" "+(e.classList.contains('val')?'':''); if(cls) e.classList.add(cls); else e.classList.remove('warn','ok'); }
+function fmt(x,dp=1){ return Number.isFinite(x) ? x.toFixed(dp).replace(/^-(0(\.0+)?)$/,'$1') : '—'; }
+const signed = x => (x<0 ? '−' : '+') + Math.abs(x).toFixed(1);
 
-// nearest practical spoke length(s) to order/cut
+// nearest mm, plus the 2 mm stock lengths either side when that isn't one of them
 function roundText(len){
-  const mm = Math.round(len), even = Math.round(len/2)*2;
-  return (mm===even) ? `order ${mm} mm` : `order ${mm} mm · ${even} if even-only`;
+  const mm = Math.round(len);
+  if(mm % 2 === 0) return `order ${mm} mm`;
+  return `order ${mm} mm<br>even-only ${mm-1} (${signed(mm-1-len)}) / ${mm+1} (${signed(mm+1-len)})`;
 }
 
 function lenCell(s){
   if(s.groups.length===1){
     const g=s.groups[0];
+    if(g.alt) return g.alt.map((l,i)=>`<div${i?' style="margin-top:8px"':''}>${fmt(l,1)}<small>${i?'pairs don’t cross at the rim':'pairs cross at the rim'}<br>${roundText(l)}</small></div>`).join('');
     return `${fmt(g.len,1)}<small>${roundText(g.len)}</small>`;
   }
   return s.groups.map(g =>
-    `<div style="font:14px/1.4 var(--mono)">${fmt(g.len,1)} `+
-    `<span style="color:var(--muted);font-size:11px">${g.label} ×${Math.round(g.count)} · ${roundText(g.len)}</span></div>`
+    `<div style="margin-bottom:6px;font-size:16px">${fmt(g.len,1)}<small>${g.label} ×${Math.round(g.count)} · ${roundText(g.len)}</small></div>`
   ).join('');
 }
 function renderResults(v, c){
-  const put=(id,t,cls)=>{const e=$(id); e.textContent=t; e.classList.remove('warn','ok'); if(cls)e.classList.add(cls);};
-  $('r_len_L').innerHTML = lenCell(c.L);  $('r_len_R').innerHTML = lenCell(c.R);
-  const clrCls = v => v < 0.5 ? 'warn' : 'ok';
-  put('r_clr_L', fmt(c.L.clr,1)+' mm', clrCls(c.L.clr));
-  put('r_clr_R', fmt(c.R.clr,1)+' mm', clrCls(c.R.clr));
+  const put=(id,t,cls)=>{const e=$(id); e.textContent=c.valid?t:'—'; e.classList.remove('warn','ok'); if(cls && c.valid)e.classList.add(cls);};
+  $('r_len_L').innerHTML = c.valid ? lenCell(c.L) : '—';
+  $('r_len_R').innerHTML = c.valid ? lenCell(c.R) : '—';
+  const clr = s => !Number.isFinite(s.clr) ? ['—',''] : s.clr < 0 ? [fmt(s.clr,1)+' mm · over the head','warn'] : [fmt(s.clr,1)+' mm','ok'];
+  put('r_clr_L', ...clr(c.L)); put('r_clr_R', ...clr(c.R));
   put('r_brace_L', fmt(c.L.brace,1)+'°'); put('r_brace_R', fmt(c.R.brace,1)+'°');
   put('r_tens_L', Math.round(c.L.tens)+'%'); put('r_tens_R', Math.round(c.R.tens)+'%');
   put('r_exit_L', fmt(c.L.exit,1)+'°'); put('r_exit_R', fmt(c.R.exit,1)+'°');
@@ -419,13 +415,13 @@ function renderResults(v, c){
   const totCls = a => (v.totalWarn>0 && a>v.totalWarn) ? 'warn' : '';
   put('r_total_L', fmt(c.L.total,1)+'°', totCls(c.L.total));
   put('r_total_R', fmt(c.R.total,1)+'°', totCls(c.R.total));
-  $('patwarn').textContent = c.valid ? '' : (v.triplet
-    ? "2:1 triplet needs the spoke count divisible by 6 — use 24, 36, or 48."
-    : "Crow's foot needs the spokes-per-side divisible by 3 — use 24, 36, or 48 spokes.");
-  // advisory: stretch compensation (per side, using the centre gauge)
-  $('advnote').textContent = v.stretch
-    ? `Cut shorter for spoke stretch at ${v.tension} kgf (centre gauge ${v.sgc} mm): left −${fmt(c.L.stretchDelta,1)} mm, right −${fmt(c.R.stretchDelta,1)} mm.`
-    : '';
+  $('patwarn').textContent = [...c.errors, ...(c.valid ? c.warnings : [])].join(' ');
+  // advisories: what has been taken off, and which of the 2:1 lengths applies
+  const notes=[];
+  if(c.valid && v.stretch) notes.push(`Lengths include stretch at ${v.tension} kgf on the tighter side (centre gauge ${v.sgc} mm): left −${fmt(c.L.stretchDelta,1)} mm, right −${fmt(c.R.stretchDelta,1)} mm.`);
+  const h = c.L.alt ? c.L : c.R;
+  if(c.valid && h.alt) notes.push(`2:1 on an evenly drilled rim: the shorter length is for lacing where the two spokes in each adjacent pair of ${c.L.alt?'left':'right'} holes cross just before the rim, the longer where they don't. Rim drilled evenly per side: ${fmt(h.len,1)}.`);
+  $('advnote').textContent = notes.join(' ');
 }
 
 // ---- tiny SVG helpers ----
@@ -491,7 +487,7 @@ function drawDish(v,c){
 
   // hub body: axle + two flanges, schematic, to scale axially
   const bodyTop = rad2y(7), bodyBot = rad2y(-7); // axle ±7mm
-  const lockL = ax2x(-(v.wL+8)), lockR = ax2x(v.wR+8);
+  const lockL = ax2x(aL-8), lockR = ax2x(aR+8);
   svg.appendChild(el('rect',{x:ax2x(aL)-1, y:rad2y(rL), width:2, height:rad2y(2)-rad2y(rL), fill:'#333'})); // L flange stub up
   svg.appendChild(el('rect',{x:ax2x(aR)-1, y:rad2y(rR), width:2, height:rad2y(2)-rad2y(rR), fill:'#333'}));
   // axle barrel
@@ -522,31 +518,29 @@ function drawDish(v,c){
 // =========================================================
 //  LACING — full face-on overview of one flange (crossing pattern + rim).
 // =========================================================
-function drawLacing(svgId, capId, v, sd, sideName){
+function drawLacing(svgId, capId, v, sd, far, sideName){
   const svg=$(svgId); clear(svg);
   $(capId).textContent = sd.label+' · '+sd.nf+' spokes';
   const W=320,H=330, cx=W/2, cy=H/2+8;
   const R=v.erd/2, r=sd.r;
   const RR=(Math.min(W,H)/2 - 16);          // fit rim to box
   const s=RR/R, rr=r*s;
-  const half=sd.nf, holeStep=360/half, plan=sd.plan;
 
   svg.appendChild(el('circle',{cx,cy,r:RR, fill:'none', stroke:'#e3e3e3','stroke-width':1}));
   svg.appendChild(el('circle',{cx,cy,r:rr+5*s+2, fill:'#f4f4f4', stroke:'#bbb','stroke-width':1}));
   svg.appendChild(el('circle',{cx,cy,r:3, fill:'#222'}));
 
-  function spokes(color,wdt,phase){
-    for(let i=0;i<half;i++){
-      const aHub=(i*holeStep+phase)*D2R;
-      const aRim=aHub + plan[i].off*D2R;
-      line(svg, cx+r*Math.cos(aHub)*s, cy-r*Math.sin(aHub)*s,
+  function spokes(side,color,wdt,phase){
+    for(const p of side.plan){
+      const aHub=(p.hub+phase)*D2R, aRim=aHub+p.off*D2R;
+      line(svg, cx+side.r*Math.cos(aHub)*s, cy-side.r*Math.sin(aHub)*s,
                 cx+R*Math.cos(aRim)*s, cy-R*Math.sin(aRim)*s, {stroke:color,'stroke-width':wdt});
     }
   }
-  spokes('var(--far)',1, holeStep/2);   // far flange, context
-  spokes('#111',1.4, 0);                 // near flange
-  for(let i=0;i<half;i++){
-    const a=i*holeStep*D2R;
+  spokes(far,'var(--far)',1, 180/Math.max(sd.nf,far.nf));   // far flange, context
+  spokes(sd,'#111',1.4, 0);                                  // near flange
+  for(const p of sd.plan){
+    const a=p.hub*D2R;
     svg.appendChild(el('circle',{cx:cx+r*Math.cos(a)*s,cy:cy-r*Math.sin(a)*s,r:2, fill:'#111'}));
   }
   txt(svg, cx, 16, sideName, {'font-size':12,'text-anchor':'middle', fill:'#444'});
@@ -562,8 +556,8 @@ function drawHubDetail(svgId, v, sd, viewR){
   const r=sd.r;
   // both flanges share the SAME scale (passed in) so they're directly comparable
   const s=(Math.min(W,H)/2 - 14)/viewR;
-  const rr=r*s, headR=Math.max(2.4, (v.headD/2)*s);  // drawn head = actual head radius
-  const half=sd.nf, holeStep=360/half, plan=sd.plan;
+  const rr=r*s, headR=Math.max(2.4, ((v.headD||0)/2)*s);  // drawn head = actual head radius
+  const half=sd.nf, plan=sd.plan, sp=v.spStyle==='sp';
   const R=v.erd/2;
 
   // flange disc
@@ -574,18 +568,18 @@ function drawHubDetail(svgId, v, sd, viewR){
   // spoke bodies, clipped to the frame, plus heads at each hole.
   // Heads alternate side of flange: even = "in" (drawn as ring), odd = "out" (filled).
   for(let i=0;i<half;i++){
-    const aHub=i*holeStep*D2R;
+    const aHub=plan[i].hub*D2R;
     const aRim=aHub + plan[i].off*D2R;
     const hx=cx+r*Math.cos(aHub)*s, hy=cy-r*Math.sin(aHub)*s;
     // direction toward rim hole
     const rx=cx+R*Math.cos(aRim)*s, ry=cy-R*Math.sin(aRim)*s;
     const dx=rx-hx, dy=ry-hy, dl=Math.hypot(dx,dy);
     const ext=Math.min(dl, (Math.min(W,H)));   // extend across the frame
-    line(svg, hx,hy, hx+dx/dl*ext, hy+dy/dl*ext, {stroke:'#111','stroke-width':1.6});
+    line(svg, hx,hy, hx+dx/dl*ext, hy+dy/dl*ext, {stroke:'#111','stroke-width':Math.max(1.2,(v.sg||0)*s)});
   }
   // heads on top (so they read clearly)
-  for(let i=0;i<half;i++){
-    const aHub=i*holeStep*D2R;
+  if(!sp) for(let i=0;i<half;i++){
+    const aHub=plan[i].hub*D2R;
     const hx=cx+r*Math.cos(aHub)*s, hy=cy-r*Math.sin(aHub)*s;
     const headsIn=(i%2===0);
     svg.appendChild(el('circle',{cx:hx,cy:hy,r:headR,
@@ -594,41 +588,62 @@ function drawHubDetail(svgId, v, sd, viewR){
   }
 
   // clearance read-out + flag
-  const tight = sd.clr < 0.5;
-  txt(svg, cx, 16, 'head clearance '+sd.clr.toFixed(1)+' mm',
-      {'font-size':11,'text-anchor':'middle', class:'halo', fill: tight?'#c81e1e':'#0a7d33'});
+  if(sp){ txt(svg, cx, H-6, 'straight-pull: PCD at the crossing points', {'font-size':9,'text-anchor':'middle', class:'halo', fill:'#999'}); return; }
+  if(Number.isFinite(sd.clr)) txt(svg, cx, 16, 'head clearance '+fmt(sd.clr)+' mm',
+      {'font-size':11,'text-anchor':'middle', class:'halo', fill: sd.clr<0?'#c81e1e':'#0a7d33'});
   txt(svg, cx, H-6, '● head out   ○ head in', {'font-size':9,'text-anchor':'middle', class:'halo', fill:'#999'});
 }
 
 // =========================================================
 //  Driver
 // =========================================================
-// disallow crow's foot when it can't apply (count not /3, or in 2:1 mode)
-function updatePatternAvail(v){
-  const cfOk = !v.triplet && (v.n/2) % 3 === 0;
-  ['xL','xR'].forEach(id => {
-    for(const o of $(id).options) if(o.value[0]==='c') o.disabled = !cfOk;
-  });
+// disallow patterns that can't be laced on this flange (the message says why if one is already picked)
+function updateControls(v){
+  const heavyL = v.triplet && v.heavy==='L';
+  for(const id of ['xL','xR']){
+    const nf = !v.triplet ? v.n/2 : ((id==='xL')===heavyL ? 2*v.n/3 : v.n/3);
+    for(const o of $(id).options){
+      const pat = SpokeCalc.parsePattern(o.value);
+      o.disabled = pat.type==='crowsfoot' ? (v.triplet || nf%3!==0 || v.spStyle==='sp')
+                 : pat.cross>0 && (nf%2!==0 || pat.cross*360/nf>=180);
+    }
+  }
+  for(const o of $('n').options) o.disabled = v.triplet ? o.value%3!==0 : o.value%2!==0;
+  $('spRow').hidden = v.spStyle!=='sp';
+  $('heavy').hidden = $('heavyLab').hidden = !v.triplet;
+  $('flipRim').disabled = !(v.ro || v.oL!==v.oR);
 }
 function printSummary(v){
-  const txt=id=>{ const e=$(id); return e&&e.options[e.selectedIndex] ? e.options[e.selectedIndex].text : ''; };
-  const parts=[], br=$('benchRim'), bh=$('benchHub');
-  if(br && br.selectedIndex>0) parts.push('<b>Rim:</b> '+txt('benchRim'));
-  if(bh && bh.selectedIndex>0) parts.push('<b>Hub:</b> '+txt('benchHub'));
+  const txt=id=>{ const e=$(id); return e&&e.options[e.selectedIndex] ? escAttr(e.options[e.selectedIndex].text) : ''; };
+  const parts=[];
+  if($('benchRim').value) parts.push('<b>Rim:</b> '+txt('benchRim'));
+  if($('benchHub').value) parts.push('<b>Hub:</b> '+txt('benchHub'));
   let lace=`${v.n}h · L ${txt('xL')} / R ${txt('xR')}`;
-  if(v.triplet) lace+=' · 2:1'; if(v.spStyle==='sp') lace+=' · straight-pull';
-  parts.push(`<b>ERD</b> ${v.erd} · ${lace} · <b>PCD</b> ${v.dL}/${v.dR} · <b>offset</b> ${v.wL}/${v.wR}`);
+  if(v.triplet) lace+=` · 2:1, 2× ${v.heavy==='L'?'left':'right'}`;
+  if(v.spStyle==='sp') lace+=` · straight-pull, spoke offset ${fmt(v.spL)}/${fmt(v.spR)}`;
+  parts.push(`<b>ERD</b> ${fmt(v.erd)} · ${lace}`);
+  let hub=`<b>PCD</b> ${fmt(v.dL)}/${fmt(v.dR)} · <b>centre-to-flange</b> ${fmt(v.wL)}/${fmt(v.wR)}`;
+  if(v.spStyle!=='sp') hub+=` · <b>spoke hole</b> ${fmt(v.sd)}`;
+  if(v.oL||v.oR) hub+=` · <b>drilling offset</b> ${fmt(v.oL)} L / ${fmt(v.oR)} R`;
+  if(v.ro) hub+=` · <b>rim offset</b> ${fmt(v.ro)}`;
+  if(v.ho) hub+=` · <b>hub offset</b> ${fmt(v.ho)}`;
+  parts.push(hub);
   $('pSpec').innerHTML = parts.join('<br>');
 }
 function recalc(){
   const v=read();
-  updatePatternAvail(v);
+  updateControls(v);
   const c=compute(v);
   renderResults(v,c);
   printSummary(v);
+  if(!c.valid){
+    ['svgDish','svgLacL','svgLacR','svgDetL','svgDetR'].forEach(id=>clear($(id)));
+    $('lacLcap').textContent=$('lacRcap').textContent='';
+    return;
+  }
   drawDish(v,c);
-  drawLacing('svgLacL','lacLcap', v, c.L, 'Left flange');
-  drawLacing('svgLacR','lacRcap', v, c.R, 'Right flange');
+  drawLacing('svgLacL','lacLcap', v, c.L, c.R, 'Left flange');
+  drawLacing('svgLacR','lacRcap', v, c.R, c.L, 'Right flange');
   const viewR = Math.max(c.L.r, c.R.r) * 2.6;   // common scale for both hub details
   drawHubDetail('svgDetL', v, c.L, viewR);
   drawHubDetail('svgDetR', v, c.R, viewR);
@@ -641,13 +656,23 @@ function syncToHash(){
   for(const b of BOOLS) p.set(b, $(b).checked ? 1 : 0);
   history.replaceState(null,'','#'+p.toString());
 }
+// a select only takes a value it offers; anything else keeps the current one
+function setField(f,val){
+  const e=$(f);
+  if(e.tagName==='SELECT' && ![...e.options].some(o=>o.value===String(val))) return;
+  e.value=val;
+}
 function loadFromHash(){
   if(!location.hash) return false;
   const p=new URLSearchParams(location.hash.slice(1));
-  let any=false;
-  for(const f of FIELDS) if(p.has(f)){ $(f).value=p.get(f); any=true; }
-  for(const b of BOOLS) if(p.has(b)){ $(b).checked = p.get(b)==='1'; any=true; }
-  return any;
+  if(![...FIELDS,...BOOLS].some(k=>p.has(k))) return false;
+  // a field the link leaves out takes its default, not whatever is on the page
+  for(const f of FIELDS){
+    const e=$(f), d=e.tagName==='SELECT' ? ([...e.options].find(o=>o.defaultSelected)||e.options[0]).value : e.defaultValue;
+    e.value=d; if(p.has(f)) setField(f,p.get(f));
+  }
+  for(const b of BOOLS) $(b).checked = p.get(b)==='1';
+  return true;
 }
 // Persisted state, so picking a rim/hub on another tab carries back here.
 function saveState(){
@@ -659,15 +684,21 @@ function loadState(){
   let st=null; try{ st=JSON.parse(localStorage.getItem('spokes.state')||'null'); }catch(e){}
   if(!st) return false;
   let any=false;
-  for(const f of FIELDS) if(st[f]!=null){ $(f).value=st[f]; any=true; }
+  for(const f of FIELDS) if(st[f]!=null){ setField(f,st[f]); any=true; }
   for(const b of BOOLS) if(st[b]!=null){ $(b).checked = !!st[b]; any=true; }
   return any;
 }
 
+const commit = ()=>{ recalc(); syncToHash(); saveState(); };
 for(const f of [...FIELDS,...BOOLS]){
-  $(f).addEventListener('input', ()=>{ recalc(); syncToHash(); saveState(); });
-  $(f).addEventListener('change', ()=>{ recalc(); syncToHash(); saveState(); });
+  $(f).addEventListener('input', commit);
+  $(f).addEventListener('change', commit);
 }
+$('flipRim').addEventListener('click', ()=>{
+  const v=read(), o=flipRim(v);
+  $('oL').value=o.oL; $('oR').value=o.oR; $('ro').value=o.ro;
+  commit();
+});
 $('permalink').addEventListener('click', async e=>{
   e.preventDefault(); syncToHash();
   const url=location.href;
@@ -678,33 +709,27 @@ $('permalink').addEventListener('click', async e=>{
 
 // ---- bench pickers: fill the inputs from your saved rims/hubs ----
 function escAttr(s){ return String(s).replace(/[<>&"]/g, c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c])); }
-// "6.3 L, -6.3 R" -> {oL:6.3, oR:-6.3}  (offset-drilled / asymmetric rims)
-function parseDrill(s){
-  if(!s) return null;
-  const d={}; for(const m of String(s).matchAll(/(-?\d+(?:\.\d+)?)\s*([LR])/g)) d[m[2]]=parseFloat(m[1]);
-  return (d.L===undefined && d.R===undefined) ? null : {oL:d.L||0, oR:d.R||0};
-}
+const dim = x => (x==null || x==='' || !(+x>0)) ? '' : x;   // a missing or zero dimension goes in blank, never stale
 function populateBench(){
-  const b = Bench.load();
+  const b = Bench.load(), keepR=$('benchRim').value, keepH=$('benchHub').value;
   $('benchRim').innerHTML = '<option value="">Rim — none / manual</option>' +
-    b.rims.map((r,i)=>`<option value="${i}">${escAttr((r.mfg||'?')+' '+(r.model||'')+' · '+r.iso+' · ERD '+(r.erd==null?'?':r.erd))}</option>`).join('');
+    b.rims.map(r=>`<option value="${escAttr(r.id)}">${escAttr((r.mfg||'?')+' '+(r.model||'')+' · '+(r.iso||'?')+' · ERD '+(dim(r.erd)||'?'))}</option>`).join('');
   $('benchHub').innerHTML = '<option value="">Hub — none / manual</option>' +
-    b.hubs.map((h,i)=>`<option value="${i}">${escAttr((h.mfg||'?')+' '+(h.model||'')+' · '+h.position+' · '+h.oln)}</option>`).join('');
+    b.hubs.map(h=>`<option value="${escAttr(h.id)}">${escAttr((h.mfg||'?')+' '+(h.model||'')+' · '+(h.position||'?')+' · '+(h.oln||'?'))}</option>`).join('');
+  $('benchRim').value = b.rims.some(r=>r.id===keepR) ? keepR : '';
+  $('benchHub').value = b.hubs.some(h=>h.id===keepH) ? keepH : '';
 }
 $('benchRim').addEventListener('change', e=>{
-  const r = Bench.load().rims[+e.target.value]; if(!r) return;
-  if(r.erd!=null) $('erd').value = r.erd;
+  const r = Bench.load().rims.find(x=>x.id===e.target.value); if(!r){ recalc(); return; }
+  $('erd').value = dim(r.erd);
   const d = parseDrill(r.offsetDrilling);   // asymmetric / offset-drilled rims -> per-side offsets
   $('oL').value = d ? d.oL : 0; $('oR').value = d ? d.oR : 0; $('ro').value = 0;
-  recalc(); syncToHash(); saveState();
+  commit();
 });
 $('benchHub').addEventListener('change', e=>{
-  const h = Bench.load().hubs[+e.target.value]; if(!h) return;
-  if(h.flangeOffL!=null) $('wL').value = h.flangeOffL;
-  if(h.flangeOffR!=null) $('wR').value = h.flangeOffR;
-  if(h.flangeDiaL!=null) $('dL').value = h.flangeDiaL;
-  if(h.flangeDiaR!=null) $('dR').value = h.flangeDiaR;
-  recalc(); syncToHash(); saveState();
+  const h = Bench.load().hubs.find(x=>x.id===e.target.value); if(!h){ recalc(); return; }
+  for(const [k,val] of Object.entries(Bench.hubFields(h))) setField(k,val);
+  commit();
 });
 populateBench();
 
@@ -716,7 +741,9 @@ if(window.Cloud){
 
 // A shared permalink wins; otherwise restore the last state (incl. rim/hub picks).
 if(!loadFromHash()) loadState();
-recalc(); syncToHash(); saveState();
+commit();
+// a link pasted into this tab only changes the hash
+window.addEventListener('hashchange', ()=>{ if(loadFromHash()){ $('benchRim').value=$('benchHub').value=''; commit(); } });
 </script>
 </body>
 </html>

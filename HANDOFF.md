@@ -10,6 +10,22 @@ _Prepared 2026-07-06 for moving this project to another builder's Claude Code._
 > Claude Code memory store for this project is empty. Where the requested sections assume
 > Claude.ai artifacts that don't exist, that is stated explicitly rather than invented.
 
+> **Update, 2026-12-29: a full review changed several things below.** Where this note and the
+> rest of the document disagree, this note is right.
+> - **Head clearance** measured the wrong neighbour (the hole behind the spoke, not the one
+>   ahead of it). The flange-thickness term was masking that and is gone, as is its input.
+>   Now `g − head/2 − elbow/2`, `g = r·sinφ·cosβ + r·(1−cosφ)·sinβ`, β = flange exit angle.
+> - **2:1**: either flange can be the double side; both lacings on an evenly drilled rim are
+>   shown (3.4 mm apart at 24h 3×). 18, 21 and 27 spokes added.
+> - **Straight-pull**: θ uses crosses + ½ and needs the hub maker's spoke offset.
+> - **Invalid or incomplete builds show no length.** Blank inputs no longer count as zero.
+> - **Asymmetric rims** have a flip control. Rim-angle threshold defaults to 8°.
+> - **Bench sync** merges per item, newest edit wins, with tombstones for deletions.
+> - **Catalogue gap:** the scrape kept one row per mfg/model/position/OLN, so variants are
+>   missing (e.g. DT Swiss 350 rear 142 and 148 in 6-bolt). It needs a re-scrape keyed on
+>   Freespoke's own ids. Spoke-hole diameter, ERD source and comments were not captured either.
+> - Tests: `npm test`. Bump `?v=N` on all three shared scripts together (now `v=7`).
+
 ---
 
 ## 1. Project Purpose
@@ -58,7 +74,6 @@ as a `CLAUDE.md`):
   a hosted BaaS (Supabase) called directly from the browser — still "no server of ours."
 - **Commit and push every change.** The owner reviews on the **live Render deploy**, not
   localhost. End every working session with a commit + `git push origin main`.
-- **Commit message co-author trailer:** `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`
 - **Language:** professional and terse for experts. **No "thinking out loud," no
   editorializing.** (Rejected copy examples: "there's no money in this," "plain,
   hand-editable JSON," "measure twice — rims are rarely perfectly round.")

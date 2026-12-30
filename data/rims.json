@@ -2497,7 +2497,7 @@
 },
 {
 "mfg": "Kris Holm",
-"model": "29&#039;er XC &amp; Road",
+"model": "29'er XC & Road",
 "iso": 622,
 "erd": 603.0,
 "offsetDrilling": "3 L, 3 R",
@@ -3289,7 +3289,7 @@
 },
 {
 "mfg": "Peacock Groove",
-"model": "20&quot; big deal",
+"model": "20\" big deal",
 "iso": 406,
 "erd": 409.3,
 "offsetDrilling": "3.2 L, 3.2 R",
@@ -3733,7 +3733,7 @@
 },
 {
 "mfg": "Salsa",
-"model": "Delgado 26&quot;",
+"model": "Delgado 26\"",
 "iso": 559,
 "erd": 543.0,
 "offsetDrilling": "",
@@ -4212,7 +4212,7 @@
 "weight": "516 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "355",
 "iso": 559,
 "erd": 540.0,
@@ -4224,7 +4224,7 @@
 "weight": "365 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "355",
 "iso": 584,
 "erd": 564.0,
@@ -4236,7 +4236,7 @@
 "weight": "385 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "355",
 "iso": 622,
 "erd": 605.0,
@@ -4248,7 +4248,7 @@
 "weight": "410 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Arch EX",
 "iso": 622,
 "erd": 606.0,
@@ -4260,7 +4260,7 @@
 "weight": "470 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Arch MK3",
 "iso": 559,
 "erd": 542.0,
@@ -4272,7 +4272,7 @@
 "weight": "406 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Arch MK3",
 "iso": 584,
 "erd": 567.0,
@@ -4284,7 +4284,7 @@
 "weight": "425 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Arch MK3",
 "iso": 622,
 "erd": 605.0,
@@ -4296,7 +4296,7 @@
 "weight": "453 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Crest",
 "iso": 622,
 "erd": 605.2,
@@ -4308,7 +4308,7 @@
 "weight": "410 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Crest MK3",
 "iso": 507,
 "erd": 490.0,
@@ -4320,7 +4320,7 @@
 "weight": "295 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Crest MK3",
 "iso": 559,
 "erd": 542.0,
@@ -4332,7 +4332,7 @@
 "weight": "326 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Crest MK3",
 "iso": 584,
 "erd": 567.0,
@@ -4344,7 +4344,7 @@
 "weight": "341 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Crest MK3",
 "iso": 622,
 "erd": 605.0,
@@ -4356,7 +4356,7 @@
 "weight": "364 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Flow",
 "iso": 622,
 "erd": 602.0,
@@ -4368,7 +4368,7 @@
 "weight": "525 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Flow EX",
 "iso": 559,
 "erd": 539.8,
@@ -4380,7 +4380,7 @@
 "weight": ""
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Flow MK3",
 "iso": 559,
 "erd": 542.0,
@@ -4392,7 +4392,7 @@
 "weight": "459 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Flow MK3",
 "iso": 584,
 "erd": 567.0,
@@ -4404,7 +4404,7 @@
 "weight": "480 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Flow MK3",
 "iso": 622,
 "erd": 605.0,
@@ -4416,7 +4416,7 @@
 "weight": "527 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Grail",
 "iso": 622,
 "erd": 590.0,
@@ -4428,7 +4428,7 @@
 "weight": "460 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Hugo 52",
 "iso": 559,
 "erd": 552.0,
@@ -4440,7 +4440,7 @@
 "weight": "690 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Hugo 52",
 "iso": 584,
 "erd": 577.0,
@@ -4452,7 +4452,7 @@
 "weight": "720 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Hugo 52",
 "iso": 622,
 "erd": 614.0,
@@ -4464,7 +4464,7 @@
 "weight": "860 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Olympic",
 "iso": 559,
 "erd": 536.0,
@@ -4476,7 +4476,7 @@
 "weight": "355 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "Valor",
 "iso": 622,
 "erd": 602.0,
@@ -4488,7 +4488,7 @@
 "weight": "325 g"
 },
 {
-"mfg": "Stan&#039;s No Tubes",
+"mfg": "Stan's No Tubes",
 "model": "ZTR Rapid 25",
 "iso": 584,
 "erd": 568.5,
@@ -5113,7 +5113,7 @@
 },
 {
 "mfg": "Surly",
-"model": "Large Marge 24&quot;",
+"model": "Large Marge 24\"",
 "iso": 507,
 "erd": 486.0,
 "offsetDrilling": "7 L, 7 R",

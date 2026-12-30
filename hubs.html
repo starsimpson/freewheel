@@ -40,6 +40,8 @@
   thead th .ar{color:var(--accent); font-weight:700}
   tbody td{padding:7px 10px; border-bottom:1px solid #eee; text-align:right; font-family:var(--mono); white-space:nowrap}
   tbody td.l{text-align:left; font-family:inherit}
+  @media (max-width:880px){ .tw{overflow-x:auto} }
+  tbody td:last-child{position:sticky; right:0; background:#fff}
   tbody tr:hover{background:#fafbff}
   .use{font:12px var(--mono); padding:4px 11px; border:1px solid var(--accent); color:var(--accent);
     background:#fff; border-radius:6px; cursor:pointer}
@@ -70,21 +72,22 @@
     <select id="pos"><option value="">front + rear</option><option>Front</option><option>Rear</option></select>
     <span class="count" id="count"></span>
   </div>
-  <p class="note">Recovered in full from the archived <a href="https://web.archive.org/web/20250704140802/https://kstoerz.com/freespoke/hubs">Freespoke hub list</a> — every page of the catalogue, captured on the Wayback Machine in 2024–2026. <b>Use</b> sends the flange diameter and centre-to-flange offsets (left/right) to the calculator. Click a column to sort. This data survived because of the Archive — if it's useful to you, please <a href="https://archive.org/donate/">donate to the Internet Archive</a>.</p>
-  <p class="note">The <b>Source</b> column marks where each value came from. Everything here is <span class="chip src-fs">Catalogue</span> — Freespoke data via the Archive, <b>unverified by us</b>, so measure your own when precision matters. Future <span class="chip src-meas">Measured</span>, <span class="chip src-mfr">Mfr spec</span>, and <span class="chip src-comm">Community</span> entries will be marked accordingly.</p>
-  <table>
+  <p class="note">Recovered in full from the archived <a href="https://web.archive.org/web/20250704140802/https://kstoerz.com/freespoke/hubs">Freespoke hub list</a> — every page of the catalogue, captured on the Wayback Machine in 2024–2026. <b>Use</b> sends the flange diameter and centre-to-flange offsets (left/right) to the calculator. The recovered list holds one entry per model, position and OLN, so check the brake type: a 6-bolt and a Centerlock version of the same hub have different flanges. Click a column to sort. This data survived because of the Archive — if it's useful to you, please <a href="https://archive.org/donate/">donate to the Internet Archive</a>.</p>
+  <p class="note">The <b>Source</b> column marks where each value came from. Unless marked otherwise, everything here is <span class="chip src-fs">Catalogue</span> — Freespoke data via the Archive, <b>unverified by us</b>, so measure your own when precision matters. Future <span class="chip src-meas">Measured</span>, <span class="chip src-mfr">Mfr spec</span>, and <span class="chip src-comm">Community</span> entries will be marked accordingly.</p>
+  <div class="tw"><table>
     <thead><tr id="head"></tr></thead>
     <tbody id="rows"></tbody>
-  </table>
+  </table></div>
   <div id="err" class="err" hidden>Could not load the hub data. Serve this over http (not file://).</div>
 </main>
 
-<script src="bench.js"></script>
-<script src="cloud.js"></script>
+<script src="bench.js?v=7"></script>
+<script src="cloud.js?v=7"></script>
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
 const fmt = v => (v==null||v==='') ? dash() : (''+v);
+const esc = s => String(s==null?'':s).replace(/[<>&"]/g, c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const dash = () => '<span class="empty">—</span>';
 const lr = (L,R) => (L==null&&R==null) ? dash() : (L===R ? (''+L) : (fmtn(L)+' / '+fmtn(R)));
 const fmtn = v => v==null ? '—' : (''+v);
@@ -99,13 +102,13 @@ const SRC = {
 function srcChip(s){ const x=SRC[s]||SRC.fs; return `<span class="chip ${x[1]}" title="${x[2]}">${x[0]}</span>`; }
 
 const COLS = [
-  {k:'mfg',   t:'Manufacturer', l:true, f:h=>h.mfg, s:h=>h.mfg},
-  {k:'model', t:'Model',        l:true, f:h=>h.model, s:h=>h.model},
-  {k:'position', t:'Position',  l:true, f:h=>h.position, s:h=>h.position},
+  {k:'mfg',   t:'Manufacturer', l:true, f:h=>esc(h.mfg), s:h=>h.mfg},
+  {k:'model', t:'Model',        l:true, f:h=>esc(h.model)+(h.spokes==='sp'?' <span class="chip src-fs">straight-pull</span>':'')+(h.lacing?' <span class="chip src-fs">2:1</span>':''), s:h=>h.model},
+  {k:'position', t:'Position',  l:true, f:h=>esc(h.position), s:h=>h.position},
   {k:'oln',   t:'OLN',          f:h=>h.oln, s:h=>h.oln},
-  {k:'axle',  t:'Axle',         l:true, f:h=>h.axle, s:h=>h.axle},
-  {k:'brake', t:'Brake',        l:true, f:h=>h.brake, s:h=>h.brake},
-  {k:'drive', t:'Drive',        l:true, f:h=>h.drive, s:h=>h.drive},
+  {k:'axle',  t:'Axle',         l:true, f:h=>esc(h.axle), s:h=>h.axle},
+  {k:'brake', t:'Brake',        l:true, f:h=>esc(h.brake), s:h=>h.brake},
+  {k:'drive', t:'Drive',        l:true, f:h=>esc(h.drive), s:h=>h.drive},
   {k:'flangeDia', t:'Flange Ø', f:h=>lr(h.flangeDiaL,h.flangeDiaR), s:h=>h.flangeDiaL},
   {k:'flangeOff', t:'Flange offset L/R', f:h=>lr(h.flangeOffL,h.flangeOffR), s:h=>h.flangeOffL},
   {k:'midFlangeOffset', t:'Mid-flange', f:h=>fmt(h.midFlangeOffset), s:h=>h.midFlangeOffset},
@@ -121,13 +124,7 @@ function setState(obj){
   try{ localStorage.setItem('spokes.state', JSON.stringify(st)); }catch(e){}
 }
 function useHub(h){
-  // map hub geometry onto the calculator's left/right inputs
-  const o={};
-  if(h.flangeOffL!=null) o.wL=String(h.flangeOffL);
-  if(h.flangeOffR!=null) o.wR=String(h.flangeOffR);
-  if(h.flangeDiaL!=null) o.dL=String(h.flangeDiaL);
-  if(h.flangeDiaR!=null) o.dR=String(h.flangeDiaR);
-  setState(o);
+  setState(Bench.hubFields(h));
   location.href='index.html';
 }
 
@@ -167,7 +164,7 @@ function render(){
     ab.textContent = onBench ? 'on bench' : '+ bench'; ab.disabled = onBench;
     ab.onclick=()=>{ Bench.addHub({mfg:h.mfg,model:h.model,position:h.position,oln:h.oln,axle:h.axle,brake:h.brake,
       drive:h.drive,flangeDiaL:h.flangeDiaL,flangeDiaR:h.flangeDiaR,flangeOffL:h.flangeOffL,flangeOffR:h.flangeOffR,
-      midFlangeOffset:h.midFlangeOffset,weight:h.weight,src:'fs'});
+      midFlangeOffset:h.midFlangeOffset,weight:h.weight,spokes:h.spokes,lacing:h.lacing,src:h.src});
       ab.textContent='on bench'; ab.disabled=true; };
     const b=document.createElement('button'); b.className='use'; b.textContent='use'; b.onclick=()=>useHub(h);
     tu.appendChild(ab); tu.appendChild(b); tr.appendChild(tu);

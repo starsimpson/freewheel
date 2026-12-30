@@ -39,6 +39,8 @@
   thead th .ar{color:var(--accent); font-weight:700}
   tbody td{padding:7px 10px; border-bottom:1px solid #eee; text-align:right; font-family:var(--mono); white-space:nowrap}
   tbody td.l{text-align:left; font-family:inherit}
+  @media (max-width:880px){ .tw{overflow-x:auto} }
+  tbody td:last-child{position:sticky; right:0; background:#fff}
   tbody tr:hover{background:#fafbff}
   .mfg{color:var(--muted)}
   .use{font:12px var(--mono); padding:4px 11px; border:1px solid var(--accent); color:var(--accent);
@@ -69,27 +71,28 @@
     <input id="q" type="search" placeholder="filter — manufacturer, model, ISO…" autocomplete="off">
     <span class="count" id="count"></span>
   </div>
-  <p class="note">Recovered in full from the archived <a href="https://web.archive.org/web/20250704140802/https://kstoerz.com/freespoke/rims">Freespoke rim list</a> — every page of the catalogue, captured on the Wayback Machine in 2024–2026. <b>Use</b> sends the rim's <b>ERD</b> to the calculator — confirm it matches the nipples you'll run. Click a column to sort. This data survived because of the Archive — if it's useful to you, please <a href="https://archive.org/donate/">donate to the Internet Archive</a>.</p>
-  <p class="note">The <b>Source</b> column marks where each value came from. Everything here is <span class="chip src-fs">Catalogue</span> — Freespoke data via the Archive, <b>unverified by us</b>, so measure your own when precision matters. Future <span class="chip src-meas">Measured</span>, <span class="chip src-mfr">Mfr spec</span>, and <span class="chip src-comm">Community</span> entries will be marked accordingly.</p>
-  <table>
+  <p class="note">Recovered in full from the archived <a href="https://web.archive.org/web/20250704140802/https://kstoerz.com/freespoke/rims">Freespoke rim list</a> — every page of the catalogue, captured on the Wayback Machine in 2024–2026. <b>Use</b> sends the rim's <b>ERD</b> and any <b>drilling offset</b> to the calculator. Freespoke measured ERD to the bottom of the slot of a 12&nbsp;mm nipple; some entries include washers, so measure your own. Offsets load in rear-wheel orientation: use <b>flip rim</b> for a front disc wheel. A blank offset means none was recorded, not that the rim is centred. Click a column to sort. This data survived because of the Archive — if it's useful to you, please <a href="https://archive.org/donate/">donate to the Internet Archive</a>.</p>
+  <p class="note">The <b>Source</b> column marks where each value came from. Unless marked otherwise, everything here is <span class="chip src-fs">Catalogue</span> — Freespoke data via the Archive, <b>unverified by us</b>, so measure your own when precision matters. Future <span class="chip src-meas">Measured</span>, <span class="chip src-mfr">Mfr spec</span>, and <span class="chip src-comm">Community</span> entries will be marked accordingly.</p>
+  <div class="tw"><table>
     <thead><tr id="head"></tr></thead>
     <tbody id="rows"></tbody>
-  </table>
+  </table></div>
   <div id="err" class="err" hidden>Could not load the rim data. Serve this over http (not file://).</div>
 </main>
 
-<script src="bench.js"></script>
-<script src="cloud.js"></script>
+<script src="spokecalc.js?v=7"></script>
+<script src="bench.js?v=7"></script>
+<script src="cloud.js?v=7"></script>
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
 // column spec: key, label, align, formatter
 const COLS = [
-  {k:'mfg',   t:'Manufacturer', l:true, f:r=>r.mfg},
-  {k:'model', t:'Model',        l:true, f:r=>r.model},
+  {k:'mfg',   t:'Manufacturer', l:true, f:r=>esc(r.mfg)},
+  {k:'model', t:'Model',        l:true, f:r=>esc(r.model)},
   {k:'iso',   t:'ISO',          f:r=>r.iso},
   {k:'erd',   t:'ERD',          f:r=>fmt(r.erd)},
-  {k:'offsetDrilling', t:'Drilling offset', f:r=>r.offsetDrilling||dash()},
+  {k:'offsetDrilling', t:'Drilling offset', f:r=>esc(r.offsetDrilling)||dash()},
   {k:'offsetAvg', t:'Offset (avg)', f:r=>r.offsetAvg||0},
   {k:'outerWidth', t:'Outer W', f:r=>fmt(r.outerWidth)},
   {k:'innerWidth', t:'Inner W', f:r=>fmt(r.innerWidth)},
@@ -98,6 +101,7 @@ const COLS = [
   {k:'src',    t:'Source', l:true, f:r=>srcChip(r.src)},
 ];
 const fmt = v => (v==null||v==='') ? dash() : (''+v);
+const esc = s => String(s==null?'':s).replace(/[<>&"]/g, c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const dash = () => '<span class="empty">—</span>';
 
 // provenance vocabulary — every value carries where it came from + how trusted it is
@@ -116,14 +120,9 @@ function loadStateSet(field, value){
   st[field]=String(value);
   try{ localStorage.setItem('spokes.state', JSON.stringify(st)); }catch(e){}
 }
-function parseDrill(s){
-  if(!s) return null;
-  const d={}; for(const m of String(s).matchAll(/(-?\d+(?:\.\d+)?)\s*([LR])/g)) d[m[2]]=parseFloat(m[1]);
-  return (d.L===undefined && d.R===undefined) ? null : {oL:d.L||0, oR:d.R||0};
-}
 function useRim(r){
   loadStateSet('erd', r.erd);              // ERD is the unambiguous value a rim contributes
-  const d = parseDrill(r.offsetDrilling);  // asymmetric / offset-drilled rims -> per-side offsets
+  const d = SpokeCalc.parseDrill(r.offsetDrilling);  // asymmetric / offset-drilled rims -> per-side offsets
   loadStateSet('oL', d ? d.oL : 0); loadStateSet('oR', d ? d.oR : 0); loadStateSet('ro', 0);
   location.href = 'index.html';
 }

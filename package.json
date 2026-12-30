@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A bicycle spoke length calculator with crisp, to-scale diagrams.",
   "scripts": {
-    "test": "node tests/spoke.test.cjs"
+    "test": "node tests/spoke.test.cjs && node tests/bench.test.cjs"
   },
   "license": "MIT"
 }

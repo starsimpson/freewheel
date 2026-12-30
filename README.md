@@ -3,8 +3,8 @@
 A bicycle spoke length calculator with crisp, to-scale diagrams — verify the dish
 and the lacing **before** you cut. In the spirit of the late, great *Freespoke*.
 
-It's a single static `index.html`: all calculations run in your browser, nothing is
-sent anywhere.
+It's a static site: all calculations run in your browser. The optional sign-in syncs your
+bench through Supabase; nothing else is sent anywhere.
 
 ## Features
 
@@ -14,16 +14,18 @@ sent anywhere.
 - A **lacing overview** per flange (full crossing pattern).
 - A **zoomed hub detail** per flange that draws the spoke heads (head-in / head-out)
   so you can *see* whether a head fouls its crossing neighbour.
-- A physically-grounded **head-clearance model**:
-  `clearance = √(gap² + flange_thickness²) − spoke_gauge`.
-- A **spoke-length rounding helper** (nearest mm, and nearest even length).
-- Derived numbers: bracing angle, tension distribution, flange exit / wrap angles,
-  effective tangential PCD, theta.
+- **Head clearance**: the gap to the head each spoke passes on its own face of the flange,
+  `g − ½·head − ½·elbow gauge`.
+- Radial to 5×, crow's foot, 2:1 (either side, both lacings) and straight-pull.
+- Asymmetric and offset-drilled rims, with a flip control.
+- **Order lengths**: nearest mm, and the 2 mm stock lengths either side.
+- Derived numbers: bracing angle, tension distribution, flange exit, wrap and total rim angles.
+- Refuses builds that can't exist instead of printing a length for them.
 - Shareable permalinks — the full wheel spec lives in the URL hash.
 
 ## Develop locally
 
-It's just a file. Open `index.html`, or serve the folder:
+Serve the folder (the Rims and Hubs pages need http):
 
 ```sh
 python3 -m http.server 8770
@@ -31,11 +33,11 @@ python3 -m http.server 8770
 ```
 
 The spoke math lives in `spokecalc.js` (no DOM, shared by the page and the tests).
-Run the test suite — regression fixtures plus a cross-check of every length against
-an independently-coded 3-D coordinate computation:
+Run the test suite: published examples, a cross-check against wheels built hole by hole
+from 3-D coordinates, and the bench merge rules:
 
 ```sh
-node tests/spoke.test.cjs   # or: npm test
+npm test
 ```
 
 ## Deploy
