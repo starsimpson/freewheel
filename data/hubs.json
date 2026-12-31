@@ -2429,6 +2429,23 @@
 "weight": "0 g"
 },
 {
+"id": 1839,
+"mfg": "Enviolo",
+"model": "Trekking",
+"position": "Rear",
+"oln": 135,
+"axle": "10mm",
+"brake": "disc, 6-bolt",
+"drive": "single cog driver",
+"flangeDiaL": 125.0,
+"flangeDiaR": 125.0,
+"flangeOffL": 27.0,
+"flangeOffR": 24.5,
+"midFlangeOffset": -1.3,
+"holeDia": 2.8,
+"weight": "0 g"
+},
+{
 "id": 494,
 "mfg": "Force",
 "model": "Team 6d",

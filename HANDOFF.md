@@ -21,8 +21,8 @@ _Prepared 2026-07-06 for moving this project to another builder's Claude Code._
 > - **Invalid or incomplete builds show no length.** Blank inputs no longer count as zero.
 > - **Asymmetric rims** have a flip control. Rim-angle threshold defaults to 8°.
 > - **Bench sync** merges per item, newest edit wins, with tombstones for deletions.
-> - **Catalogue re-scraped 2026-12-30**, keyed on Freespoke's own ids: **673 hubs** (was 622) and
->   **571 rims** (was 561). See "Catalogue re-scrape" in §3 for sources, fields and what is missing.
+> - **Catalogue re-scraped 2026-12-30**, keyed on Freespoke's own ids: **674 hubs** (was 622) and
+>   **572 rims** (was 561). See "Catalogue re-scrape" in §3 for sources and fields.
 > - Tests: `npm test`. Bump `?v=N` on all three shared scripts together (now `v=7`).
 
 ---
@@ -35,7 +35,7 @@ crisp, to-scale diagrams so the builder can *visually verify the dish and the la
 before cutting spokes*.
 
 **Origin / why it exists.** It is a deliberate revival of **Freespoke** (kstoerz.com/
-freespoke), a beloved calculator that went offline. Freespoke's standout features were
+freespoke), a beloved calculator that went offline (and returned in June 2026). Freespoke's standout features were
 (a) very clear, non-dithered graphical renderings of the wheel that let you confirm
 spokes wouldn't overlap the head of the next spoke, and (b) a large rim/hub database.
 This project reproduces and improves on both. It also draws on **Roger Musson's**
@@ -131,7 +131,7 @@ Chronological, grouped. (Commit hashes in parentheses.)
   single "Rim offset" input.) (`c9271b1`, `2a54d85`)
 
 **The rim/hub database — recovered from the Internet Archive**
-- Freespoke is offline, so the DB was **scraped from the Wayback Machine**. The clean
+- Freespoke was offline at the time, so the DB was **scraped from the Wayback Machine**. The clean
   paginated listing (`/rims?Page=N`, `/hubs?Page=N`) was archived across 2024–2026. Pulled
   every page, parsed by mapping each page's header, deduped. Result: **561 rims, 622 hubs**
   (`data/rims.json`, `data/hubs.json`). Asymmetric L/R flange values are parsed into
@@ -140,12 +140,15 @@ Chronological, grouped. (Commit hashes in parentheses.)
   Every row now carries Freespoke's `id` (its `/hub/NNN` or `/rim/NNN` number) and every variant is
   kept. The Wayback Machine refused automated requests (429, code N3), so the pages came from
   **Common Crawl** captures of kstoerz.com, 2018 to September 2025.
-  - *Totals.* Freespoke's last captured hub page (2025-09-07) counts 674 hubs; 673 are here. Its last
-    rim page (2025-06-15) lists 574 records by manufacturer, one of them a test entry (`zztest`, left
-    out); 571 of the other 573 are here. **Not recovered:** one Enviolo hub, one Sun rim and one Tern
-    rim, all added to Freespoke after most captures were made.
-  - *New fields.* Hubs: `holeDia` (587 rows). Rims: `erdSource` = `manufacturer` / `measured` /
-    `estimate` (226 rows). Both: `note`, in our own words, where Freespoke's comments affect a
+  - *Totals.* Freespoke's last captured hub page (2025-09-07) counts 674 hubs; all are here. Its last
+    rim page (2025-06-15) lists 573, one of them a test entry (`zztest`, left out); the other 572 are
+    here. Its Sun filter counts one more rim (56) than its Sun list shows (55): a record with no wheel
+    size, not a missing rim. Hub 1839 (Enviolo Trekking) and rim 1478 (Tern stock) were in no capture
+    found; they were entered from the live pages, opened by the owner on 2026-12-30.
+  - *Freespoke is back online* (notice dated 2026-06-25) and limits bot traffic. Do not scrape it.
+    Anything it added after September 2025 is not here.
+  - *New fields.* Hubs: `holeDia` (588 rows). Rims: `erdSource` = `manufacturer` / `measured` /
+    `estimate` (227 rows). Both: `note`, in our own words, where Freespoke's comments affect a
     dimension (washers, internal nipples, guessed ERDs, unverified offsets). Freespoke's comments are
     not copied verbatim. A missing field means no detail page was captured, or the record changed
     after it was. `holeDia` is shown but not sent to the calculator.
@@ -234,8 +237,8 @@ Every tracked file and what it contributes:
 | `bench.html` | The **Bench page**: Account panel (sign in/out), device-local/synced banner, editable Rims & Hubs tables, the folded-in **Measure** tools (two-spoke ERD helper + hub flange-dimension helper), and Export/Import + share-link. |
 | `rims.html` | Browsable **rim database** (sortable/filterable table, Source chips). Row actions: `+ bench` and `use` (sends ERD + parsed per-side offsets to the calculator). |
 | `hubs.html` | Browsable **hub database**, same pattern; `use` sends flange diameter + centre-to-flange (L/R) to the calculator. |
-| `data/rims.json` | **571 rims** from archived Freespoke pages. Fields: id, mfg, model, iso, erd, erdSource, offsetDrilling, offsetAvg, widths, height, note, weight. |
-| `data/hubs.json` | **673 hubs**. Fields: id, mfg, model, position, oln, axle/brake/drive, flangeDia L/R, flangeOff L/R, midFlangeOffset, holeDia, note, weight; some have spokes, lacing, src. |
+| `data/rims.json` | **572 rims** from archived Freespoke pages. Fields: id, mfg, model, iso, erd, erdSource, offsetDrilling, offsetAvg, widths, height, note, weight. |
+| `data/hubs.json` | **674 hubs**. Fields: id, mfg, model, position, oln, axle/brake/drive, flangeDia L/R, flangeOff L/R, midFlangeOffset, holeDia, note, weight; some have spokes, lacing, src. |
 | `render.yaml` | Render static-site blueprint (build = none, publish = repo root, cache header). |
 | `package.json` | Just the `test` script (`node tests/spoke.test.cjs`). No dependencies. |
 | `README.md` | Short project readme (features, run locally, deploy). |
@@ -302,7 +305,7 @@ Paste this into the new project's first conversation:
 > `spokecalc.js` (shared with `tests/spoke.test.cjs` — run `node tests/spoke.test.cjs`,
 > currently 28 passing; bump `spokecalc.js?v=N` in `index.html` when the math changes).
 > Voice is terse and professional for expert wheelbuilders — no thinking-out-loud, no
-> editorializing. The rim/hub DB (`data/*.json`, 571 rims / 673 hubs) was scraped from
+> editorializing. The rim/hub DB (`data/*.json`, 572 rims / 674 hubs) was scraped from
 > archived Freespoke pages and is all unverified "Catalogue" provenance. The optional login/sync is
 > Supabase (keys in `cloud.js`) — I'll need to point it at **my own** Supabase project
 > (create it, run the `benches` table + RLS SQL, swap the URL/key) and my own Render deploy.

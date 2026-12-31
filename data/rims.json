@@ -6047,6 +6047,21 @@
 "weight": "646 g"
 },
 {
+"id": 1478,
+"mfg": "Tern",
+"model": "Short Haul, Quick Haul, Vectron stock rim",
+"iso": 406,
+"erd": 386.5,
+"erdSource": "measured",
+"offsetDrilling": "",
+"offsetAvg": 0,
+"outerWidth": 30.7,
+"innerWidth": 24.2,
+"height": 19.7,
+"note": "Unbranded. Inside diameter of the hoop is about 379.5 mm.",
+"weight": "401 g"
+},
+{
 "id": 332,
 "mfg": "Turnagain",
 "model": "FR80",

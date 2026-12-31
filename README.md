@@ -1,7 +1,7 @@
 # freewheel
 
 A bicycle spoke length calculator with crisp, to-scale diagrams — verify the dish
-and the lacing **before** you cut. In the spirit of the late, great *Freespoke*.
+and the lacing **before** you cut. In the spirit of [*Freespoke*](https://kstoerz.com/freespoke/).
 
 It's a static site: all calculations run in your browser. The optional sign-in syncs your
 bench through Supabase; nothing else is sent anywhere.
